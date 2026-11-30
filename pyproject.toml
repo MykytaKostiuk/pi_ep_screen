@@ -1,0 +1,12 @@
+[project]
+name = "pi-ep-screen"
+version = "0.1.0"
+description = "English phrases with explanations on a Raspberry Pi e-paper display"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pillow>=10.1",
+]
+
+[tool.uv]
+package = false
