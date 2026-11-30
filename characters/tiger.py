@@ -74,8 +74,11 @@ MOUTHS = {  # 8 columns
 }
 
 
-def draw(mood, left=None, right=None):
-    """left and right are where a raised front paw ends: (x from the middle, y)."""
+def draw(mood, left=None, right=None, grip=False):
+    """left and right are where a raised front paw ends: (x from the middle, y).
+
+    grip draws that end as an open paw, to hold something with.
+    """
     a = Art(WIDTH)
     x, y = X, Y
     tail(a, FLOOR if left or right else TAILS[mood])
@@ -90,7 +93,11 @@ def draw(mood, left=None, right=None):
         paw(a, x + s * 5.8, 50)
         if raised:
             a.stroke((x + s * 8, 39), (x + s * 15, 42), (x + s * raised[0], raised[1]), width=3.4)
-            a.oval(x + s * raised[0], raised[1], 3.2, 3)
+            if grip:
+                a.blob((x + s * raised[0], raised[1], 4.4, 4.2), line=1.7)
+                a.stroke((x + s * raised[0], raised[1]), (x + s * (raised[0] + 3), raised[1]), width=1)
+            else:
+                a.oval(x + s * raised[0], raised[1], 3.2, 3)
     for s, (across, up) in zip((-1, 1), EARS[mood]):
         a.oval(x + s * across, y - up, 5.8, 5.8)
         a.oval(x + s * across, y - up, 2, 2, fill=PAPER)
@@ -121,4 +128,5 @@ POSES = {
     'paw raised': ('happy', {'left': (21, 34)}),
     'both paws up': ('happy', {'left': (21, 34), 'right': (21, 34)}),
     'pointing': ('happy', {'left': (23, 40)}),
+    'carrying': ('happy', {'left': (21, 42), 'grip': True}),
 }

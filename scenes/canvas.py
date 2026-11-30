@@ -7,8 +7,8 @@ A scene is a function that draws on a Scene, registered for its phrase:
         cat = s.add('cat', 'relaxed', left=0)
         s.center((cat.right + s.width) // 2, 20, 'easy!', BIG_FONT)
 
-All coordinates are in picture pixels. The picture is 150 x 53, black on white;
-only the characters may use red.
+All coordinates are in picture pixels. The picture is 150 x 53, black on white.
+Besides the red characters, red (RED) marks one detail that carries the meaning.
 """
 from collections import namedtuple
 from pathlib import Path
@@ -21,7 +21,7 @@ from characters.kit import INK, PAPER, RED
 WIDTH = 150
 HEIGHT = 53
 
-_FONTS_DIR = Path(__file__).parent.with_name('fonts')
+_FONTS_DIR = Path(__file__).parent.with_name('resources') / 'fonts'
 FONT = ImageFont.truetype(str(_FONTS_DIR / 'Ubuntu-Regular.ttf'), 11)
 BIG_FONT = ImageFont.truetype(str(_FONTS_DIR / 'Ubuntu-Regular.ttf'), 14)
 
@@ -82,6 +82,12 @@ class Scene:
         self._characters.append((name, box, whole))
         return box
 
+    def sign(self, left, top, right, bottom):
+        """A board in front of the characters placed so far, for a text to go on."""
+        self.box(left, top, right, bottom, width=2)
+        for _, _, covered in self._characters:
+            covered.paste(0, (left, top, right + 1, bottom + 1))
+
     # Text and bubbles.
 
     def text(self, x, y, text, font=FONT, fill=INK):
@@ -94,6 +100,16 @@ class Scene:
     def center(self, x, y, text, font=FONT, fill=INK):
         """Text centred horizontally on x."""
         return self.text(round(x - self.d.textlength(text, font=font) / 2), y, text, font, fill)
+
+    def split_center(self, x, y, first, rest, font=FONT):
+        """A word centred on x, in two parts 1 px apart.
+
+        At 11 px the font runs some letters together, such as "r" and "a".
+        """
+        gap = self.text_width(first, font) + 1
+        left = round(x - (gap + self.text_width(rest, font)) / 2)
+        self.text(left, y, first, font)
+        self.text(left + gap, y, rest, font)
 
     def text_width(self, text, font=FONT):
         return round(self.d.textlength(text, font=font))
@@ -134,15 +150,16 @@ class Scene:
     def line(self, *points, width=1, fill=INK):
         self.d.line(points, fill=fill, width=width)
 
-    def box(self, left, top, right, bottom, filled=False, width=1):
-        self.d.rectangle([left, top, right, bottom], outline=INK, fill=INK if filled else PAPER, width=width)
+    def box(self, left, top, right, bottom, filled=False, width=1, colour=INK):
+        self.d.rectangle([left, top, right, bottom], outline=colour, fill=colour if filled else PAPER,
+                         width=width)
 
-    def circle(self, x, y, radius, filled=False, width=1):
-        self.d.ellipse([x - radius, y - radius, x + radius, y + radius], outline=INK,
-                       fill=INK if filled else PAPER, width=width)
+    def circle(self, x, y, radius, filled=False, width=1, colour=INK):
+        self.d.ellipse([x - radius, y - radius, x + radius, y + radius], outline=colour,
+                       fill=colour if filled else PAPER, width=width)
 
-    def polygon(self, points, filled=False, width=1):
-        self.d.polygon(points, outline=INK, fill=INK if filled else PAPER, width=width)
+    def polygon(self, points, filled=False, width=1, colour=INK):
+        self.d.polygon(points, outline=colour, fill=colour if filled else PAPER, width=width)
 
     def ground(self, left=0, right=WIDTH - 1, y=HEIGHT - 1):
         self.line((left, y), (right, y))
@@ -181,13 +198,13 @@ class Scene:
         self.d.ellipse([x - radius, y - radius, x + radius, y + radius], fill=INK)
         self.d.ellipse([x - radius + 4, y - radius - 2, x + radius + 4, y + radius - 2], fill=PAPER)
 
-    def flame(self, x, y, width, height):
+    def flame(self, x, y, width, height, colour=INK):
         """Fire standing on the point (x, y), with a white inner flame."""
         outer = ((-.35, 0), (-.5, -.2), (-.48, -.45), (-.36, -.68), (-.3, -.46), (-.18, -.4),
                  (-.17, -.64), (-.03, -.82), (.1, -1), (.1, -.76), (.22, -.6), (.24, -.42), (.36, -.52),
                  (.42, -.74), (.5, -.46), (.5, -.2), (.35, 0))
         inner = ((-.15, 0), (-.22, -.18), (-.12, -.32), (.03, -.54), (.07, -.34), (.2, -.2), (.15, 0))
-        for shape, fill in ((outer, INK), (inner, PAPER)):
+        for shape, fill in ((outer, colour), (inner, PAPER)):
             self.d.polygon([(x + dx * width, y + dy * height) for dx, dy in shape], fill=fill)
 
     def bulb(self, x, y):

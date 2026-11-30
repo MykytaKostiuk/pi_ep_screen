@@ -1,5 +1,6 @@
 """Pictures of the idioms about choosing, deciding, persuading and believing."""
-from scenes.canvas import BIG_FONT, INK, PAPER, picture
+from . import props
+from .canvas import BIG_FONT, INK, picture
 
 
 @picture('Sit on the fence')
@@ -15,11 +16,15 @@ def sit_on_the_fence(s):
 
 @picture('Up in the air')
 def up_in_the_air(s):
-    s.add('eagle', 'flat', 'pointing', left=0)
-    # Two plans still floating, neither of them picked.
-    _floating_card(s, 58, 1, 'sea?')
-    _floating_card(s, 107, 15, 'hills?')
-    s.text(98, 36, 'or')
+    # A pair of two minds: one for the sea, one for the hills.
+    s.add('cherry', 'flat', 'two feelings', center=75)
+    _arrow_sign(s, 1, 2, 'sea?', -1)
+    _arrow_sign(s, 106, 2, 'hills?', 1)
+    # Waves under the one, mountains under the other.
+    for y in (33, 41):
+        s.line(*[(x, y + (0 if (x // 5) % 2 else 3)) for x in range(5, 41, 5)], width=2)
+    s.polygon([(107, 46), (119, 28), (126, 38), (133, 31), (145, 46)], width=2)
+    s.ground()
 
 
 @picture('Call the shots')
@@ -32,50 +37,55 @@ def call_the_shots(s):
 
 @picture('The ball is in your court')
 def the_ball_is_in_your_court(s):
-    dog = s.add('dachshund', 'happy', left=0)
-    hare = s.add('hare', 'surprised', right=s.width)
-    s.speech(44, 0, 106, 18, (dog.right - 3, 18), 'Your turn!')
-    # The ball flies over to the one who has to act next.
-    s.d.arc([46, 25, 98, 69], 200, 292, fill=INK, width=2)
-    s.arrow((79, 26), (90, 33))
-    _ball(s, hare.left - 10, 43)
-    s.ground()
+    # An offer has been handed over, and the answer is now for the other side.
+    s.box(1, 1, 41, 51, width=2)
+    s.center(21, 4, 'my')
+    s.center(21, 16, 'offer')
+    for y in (34, 40, 45):
+        s.line((7, y), (35, y))
+    s.arrow((47, 27), (68, 27), width=3)
+    s.center(110, 3, 'your turn!', BIG_FONT)
+    for left, answer in ((76, 'yes'), (120, 'no')):
+        s.box(left, 29, left + 11, 40, width=2)
+        s.text(left + 13, 28, answer, BIG_FONT)
 
 
 @picture("Twist someone's arm")
 def twist_someones_arm(s):
-    koala = s.add('koala', 'happy', 'waving', mirrored=True, left=0)
-    dog = s.add('dachshund', 'flat', right=s.width)
-    s.speech(65, 1, 106, 18, (koala.right + 3, 15), 'Please!')
-    # A refusal that turns into a yes.
-    s.speech(51, 38, 102, 52, (dog.left - 3, 47))
-    s.center(77, 38, 'No... OK!')
+    # Pleading until the other one gives in.
+    daisy = s.add('daisy', 'wink', left=0)
+    cat = s.add('cat', 'flat', right=s.width)
+    s.speech(55, 1, 99, 18, (daisy.right + 1, 15), 'Please!')
+    s.speech(50, 35, 102, 51, (cat.left + 2, 41), 'No... OK!')
 
 
 @picture('With a grain of salt')
 def with_a_grain_of_salt(s):
-    dog = s.add('dachshund', 'happy', 'wagging its tail', left=0)
-    hare = s.add('hare', 'flat', right=s.width)
-    s.speech(51, 1, 104, 18, (dog.right - 4, 14), 'I can fly!')
-    s.thought(50, 23, 96, 51, (hare.left + 1, 32))
-    s.center(74, 25, 'hmm,')
-    s.center(74, 37, 'maybe')
+    # A glowing online review, read with doubt.
+    s.box(1, 2, 80, 50, width=2)
+    for x in range(14, 70, 13):
+        props.star(s, x, 12)
+    s.center(41, 19, '"Best', BIG_FONT)
+    s.center(41, 33, 'ever!!"', BIG_FONT)
+    s.center(116, 9, 'hmm,', BIG_FONT)
+    s.center(116, 27, 'really?', BIG_FONT)
 
 
 @picture('Beat around the bush')
 def beat_around_the_bush(s):
-    deer = s.add('deer', 'sad', left=0)
-    s.speech(46, 3, 84, 36, (deer.right + 1, 31))
-    s.center(65, 6, 'um...')
-    s.center(65, 20, 'well...')
     # The talk circles round the point without ever reaching it.
-    s.box(105, 19, 138, 36, width=2)
-    s.center(122, 20, 'point')
-    loop = [94, 4, 149, 50]
+    s.center(19, 5, 'um...')
+    s.center(19, 32, 'well...')
+    s.center(130, 5, 'nice')
+    s.center(130, 18, 'day,')
+    s.center(130, 32, 'huh?')
+    s.box(58, 18, 92, 35, width=2)
+    s.center(75, 19, 'point')
+    loop = [40, 3, 110, 50]
     for start in range(300, 600, 30):
         s.d.arc(loop, start, start + 18, fill=INK, width=2)
     s.d.arc(loop, 240, 262, fill=INK, width=2)
-    s.arrow((120, 5), (129, 5))
+    s.arrow((73, 4), (82, 4))
 
 
 def _signpost(s, left, answer):
@@ -84,23 +94,13 @@ def _signpost(s, left, answer):
     s.center(left + 17, 7, answer, BIG_FONT)
 
 
-def _floating_card(s, left, top, plan):
-    """A sheet floating in the air above a small cloud."""
-    s.polygon([(left, top + 3), (left + 39, top), (left + 41, top + 17), (left + 2, top + 20)])
-    s.center(left + 21, top + 3, plan)
-    _cloud(s, left + 7, top + 25)
-
-
-def _cloud(s, left, top):
-    puffs = ((0, 4, 10, 11), (5, 0, 18, 11), (14, 3, 26, 11))
-    for x0, y0, x1, y1 in puffs:
-        s.d.ellipse([left + x0, top + y0, left + x1, top + y1], outline=INK, width=1)
-    # Hide the outlines inside the cloud.
-    for x0, y0, x1, y1 in puffs:
-        s.d.ellipse([left + x0 + 1, top + y0 + 1, left + x1 - 1, top + y1 - 1], fill=PAPER)
-
-
-def _ball(s, x, y):
-    s.circle(x, y, 7, width=2)
-    s.d.arc([x - 12, y - 6, x - 2, y + 6], 300, 60, fill=INK)
-    s.d.arc([x + 2, y - 6, x + 12, y + 6], 120, 240, fill=INK)
+def _arrow_sign(s, left, top, plan, side):
+    """A signboard 43 wide whose end points left (side -1) or right (1), on a short post."""
+    right = left + 43
+    if side < 0:
+        board = [(left, top + 9), (left + 8, top), (right, top), (right, top + 19), (left + 8, top + 19)]
+    else:
+        board = [(left, top), (right - 8, top), (right, top + 9), (right - 8, top + 19), (left, top + 19)]
+    s.polygon(board, width=2)
+    s.center((left + right) // 2 - side * 3, top + 1, plan, BIG_FONT)
+    s.box((left + right) // 2 - 1, top + 20, (left + right) // 2 + 1, top + 23, filled=True)

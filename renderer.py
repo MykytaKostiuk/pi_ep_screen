@@ -6,10 +6,10 @@ from pictures import PICTURE_HEIGHT, PICTURE_WIDTH, draw_picture
 
 SCREEN_WIDTH = 250
 SCREEN_HEIGHT = 122
-# More blocks than this do not fit even with the smallest sensible fonts.
-MAX_PHRASES_PER_SCREEN = 4
 
-FONTS_DIR = Path(__file__).with_name('fonts')
+FONTS_DIR = Path(__file__).with_name('resources') / 'fonts'
+# The phrase font draws a straight apostrophe as a dash, but has a proper curly one.
+PHRASE_APOSTROPHE = '\u2019'
 
 
 class Renderer:
@@ -17,7 +17,6 @@ class Renderer:
 
     def __init__(self, config):
         """config is a config.Config, or anything with the same attributes."""
-        self.phrases_per_screen = config.phrases_per_screen
         self.margin = config.vertical_margin
         self.margin_top = config.horizontal_top_margin
         self.picture_spacing = config.vertical_example_to_picture
@@ -28,53 +27,41 @@ class Renderer:
         self.explanation_font = _load_font('Ubuntu-Regular.ttf', config.explanation_font_size)
         self.example_font = _load_font('Ubuntu-Regular.ttf', config.example_font_size)
 
-        self.block_height = (SCREEN_HEIGHT - config.horizontal_top_margin) // config.phrases_per_screen
         # Lowest pixel of an explanation, measured from its top.
         explanation_height = self.explanation_font.getbbox('gjpqy', mode='1')[3]
-        # phrase_spacing pixels below the phrase, or less if the block is too low for that.
-        self.explanation_offset = min(config.phrase_font_size + config.horizontal_phrase_to_description,
-                                      self.block_height - explanation_height)
-        # The usage example is shown only when there is one phrase per screen.
-        self.example_divider_y = (config.horizontal_top_margin + self.explanation_offset + explanation_height
+        self.explanation_top = (config.horizontal_top_margin + config.phrase_font_size
+                                + config.horizontal_phrase_to_description)
+        self.example_divider_y = (self.explanation_top + explanation_height
                                   + config.horizontal_description_to_divider)
         self.example_top = self.example_divider_y + config.horizontal_divider_to_example
         self.example_line_height = config.example_font_size + config.horizontal_between_example_rows
         self.example_bottom = SCREEN_HEIGHT - config.horizontal_bottom_margin
 
-        too_tall = self.explanation_offset < config.phrase_font_size
-        if config.phrases_per_screen == 1:
-            too_tall = (too_tall or self.example_top + self.example_line_height > self.example_bottom
-                        or self.picture_top <= self.example_divider_y)
-        if too_tall:
-            raise ValueError('The font sizes and spacings are too large for '
-                             f'phrases_per_screen = {config.phrases_per_screen}')
+        if (self.example_top + self.example_line_height > self.example_bottom
+                or self.picture_top <= self.example_divider_y):
+            raise ValueError('The font sizes and spacings are too large for the screen')
 
-    def render(self, phrases):
-        """Draw (phrase, explanation, example) entries as equally high blocks.
+    def render(self, entry):
+        """Draw the screen of a (phrase, explanation, example) entry.
 
-        Returns the black and red layers as 1-bit images. Phrases are red and
-        bold, other text is black, and a picture may use both. The example and
-        the picture are drawn only if phrases_per_screen is 1.
+        Returns the black and red layers as 1-bit images. The phrase is red and
+        bold, other text is black, and the picture may use both.
         """
+        phrase, explanation, example = entry
         black = Image.new('1', (SCREEN_WIDTH, SCREEN_HEIGHT), 255)
         red = Image.new('1', (SCREEN_WIDTH, SCREEN_HEIGHT), 255)
         black_draw = ImageDraw.Draw(black)
         red_draw = ImageDraw.Draw(red)
 
-        for index, (phrase, explanation, example) in enumerate(phrases):
-            top = self.margin_top + index * self.block_height
-            if index > 0:
-                self._draw_divider(black_draw, top)
-            self._draw_full_line(red_draw, top, phrase, self.phrase_font)
-            self._draw_full_line(black_draw, top + self.explanation_offset, explanation,
-                                 self.explanation_font)
-            if self.phrases_per_screen == 1:
-                self._draw_divider(black_draw, self.example_divider_y)
-                picture = draw_picture(phrase)
-                self._draw_example(black_draw, example, beside_picture=picture is not None)
-                if picture:
-                    for layer, part in zip((black, red), picture):
-                        layer.paste(part, (self.picture_left, self.picture_top))
+        title = phrase.replace("'", PHRASE_APOSTROPHE)
+        self._draw_full_line(red_draw, self.margin_top, title, self.phrase_font)
+        self._draw_full_line(black_draw, self.explanation_top, explanation, self.explanation_font)
+        self._draw_divider(black_draw, self.example_divider_y)
+        picture = draw_picture(phrase)
+        self._draw_example(black_draw, example, beside_picture=picture is not None)
+        if picture:
+            for layer, part in zip((black, red), picture):
+                layer.paste(part, (self.picture_left, self.picture_top))
 
         return black, red
 

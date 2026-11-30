@@ -1,0 +1,365 @@
+# The idioms shown on the screen, read each time the app starts.
+# Each entry needs a phrase, its type (such as idiom, proverb or phrasal verb),
+# its explanation and a usage example. The type is not shown on the screen.
+# A new phrase also needs a picture in scenes/, registered with the exact same phrase.
+# Put double quotes around a text that contains ": " or " #", or starts with a symbol.
+
+- phrase: Break the ice
+  type: idiom
+  explanation: to make people relax when they meet
+  example: He told a joke to break the ice at the start of the meeting.
+
+- phrase: Hit the books
+  type: idiom
+  explanation: to study hard
+  example: I can't go out tonight. I have to hit the books.
+
+- phrase: Piece of cake
+  type: idiom
+  explanation: something very easy to do
+  example: The test was a piece of cake. I finished early.
+
+- phrase: Under the weather
+  type: idiom
+  explanation: feeling slightly ill
+  example: I'm a bit under the weather, so I'll stay at home today.
+
+- phrase: Call it a day
+  type: idiom
+  explanation: to stop working for now
+  example: We've been painting for hours. Let's call it a day.
+
+- phrase: Spill the beans
+  type: idiom
+  explanation: to reveal a secret
+  example: Someone spilled the beans about the surprise party.
+
+- phrase: Once in a blue moon
+  type: idiom
+  explanation: very rarely
+  example: My brother lives abroad, so we meet once in a blue moon.
+
+- phrase: On the same page
+  type: idiom
+  explanation: sharing the same understanding
+  example: Let's talk it over to make sure we're on the same page.
+
+- phrase: Cost an arm and a leg
+  type: idiom
+  explanation: to be very expensive
+  example: That new car must have cost an arm and a leg.
+
+- phrase: Get the hang of it
+  type: idiom
+  explanation: to learn how to do something
+  example: Driving felt hard at first, but now I'm getting the hang of it.
+
+- phrase: Bite the bullet
+  type: idiom
+  explanation: to face something unpleasant bravely
+  example: I hate dentists, but I'll bite the bullet and book a visit.
+
+- phrase: Cut corners
+  type: idiom
+  explanation: to do something cheaply or carelessly
+  example: The builders cut corners, and now the roof leaks.
+
+- phrase: Break a leg
+  type: idiom
+  explanation: good luck, especially before a show
+  example: You're on stage in five minutes. Break a leg!
+
+- phrase: Hit the sack
+  type: idiom
+  explanation: to go to bed
+  example: It's past midnight, so I'm going to hit the sack.
+
+- phrase: In a nutshell
+  type: idiom
+  explanation: said in just a few words
+  example: In a nutshell, the project is late and over budget.
+
+- phrase: Better late than never
+  type: proverb
+  explanation: late is still better than not at all
+  example: Your card arrived a week after my birthday, but better late than never.
+
+- phrase: The last straw
+  type: idiom
+  explanation: the one problem too many
+  example: When he was late again, it was the last straw.
+
+- phrase: Miss the boat
+  type: idiom
+  explanation: to lose your chance
+  example: Tickets sold out in an hour, so we missed the boat.
+
+- phrase: Pull someone's leg
+  type: idiom
+  explanation: to joke by saying something untrue
+  example: Relax, I'm only pulling your leg.
+
+- phrase: Sit on the fence
+  type: idiom
+  explanation: to avoid choosing a side
+  example: You can't sit on the fence forever. Which plan do you prefer?
+
+- phrase: Speak of the devil
+  type: idiom
+  explanation: said as the one you mention appears
+  example: Speak of the devil, here comes Alex now!
+
+- phrase: On thin ice
+  type: idiom
+  explanation: in a risky situation
+  example: You're on thin ice after missing two deadlines.
+
+- phrase: Keep an eye on
+  type: idiom
+  explanation: to watch something carefully
+  example: Could you keep an eye on my bag for a minute?
+
+- phrase: Rule of thumb
+  type: idiom
+  explanation: a simple practical guideline
+  example: As a rule of thumb, cook rice in twice as much water.
+
+- phrase: Jump the gun
+  type: idiom
+  explanation: to act too early
+  example: We jumped the gun by booking flights before the dates were fixed.
+
+- phrase: In hot water
+  type: idiom
+  explanation: in serious trouble
+  example: She was in hot water for sharing the password.
+
+- phrase: Burn the midnight oil
+  type: idiom
+  explanation: to work late into the night
+  example: I burned the midnight oil to finish the report.
+
+- phrase: Up in the air
+  type: idiom
+  explanation: not yet decided
+  example: Our holiday plans are still up in the air.
+
+- phrase: By the skin of my teeth
+  type: idiom
+  explanation: only just managing to succeed
+  example: I passed the exam by the skin of my teeth.
+
+- phrase: Go the extra mile
+  type: idiom
+  explanation: to do more than is expected
+  example: The staff went the extra mile to make us feel welcome.
+
+- phrase: Hang in there
+  type: idiom
+  explanation: do not give up
+  example: I know this week is tough, but hang in there.
+
+- phrase: Ring a bell
+  type: idiom
+  explanation: to sound familiar
+  example: Her name rings a bell, but I can't place her.
+
+- phrase: A blessing in disguise
+  type: idiom
+  explanation: a good thing that first seemed bad
+  example: Losing that job was a blessing in disguise.
+
+- phrase: Let the cat out of the bag
+  type: idiom
+  explanation: to reveal a secret by mistake
+  example: He let the cat out of the bag about their engagement.
+
+- phrase: The ball is in your court
+  type: idiom
+  explanation: it is your turn to decide or act
+  example: I've made my offer, so the ball is in your court.
+
+- phrase: With a grain of salt
+  type: idiom
+  explanation: without fully believing it
+  example: Take online reviews with a grain of salt.
+
+- phrase: Out of the blue
+  type: idiom
+  explanation: completely unexpectedly
+  example: An old friend called me out of the blue.
+
+- phrase: Back to square one
+  type: idiom
+  explanation: starting again from the beginning
+  example: The test failed, so we're back to square one.
+
+- phrase: Add fuel to the fire
+  type: idiom
+  explanation: to make a bad situation worse
+  example: Shouting at him will only add fuel to the fire.
+
+- phrase: Beat around the bush
+  type: idiom
+  explanation: to avoid the main point
+  example: Stop beating around the bush and tell me what happened.
+
+- phrase: Face the music
+  type: idiom
+  explanation: to accept the results of your actions
+  example: He broke the window, and now he has to face the music.
+
+- phrase: A drop in the ocean
+  type: idiom
+  explanation: far too little to make a difference
+  example: Our donation is a drop in the ocean; they need millions.
+
+- phrase: Break even
+  type: idiom
+  explanation: to neither gain nor lose money
+  example: After a year of hard work, the shop finally broke even.
+
+- phrase: Learn the ropes
+  type: idiom
+  explanation: to learn how a job is done
+  example: It took me a few weeks to learn the ropes.
+
+- phrase: Call the shots
+  type: idiom
+  explanation: to be the one who decides
+  example: In this kitchen, the head chef calls the shots.
+
+- phrase: Drag your feet
+  type: idiom
+  explanation: to delay something on purpose
+  example: Stop dragging your feet and sign the form.
+
+- phrase: Get cold feet
+  type: idiom
+  explanation: to become too nervous to go ahead
+  example: He got cold feet the day before the wedding.
+
+- phrase: Hit the road
+  type: idiom
+  explanation: to leave and start a journey
+  example: It's getting late, so we should hit the road.
+
+- phrase: In the same boat
+  type: idiom
+  explanation: facing the same problem
+  example: None of us has been paid, so we're all in the same boat.
+
+- phrase: Keep your chin up
+  type: idiom
+  explanation: to stay cheerful in hard times
+  example: Keep your chin up. Things will get better.
+
+- phrase: Lend a hand
+  type: idiom
+  explanation: to help someone
+  example: Could you lend me a hand with these boxes?
+
+- phrase: Look before you leap
+  type: proverb
+  explanation: to think carefully before you act
+  example: Read the contract first. Look before you leap.
+
+- phrase: Make ends meet
+  type: idiom
+  explanation: to have just enough money to live
+  example: Even with two jobs, she can barely make ends meet.
+
+- phrase: Off the hook
+  type: idiom
+  explanation: no longer in trouble or responsible
+  example: The meeting was cancelled, so I'm off the hook.
+
+- phrase: With flying colours
+  type: idiom
+  explanation: with great success
+  example: She passed her driving test with flying colours.
+
+- phrase: Save for a rainy day
+  type: idiom
+  explanation: to keep money for future needs
+  example: I save a little each month for a rainy day.
+
+- phrase: See eye to eye
+  type: idiom
+  explanation: to agree with someone
+  example: My boss and I don't always see eye to eye.
+
+- phrase: Take it easy
+  type: idiom
+  explanation: to relax and not work too hard
+  example: The doctor told me to take it easy this week.
+
+- phrase: Time flies
+  type: proverb
+  explanation: time passes very quickly
+  example: Is it midnight already? Time flies!
+
+- phrase: Cry over spilt milk
+  type: idiom
+  explanation: to regret what cannot be changed
+  example: The vase is broken, so there's no use crying over spilt milk.
+
+- phrase: Think outside the box
+  type: idiom
+  explanation: to find new, creative ideas
+  example: We need to think outside the box to solve this.
+
+- phrase: Under your nose
+  type: idiom
+  explanation: very close, but not noticed
+  example: My keys were right under my nose all the time.
+
+- phrase: Pull yourself together
+  type: idiom
+  explanation: to calm down and act normally
+  example: Pull yourself together. The interview starts soon.
+
+- phrase: Read between the lines
+  type: idiom
+  explanation: to find the hidden meaning
+  example: Reading between the lines, I think he's unhappy.
+
+- phrase: Get your act together
+  type: idiom
+  explanation: to start being organised
+  example: You need to get your act together before the exams.
+
+- phrase: Bend over backwards
+  type: idiom
+  explanation: to try very hard to help
+  example: The hotel staff bent over backwards to help us.
+
+- phrase: Go with the flow
+  type: idiom
+  explanation: to accept things as they happen
+  example: We had no plan, so we just went with the flow.
+
+- phrase: On cloud nine
+  type: idiom
+  explanation: extremely happy
+  example: She was on cloud nine after she got the job.
+
+- phrase: A tough nut to crack
+  type: idiom
+  explanation: a very hard problem to solve
+  example: This puzzle is a tough nut to crack.
+
+- phrase: Turn over a new leaf
+  type: idiom
+  explanation: to start behaving better
+  example: He turned over a new leaf and stopped being late.
+
+- phrase: Twist someone's arm
+  type: idiom
+  explanation: to talk someone into doing something
+  example: I didn't want to go, but they twisted my arm.
+
+- phrase: Hit the nail on the head
+  type: idiom
+  explanation: to be exactly right
+  example: You hit the nail on the head with that answer.

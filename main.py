@@ -5,45 +5,44 @@ import time
 from cache import RenderCache
 from config import load_config
 from display import Display
-from phrases import PHRASES
+from phrases import load_phrases
 from renderer import Renderer
 
 logger = logging.getLogger(__name__)
 
 
-def paginate(items, page_size):
-    return [items[start:start + page_size] for start in range(0, len(items), page_size)]
-
-
-def random_pages(items, page_size):
-    """Yield (page number, page) in random order, forever.
+def random_order(items):
+    """Yield (number in the round, item) in random order, forever.
 
     Each round shows every item once before any of them is shown again.
     """
-    previous = []
+    previous = None
     while True:
         order = random.sample(items, len(items))
         # A new round must not start with what is on the screen now.
-        while len(items) >= 2 * page_size and set(order[:page_size]) & set(previous):
+        while len(order) > 1 and order[0] == previous:
             random.shuffle(order)
-        pages = paginate(order, page_size)
-        yield from enumerate(pages, start=1)
-        previous = pages[-1]
+        yield from enumerate(order, start=1)
+        previous = order[-1]
 
 
 def main():
     logging.basicConfig(level=logging.INFO, format='%(asctime)s %(levelname)-8s %(message)s')
     config = load_config()
     logger.info('Loaded %s', config)
+    phrases = load_phrases()
+    logger.info('Loaded %d phrases', len(phrases))
     screens = RenderCache(Renderer(config))
-    page_count = len(paginate(PHRASES, config.phrases_per_screen))
+    logger.info('Drawing %d screens', len(phrases))
+    started = time.monotonic()
+    screens.fill(phrases)
+    logger.info('Drew %d screens in %.1f seconds', len(phrases), time.monotonic() - started)
     display = Display()
 
     try:
-        for number, page in random_pages(PHRASES, config.phrases_per_screen):
-            logger.info('Showing page %d of %d: %s', number, page_count,
-                        ', '.join(phrase for phrase, *_ in page))
-            display.show(*screens.render(page))
+        for number, entry in random_order(phrases):
+            logger.info('Showing phrase %d of %d: %s', number, len(phrases), entry[0])
+            display.show(*screens.render(entry))
             time.sleep(config.rotation_seconds)
     except KeyboardInterrupt:
         logger.info('Exit')

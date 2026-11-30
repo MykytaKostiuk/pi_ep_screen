@@ -1,6 +1,6 @@
 # How to verify descriptions and pictures
 
-Run this after adding or changing a phrase, its explanation, its example (`phrases.py`) or its picture (`scenes/`). A phrase is done when it passes the automatic check **and** an agent review.
+Run this after adding or changing a phrase, its explanation, its example (`resources/phrases.yml`) or its picture (`scenes/`). A phrase is done when it passes the automatic check **and** an agent review.
 
 Run all commands from the project root, in the same shell.
 
@@ -10,14 +10,18 @@ Run all commands from the project root, in the same shell.
 
 - The explanation says what the idiom means, with nothing reversed or shifted. For example, "the last straw" is the problem you can **not** accept.
 - The example is natural, correct English, uses the phrase and agrees with the explanation.
+- The type (idiom, proverb, phrasal verb and so on) is the right one for the phrase.
 
-**Picture** (150x53 pixels; black and white, red only inside the red characters)
+**Picture** (150x53 pixels; black and white, with some red)
 
 - It shows the **meaning** (the explanation), not the literal words of the idiom.
 - Someone who has not seen the text can guess the idea.
-- It uses characters only where the meaning is about people. Otherwise it uses objects, signs or diagrams.
+- It uses a character (animal, plant or the paperclip) only where what the character does or feels fits the explanation or the example, such as two animals introducing themselves or an eagle watching a bag. Otherwise it uses objects, signs or diagrams, taken from the example where possible.
+- It never draws people (figures, faces or icons of them). Where a picture needs someone, it uses a character, adding a pose to it if needed.
+- Across all pictures the characters are used about equally often, and a picture with two characters pairs different ones where the text allows. A good fit with the text comes before balance.
 - Allowed characters are the ones in `characters/`: hare, cat, cow, tiger, chimpanzee, giraffe, koala, otter, hippo, daisy, eagle, dachshund, deer, paperclip, cherry (a pair) and beetroot. They are used as they are, never scaled or edited.
 - A short label is fine when the drawing alone is unclear.
+- Outside the red characters, red marks at most one detail, the one that carries the meaning (a warning sign, a flame, the key that was looked for), and most pictures need none. Draw it as a solid area or a line at least 2 px wide; keep ticks and small text black.
 
 ## Step 1: automatic check
 
@@ -28,11 +32,12 @@ uv run python - <<'EOF'
 import sys
 import renderer as r
 from config import load_config
-from phrases import PHRASES
+from phrases import load_phrases
 from pictures import draw_picture
 from scenes.canvas import SCENES, draw_scene
 
 c = load_config()
+PHRASES = load_phrases()
 screen = r.Renderer(c)
 names = {phrase for phrase, *_ in PHRASES}
 problems = [f'no picture: {name}' for name in sorted(names - set(SCENES))]
@@ -47,13 +52,12 @@ r._draw_line = checked_line
 
 box = (screen.picture_left, screen.picture_top, r.SCREEN_WIDTH, r.SCREEN_HEIGHT)
 for entry in PHRASES:
-    layers = screen.render([entry])
+    layers = screen.render(entry)
     picture = draw_picture(entry[0])
     if picture is None:
         continue
     problems += [f'{entry[0]}: {problem}' for problem in draw_scene(entry[0]).problems()]
-    if c.phrases_per_screen == 1 and any(layer.crop(box).tobytes() != part.tobytes()
-                                         for layer, part in zip(layers, picture)):
+    if any(layer.crop(box).tobytes() != part.tobytes() for layer, part in zip(layers, picture)):
         problems.append(f'picture is overlapped: {entry[0]}')
 
 print('\n'.join(problems) or f'OK: {len(PHRASES)} phrases')
@@ -61,7 +65,7 @@ sys.exit(1 if problems else 0)
 EOF
 ```
 
-Fix everything it reports before the review. With more than one phrase per screen, only the text is checked.
+Fix everything it reports before the review.
 
 ## Step 2: export the review files
 
@@ -76,9 +80,10 @@ from pathlib import Path
 sys.path.insert(0, '.')
 from PIL import Image
 
-from phrases import PHRASES
+from phrases import load_phrases
 from pictures import draw_picture
 
+PHRASES = load_phrases()
 root = Path(sys.argv[1])
 for number, (phrase, explanation, example) in enumerate(PHRASES, start=1):
     folder = root / f'{number:02d}'
@@ -149,7 +154,7 @@ Score guide:
 ## Step 4: fix and check again
 
 1. Read every FAIL. Decide whether the reviewer is right, and note any suggestion you reject and why.
-2. Fix wrong text in `phrases.py` and drawings in `scenes/`.
+2. Fix wrong text in `resources/phrases.yml` and drawings in `scenes/`.
 3. Run step 1 again.
 4. Export to a new folder and list what changed. Compare against the previous round, so that a shared drawing helper cannot silently change a picture that already passed:
 
@@ -186,3 +191,8 @@ Finish with:
 | A speech-bubble tail crosses an arm or points at a hand | use a side tail (`speech`) that ends near the mouth |
 | A prop reads as something else (a thermometer as a lollipop) | use its most recognisable outline |
 | Two characters greeting do not look like strangers | show them introducing themselves |
+| At 11 px the font runs letters together ("ra", "wa", "ca") | draw the word with `split_center` |
+| A speech-bubble tail merges with an ear | end the tail a few pixels short |
+| A drop, dot, cross or heart touches a frame or a character | leave at least 1 empty pixel row or column |
+| A thought-bubble's circles merge with the bubble | start the bubble at least 12 px from where they lead |
+| A heart drawn small reads as a diamond | keep the size at 4 or more, with its top notch cut |

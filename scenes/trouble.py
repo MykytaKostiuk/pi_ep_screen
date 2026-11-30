@@ -1,79 +1,84 @@
 """Pictures of the idioms about trouble: risk, blame, regret and relief."""
-from .canvas import BIG_FONT, INK, PAPER, picture
+from . import props
+from .canvas import BIG_FONT, PAPER, RED, picture
 
 
 def _warning_sign(s, x, top, bottom, half_width):
-    """A warning triangle with an exclamation mark."""
-    s.polygon([(x, top), (x + half_width, bottom), (x - half_width, bottom)], width=3)
-    s.box(x - 1, top + 9, x + 1, bottom - 9, filled=True)
-    s.box(x - 1, bottom - 6, x + 1, bottom - 4, filled=True)
+    """A red warning triangle with a white exclamation mark."""
+    s.polygon([(x, top), (x + half_width, bottom), (x - half_width, bottom)], filled=True, colour=RED)
+    s.box(x - 1, top + 13, x + 1, bottom - 12, filled=True, colour=PAPER)
+    s.box(x - 1, bottom - 8, x + 1, bottom - 5, filled=True, colour=PAPER)
 
 
 def _problem(s, left, top):
     """A block marked '!', one problem of a pile."""
-    s.box(left, top, left + 24, top + 11)
-    s.box(left + 12, top + 2, left + 13, top + 6, filled=True)
-    s.box(left + 12, top + 8, left + 13, top + 9, filled=True)
+    s.box(left, top, left + 30, top + 11, width=2)
+    s.box(left + 15, top + 3, left + 16, top + 6, filled=True)
+    s.box(left + 15, top + 8, left + 16, top + 9, filled=True)
 
 
 @picture('On thin ice')
 def on_thin_ice(s):
-    deer = s.add('deer', 'surprised', left=4)
-    # The surface cracks all the way from under the deer.
-    s.line((0, 48), (9, 50), (deer.left + 13, 47), width=2)
-    s.line((deer.right - 13, 47), (37, 50), (46, 44), (53, 50), (64, 45), (73, 50), (83, 46), (94, 49), width=2)
-    s.line((46, 44), (43, 39), (46, 35))
-    s.line((64, 45), (67, 39), (75, 36))
-    s.line((83, 46), (87, 41))
-    s.center(66, 8, 'risky!', BIG_FONT)
+    # Two deadlines missed, and the ground under them starts to crack.
+    for left in (2, 29):
+        props.calendar_page(s, left, 12)
+        s.cross(left + 13, 25, size=4, width=2)
+    s.center(28, 0, 'missed')
+    s.line((0, 40), (9, 42), (18, 39), (28, 43), (40, 39), (52, 42), (64, 38), (76, 43), (88, 40),
+           (93, 42), width=2)
+    for crack in (((18, 40), (15, 46), (21, 52)), ((40, 40), (45, 46), (41, 52)), ((64, 39), (60, 46), (67, 51)),
+                  ((76, 43), (83, 50))):
+        s.line(*crack)
+    s.center(76, 13, 'risky!', BIG_FONT)
     _warning_sign(s, 123, 5, 48, 25)
 
 
 @picture('In hot water')
 def in_hot_water(s):
-    hippo = s.add('hippo', 'sad', left=0)
-    s.add('tiger', 'angry', right=s.width)
+    culprit = s.add('beetroot', 'sad', left=0)
+    boss = s.add('giraffe', 'angry', right=s.width)
     s.drop(5, 12)
-    s.drop(11, 21)
-    s.speech(63, 3, 95, 21, (101, 20))
-    s.center(79, 3, '#@!', BIG_FONT)
-    s.center((hippo.right + 103) // 2, 27, 'big')
-    s.center((hippo.right + 103) // 2, 40, 'trouble')
+    s.drop(culprit.right - 3, 14)
+    s.speech(67, 3, 101, 21, (boss.left - 2, 20))
+    s.center(84, 3, '#@!', BIG_FONT)
+    middle = (culprit.right + boss.left) // 2
+    s.center(middle, 25, 'big')
+    s.center(middle, 38, 'trouble!')
 
 
 @picture('The last straw')
 def the_last_straw(s):
-    cow = s.add('cow', 'angry', left=0)
-    # A pile of problems, and the one more that topples it.
-    left = cow.right + 7
-    _problem(s, left, 41)
-    _problem(s, left + 3, 29)
-    _problem(s, left + 7, 17)
-    s.polygon([(left + 13, 0), (left + 37, 4), (left + 37, 15), (left + 13, 11)])
-    s.box(left + 24, 4, left + 25, 8, filled=True)
-    s.box(left + 24, 10, left + 25, 11, filled=True)
-    s.line((left + 8, 1), (left + 3, 3))
-    s.line((left + 7, 8), (left + 2, 10))
-    s.center(125, 18, 'one too')
-    s.center(125, 31, 'many!', BIG_FONT)
+    # A pile of problems, and the one more that is too much to take.
+    angry = s.add('beetroot', 'angry', right=s.width)
+    _problem(s, 2, 40)
+    _problem(s, 6, 28)
+    _problem(s, 11, 16)
+    s.polygon([(20, 0), (50, 3), (49, 13), (19, 10)], filled=True, colour=RED)
+    s.box(34, 3, 35, 6, filled=True, colour=PAPER)
+    s.box(34, 8, 35, 9, filled=True, colour=PAPER)
+    for start, end in (((14, 1), (7, 3)), ((13, 8), (6, 10))):
+        s.line(start, end, width=2)
+    s.ground(0, 48)
+    s.speech(54, 16, angry.left - 5, 46, (angry.left + 1, 33))
+    middle = (54 + angry.left - 5) // 2 + 1
+    s.center(middle, 18, 'too')
+    s.center(middle, 31, 'much!')
 
 
 @picture('Add fuel to the fire')
 def add_fuel_to_the_fire(s):
-    tiger = s.add('tiger', 'wink', 'pointing', mirrored=True, left=0)
-    small = tiger.right + 9
-    s.flame(small, 38, 15, 17)
-    s.center(small, 40, 'bad')
+    s.flame(18, 38, 22, 24, colour=RED)
+    s.center(18, 40, 'bad')
     # A fuel can, tipped so that its spout pours into the big fire.
-    s.polygon([(70, 1), (87, 9), (80, 22), (63, 14)], filled=True)
-    s.d.line((68, 12, 81, 18), fill=PAPER)
-    s.line((64, 11), (60, 7), (63, 2), (69, 3), width=2)
-    s.line((85, 11), (95, 8), (101, 12), width=3)
-    for x, y in ((105, 18), (109, 24)):
+    s.polygon([(57, 1), (74, 9), (67, 22), (50, 14)], filled=True)
+    s.d.line((55, 12, 68, 18), fill=PAPER)
+    s.line((51, 11), (47, 7), (50, 2), (56, 3), width=2)
+    s.line((72, 11), (82, 8), (90, 12), width=3)
+    for x, y in ((92, 17), (95, 24)):
         s.drop(x, y)
-    s.arrow((small + 10, 34), (92, 34))
-    s.flame(128, 38, 38, 34)
-    s.center(128, 40, 'worse!')
+    s.arrow((36, 32), (81, 32), width=3)
+    s.flame(122, 38, 46, 36, colour=RED)
+    s.center(122, 40, 'worse!')
 
 
 @picture('Face the music')
@@ -93,31 +98,37 @@ def face_the_music(s):
 
 @picture('Off the hook')
 def off_the_hook(s):
-    s.add('otter', 'relaxed', left=0)
-    s.speech(62, 1, 98, 19, (57, 18))
-    s.center(80, 3, 'phew!')
-    s.center(79, 27, 'I\'m')
-    s.center(79, 40, 'free!')
-    # Both the trouble and the duty are struck off.
-    s.box(101, 1, 148, 50, width=2)
-    for y, word in ((9, 'trouble'), (29, 'duty')):
-        box = s.center(125, y, word)
-        middle = (box.top + box.bottom) // 2 + 1
-        s.line((box.left - 3, middle), (box.right + 2, middle))
+    # The meeting in the diary is struck out, and it is time to relax.
+    free = s.add('hippo', 'relaxed', right=s.width)
+    s.box(0, 2, 53, 50, width=2)
+    s.box(0, 2, 53, 11, filled=True)
+    box = s.center(27, 18, 'meeting')
+    middle = (box.top + box.bottom) // 2
+    s.line((box.left - 3, middle), (box.right + 2, middle))
+    s.split_center(27, 34, 'c', 'ancelled')
+    s.speech(57, 2, free.left - 4, 35, (free.left + 4, 24))
+    centre = (57 + free.left - 4) // 2 + 1
+    s.center(centre, 5, "I'm", BIG_FONT)
+    s.center(centre, 19, 'free!', BIG_FONT)
 
 
 @picture('Cry over spilt milk')
 def cry_over_spilt_milk(s):
-    cat = s.add('cat', 'sad', left=0)
+    cow = s.add('cow', 'sad', left=0)
     # Tears.
-    for x, y in ((3, 43), (43, 41)):
+    for x, y in ((13, 13), (cow.right + 1, 33)):
         s.drop(x, y)
-    s.thought(53, 0, 111, 18, (42, 15), 'if only...')
-    # A broken vase: its base, its neck and a splinter.
-    s.polygon([(59, 51), (54, 39), (56, 30), (61, 37), (65, 28), (69, 38), (74, 33), (75, 42), (70, 51)], width=2)
-    s.polygon([(78, 39), (87, 43), (95, 40), (95, 51), (86, 49), (79, 51), (83, 47), (79, 44)], width=2)
-    s.d.ellipse((93, 39, 98, 51), outline=INK, fill=PAPER, width=2)
-    s.polygon([(76, 51), (77, 48), (79, 51)], filled=True)
+    s.thought(71, 0, 128, 18, (cow.right + 1, 15), 'if only...')
+    _broken_vase(s)
     s.center(125, 24, 'can\'t', BIG_FONT)
     s.center(125, 38, 'undo it', BIG_FONT)
-    s.ground(cat.right + 4, 99)
+    s.ground(cow.right + 3, 98)
+
+
+def _broken_vase(s):
+    """A solid vase split by a wide crack, with the pieces that fell off it."""
+    s.polygon([(72, 23), (88, 23), (88, 25), (84, 28), (84, 31), (89, 35), (92, 40), (90, 46), (85, 51),
+               (75, 51), (70, 46), (68, 40), (71, 35), (76, 31), (76, 28), (72, 25)], filled=True)
+    s.line((66, 32), (75, 39), (79, 34), (85, 43), (97, 36), width=3, fill=PAPER)
+    s.polygon([(59, 51), (63, 45), (66, 51)], filled=True)
+    s.polygon([(94, 51), (96, 47), (99, 49), (99, 51)], filled=True)

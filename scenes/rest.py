@@ -1,29 +1,29 @@
 """Pictures of the idioms about rest, time and leaving."""
-from .canvas import BIG_FONT, INK, PAPER, picture
+from . import props
+from .canvas import BIG_FONT, INK, PAPER, RED, picture
 
 
 @picture('Call it a day')
 def call_it_a_day(s):
-    cow = s.add('cow', 'relaxed', left=0)
-    s.speech(65, 2, 116, 31, (cow.right + 1, 22))
-    s.center(91, 5, 'done for')
-    s.center(91, 17, 'today!')
-    _clock_face(s, 135, 13, 11, (4, 6))
-    # The tools are put down: a closed paint tin and a brush beside it.
+    # A wall only half painted, and the tools put down until tomorrow.
+    _half_painted_wall(s, 0, 52)
+    s.center(88, 3, 'done for', BIG_FONT)
+    s.center(88, 19, 'today!', BIG_FONT)
+    _clock_face(s, 136, 14, 11, (4, 6))
+    # A closed paint tin and a brush beside it.
     _paint_tin(s, 125, 35)
     _brush(s, 70, 46)
-    s.ground(62, 149)
+    s.ground()
 
 
 @picture('Hit the sack')
 def hit_the_sack(s):
-    koala = s.add('koala', 'asleep', pose='waving', mirrored=True, left=0)
-    s.text(koala.right + 4, 1, 'night!', BIG_FONT)
-    s.arrow((62, 36), (74, 36), width=3)
-    _bed(s, 80, 149)
+    koala = s.add('koala', 'asleep', 'dozing on the tree', mirrored=True, left=0)
+    s.speech(65, 3, 108, 20, (koala.right + 3, 22), 'to bed!')
+    _bed(s, 77, 149)
     s.moon(138, 10, 8)
-    _zed(s, 106, 17, 4)
-    _zed(s, 116, 6, 7)
+    _zed(s, 118, 17, 4)
+    _zed(s, 113, 3, 7)
 
 
 @picture('Take it easy')
@@ -41,74 +41,79 @@ def take_it_easy(s):
 def burn_the_midnight_oil(s):
     _night_window(s, 1, 1, 37, 34)
     s.center(20, 36, '00:00', BIG_FONT)
-    s.add('cat', 'flat', pose='pointing', mirrored=True, left=40)
-    # A desk with a laptop, a lamp and a pile of papers still to do.
-    s.box(92, 40, 149, 42, filled=True)
-    s.line((96, 43), (96, 52), width=2)
-    s.line((145, 43), (145, 52), width=2)
-    s.polygon([(98, 21), (115, 21), (118, 37), (101, 37)], width=2)
-    s.circle(108, 29, 1, filled=True)
-    s.box(93, 37, 119, 39, filled=True)
-    for y in (37, 34, 31):
-        s.box(124, y, 135, y + 3)
+    # A desk with a laptop, a cup of coffee and a pile of papers still to do.
+    s.box(44, 40, 149, 42, filled=True)
+    s.line((49, 43), (49, 52), width=2)
+    s.line((144, 43), (144, 52), width=2)
+    s.polygon([(53, 15), (79, 15), (82, 37), (56, 37)], width=2)
+    s.circle(67, 26, 2, filled=True)
+    s.box(50, 37, 86, 39, filled=True)
+    _mug(s, 92, 27)
+    for y in (37, 34, 31, 28):
+        s.box(110, y, 123, y + 3)
     # The lamp is on, bent over the work.
-    s.box(138, 37, 148, 39, filled=True)
-    s.line((144, 37), (144, 7), (133, 7), (133, 11), width=2)
-    s.d.chord([124, 10, 142, 26], 180, 360, fill=INK)
-    for start, end in (((126, 22), (123, 26)), ((133, 22), (133, 26)), ((139, 22), (141, 25))):
+    s.box(137, 37, 148, 39, filled=True)
+    s.line((143, 37), (143, 7), (132, 7), (132, 11), width=2)
+    s.d.chord([123, 10, 141, 26], 180, 360, fill=INK)
+    for start, end in (((125, 22), (122, 26)), ((132, 22), (132, 26)), ((138, 22), (140, 25))):
         s.line(start, end)
 
 
 @picture('Time flies')
 def time_flies(s):
-    hare = s.add('hare', 'surprised', left=0)
-    s.center(hare.right + 29, 0, 'already?!', BIG_FONT)
-    _clock_face(s, 61, 34, 11, (6, 4))
+    s.center(35, 0, 'already?!', BIG_FONT)
+    _clock_face(s, 30, 34, 11, (6, 4))
     # The hands race round.
-    s.d.arc([42, 15, 80, 53], 290, 30, fill=INK, width=2)
-    s.line((75, 38), (77, 45), (82, 40), width=2)
+    s.d.arc([11, 15, 49, 53], 290, 30, fill=INK, width=2)
+    s.line((44, 38), (46, 45), (51, 40), width=2)
     # Months blowing away, one after another.
-    for left, top, month in ((101, 29, 'May'), (123, 5, 'Dec')):
-        _calendar_page(s, left, top, month)
-        for offset, length in ((6, 7), (12, 10), (18, 5)):
+    for left, top, month in ((75, 29, 'May'), (122, 4, 'Dec')):
+        props.calendar_page(s, left, top, month)
+        for offset, length in ((6, 5), (12, 8), (18, 3)):
             s.line((left - 3 - length, top + offset), (left - 3, top + offset))
 
 
 @picture('Once in a blue moon')
 def once_in_a_blue_moon(s):
-    s.add('deer', 'surprised', left=0)
-    s.center(94, 0, 'so rare!', BIG_FONT)
-    # Many days, and it happens on just one of them.
-    for row in range(2):
+    # A month of days, and it happens on just one of them.
+    s.box(0, 0, 100, 52, width=2)
+    s.box(0, 0, 100, 8, filled=True)
+    for row in range(3):
         for column in range(7):
-            left, top = 48 + column * 14, 23 + row * 16
+            left, top = 6 + column * 13, 14 + row * 13
             if (row, column) == (1, 4):
-                s.box(left - 2, top - 2, left + 10, top + 10, filled=True)
-                _star(s, left + 4, top + 4)
+                s.box(left - 2, top - 2, left + 10, top + 10, filled=True, colour=RED)
+                props.star(s, left + 4, top + 4, fill=PAPER)
             else:
                 s.box(left, top, left + 8, top + 8)
+    s.center(126, 10, 'very', BIG_FONT)
+    s.center(126, 27, 'rare!', BIG_FONT)
 
 
 @picture('Hit the road')
 def hit_the_road(s):
-    s.text(2, 1, 'bye!', BIG_FONT)
-    _suitcase(s, 4, 32)
-    dog = s.add('dachshund', 'happy', pose='wagging its tail', left=30)
-    s.arrow((dog.right + 3, 31), (dog.right + 17, 31), width=3)
-    # A road running to the horizon, where the sun is rising.
-    s.line((95, 18), (149, 18))
-    s.d.chord([127, 8, 147, 28], 180, 360, outline=INK, fill=PAPER, width=2)
-    for start, end in (((137, 2), (137, 5)), ((126, 7), (129, 10)), ((148, 7), (145, 10))):
-        s.line(start, end)
-    s.polygon([(90, 52), (111, 18), (118, 18), (146, 52)], width=2)
-    for start, end, width in (((115, 22), (115, 25), 1), ((116, 31), (116, 36), 2), ((116, 43), (117, 50), 3)):
-        s.line(start, end, width=width)
+    # Waving goodbye as the loaded car sets off.
+    eagle = s.add('eagle', 'happy', 'waving a wing', left=0)
+    s.speech(61, 3, 90, 20, (eagle.right + 1, 19), 'bye!')
+    _suitcase(s, 106, 9)
+    props.car(s, 93, 25)
+    for left, y in ((74, 33), (68, 39), (76, 45)):
+        s.line((left, y), (left + 14, y), width=2)
+    s.ground(eagle.right + 3, 149)
 
 
 def _clock_face(s, x, y, radius, hand):
     s.circle(x, y, radius, width=2)
     s.line((x, y), (x, y - radius + 3), width=2)
     s.line((x, y), (x + hand[0], y + hand[1]), width=2)
+
+
+def _half_painted_wall(s, left, right):
+    """A wall painted from the left up to a ragged edge half way across."""
+    middle = (left + right) // 2
+    s.box(left, 2, right, 52, width=2)
+    edge = [(middle + shift, y) for shift, y in ((3, 2), (-3, 12), (4, 22), (-2, 33), (3, 43), (-1, 52))]
+    s.polygon([(left, 2), *edge, (left, 52)], filled=True)
 
 
 def _bed(s, left, right):
@@ -145,6 +150,14 @@ def _brush(s, left, y):
                (left + 35, y + 2), (left + 39, y + 5), (left + 28, y + 5)], filled=True)
 
 
+def _mug(s, left, top):
+    """A steaming mug, its bottom 13 rows below top."""
+    s.d.arc([left + 8, top + 2, left + 15, top + 10], 270, 90, fill=INK, width=2)
+    s.d.rounded_rectangle([left, top, left + 11, top + 13], radius=3, outline=INK, fill=PAPER, width=2)
+    for x in (left + 3, left + 7):
+        s.line((x + 1, top - 9), (x, top - 7), (x + 1, top - 5), (x, top - 3))
+
+
 def _sun(s, x, y):
     s.circle(x, y, 5, filled=True)
     for dx, dy in ((1, 0), (0, 1), (-1, 0), (0, -1)):
@@ -179,19 +192,9 @@ def _night_window(s, left, top, right, bottom):
         s.d.line([(x, y - 2), (x, y + 2)], fill=PAPER)
 
 
-def _calendar_page(s, left, top, month):
-    s.box(left, top, left + 25, top + 21, width=2)
-    s.box(left, top, left + 25, top + 5, filled=True)
-    s.center(left + 13, top + 6, month)
-
-
-def _star(s, x, y):
-    s.d.polygon([(x, y - 5), (x + 1, y - 1), (x + 5, y - 1), (x + 2, y + 1), (x + 3, y + 5), (x, y + 2),
-                 (x - 3, y + 5), (x - 2, y + 1), (x - 5, y - 1), (x - 1, y - 1)], fill=PAPER)
-
-
 def _suitcase(s, left, top):
-    s.d.arc([left + 5, top - 6, left + 17, top + 6], 180, 360, fill=INK, width=2)
-    s.box(left, top, left + 22, top + 19, width=2)
-    for x in (left + 5, left + 17):
-        s.line((x, top), (x, top + 19), width=2)
+    """A suitcase tied on a roof, 24 wide and 16 high below its handle."""
+    s.d.arc([left + 6, top - 5, left + 18, top + 5], 180, 360, fill=INK, width=2)
+    s.box(left, top, left + 24, top + 16, width=2)
+    for x in (left + 6, left + 18):
+        s.line((x, top), (x, top + 16), width=2)

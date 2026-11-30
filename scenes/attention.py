@@ -1,31 +1,36 @@
 """Pictures of the idioms about agreeing, noticing and getting things right."""
-from .canvas import BIG_FONT, INK, PAPER, picture
+from . import props
+from .canvas import BIG_FONT, INK, PAPER, RED, picture
 
 
 @picture('On the same page')
 def on_the_same_page(s):
-    # Each cherry of the pair has the very same house in mind.
-    cherry = s.add('cherry', 'relaxed', pose='cheek to cheek', center=75)
-    for left, edge, side in ((1, cherry.left - 1, 1), (109, cherry.right, -1)):
-        near = left + 40 if side > 0 else left
-        s.thought(left, 1, left + 40, 34, (edge - side, 38))
-        _house(s, near - side * 20, 7)
-    s.center(22, 39, 'same')
-    s.center(129, 39, 'idea')
+    # A pair with the very same house in mind.
+    s.add('cherry', 'happy', 'cheek to cheek', center=75)
+    for bubble, side in ((0, -1), (109, 1)):
+        s.d.rounded_rectangle([bubble, 0, bubble + 40, 27], radius=9, outline=INK, fill=PAPER)
+        _house(s, bubble + 20, 3)
+        # The dots that lead from the thought down to its thinker.
+        inner = bubble + 40 if side < 0 else bubble
+        s.circle(inner - side * 1, 32, 2)
+        s.box(inner - side * 5, 36, inner - side * 5 + 1, 37, filled=True)
+    s.center(19, 39, 'same')
+    s.center(130, 39, 'idea')
 
 
 @picture('In the same boat')
 def in_the_same_boat(s):
-    beetroot = s.add('beetroot', 'sad', left=0)
-    dog = s.add('dachshund', 'sad', right=s.width)
-    s.speech(63, 3, 108, 20, (beetroot.right - 3, 24), 'Unpaid!')
-    s.speech(60, 29, 104, 46, (dog.left - 3, 37), 'Me too!')
+    # Three glum faces, and the same empty pay for each of them.
+    for name, middle in (('dachshund', 24), ('giraffe', 75), ('deer', 126)):
+        s.add(name, 'sad', center=middle)
+        s.sign(middle - 22, 37, middle + 22, 52)
+        s.center(middle, 38, 'pay: $0')
 
 
 @picture('See eye to eye')
 def see_eye_to_eye(s):
     left = s.add('deer', 'happy', pose='leaning right', left=0)
-    right = s.add('deer', 'happy', pose='leaning left', right=s.width)
+    right = s.add('giraffe', 'happy', pose='leaning left', right=s.width)
     s.speech(46, 4, 72, 21, (left.right + 3, 26), 'Yes!')
     s.speech(77, 4, 103, 21, (right.left - 4, 26), 'Yes!')
     s.center(68, 35, 'agreed', BIG_FONT)
@@ -47,57 +52,64 @@ def keep_an_eye_on(s):
 
 @picture('Under your nose')
 def under_your_nose(s):
-    cherry = s.add('cherry', 'sad', left=0)
-    s.speech(62, 1, 103, 18, (cherry.right - 5, 21), 'Keys?')
-    # The keys lie right beside the one looking for them.
-    _key(s, cherry.right + 3, 40)
-    s.arrow((111, 40), (87, 40))
-    s.center(131, 22, 'right', BIG_FONT)
-    s.center(131, 37, 'here!', BIG_FONT)
+    # Searching far and wide, while the keys lie right here.
+    s.center(20, 0, 'keys?', BIG_FONT)
+    props.magnifier(s, 18, 31, 11, (16, 19))
+    s.center(18, 23, '?', BIG_FONT)
+    _key(s, 48, 29)
+    s.arrow((108, 29), (80, 29), width=3)
+    s.center(129, 13, 'right', BIG_FONT)
+    s.center(129, 29, 'here!', BIG_FONT)
 
 
 @picture('Turn over a new leaf')
 def turn_over_a_new_leaf(s):
-    # The same daisy, grumpy before and kind afterwards.
-    s.add('daisy', 'angry', left=0)
-    s.add('daisy', 'relaxed', right=s.width)
-    s.center(75, 6, 'behave', BIG_FONT)
-    s.arrow((57, 26), (93, 26), width=3)
-    s.center(75, 33, 'better', BIG_FONT)
+    # Late before, on time from now on.
+    for y, when, habit in ((5, 'before:', 'late'), (32, 'now:', 'on time')):
+        s.text(8, y, when, BIG_FONT)
+        s.text(68, y, habit, BIG_FONT)
+    s.cross(136, 14, size=5, width=3)
+    s.tick(131, 41, width=3)
+    s.line((8, 26), (141, 26))
 
 
 @picture('Get your act together')
 def get_your_act_together(s):
-    for sheet in (((1, 6), (13, 2), (18, 15), (6, 19)),
-                  ((21, 14), (35, 17), (32, 27), (18, 24)),
-                  ((2, 24), (15, 22), (17, 33), (4, 35))):
+    # The paperclip has the scattered notes put in order before the exams.
+    s.add('paperclip', 'happy', left=0)
+    for sheet in (((29, 6), (39, 2), (43, 14), (33, 18)),
+                  ((47, 14), (58, 17), (55, 27), (44, 24)),
+                  ((30, 24), (40, 22), (42, 33), (32, 35))):
         s.polygon(sheet, width=2)
-    s.polygon(((23, 1), (36, 4), (34, 10), (21, 7)), width=2)
-    for writing in (((7, 9), (12, 7)), ((8, 13), (13, 11)), ((23, 20), (30, 22)), ((6, 28), (12, 27)),
-                    ((7, 31), (13, 30)), ((26, 5), (31, 6))):
+    s.polygon(((47, 1), (58, 4), (56, 10), (45, 7)), width=2)
+    for writing in (((33, 9), (37, 7)), ((34, 13), (38, 11)), ((48, 20), (53, 22)), ((33, 28), (37, 27)),
+                    ((34, 31), (38, 30)), ((49, 5), (53, 6))):
         s.line(*writing)
-    s.center(19, 39, 'messy')
-    s.arrow((42, 20), (56, 20), width=3)
-    for left in (62, 78):
+    s.center(43, 39, 'messy')
+    s.arrow((62, 20), (72, 20), width=3)
+    for left in (78, 94):
         for top in (3, 20):
             _page(s, left, top)
-    label = s.center(72, 39, 'tidy')
-    s.tick(label.right + 4, 45)
-    s.add('paperclip', 'happy', pose='pointing', mirrored=True, right=s.width - 8)
+    label = s.center(86, 39, 'tidy')
+    s.tick(label.right + 2, 45)
+    # A plan for the exams, with its steps ticked off.
+    s.box(113, 1, 149, 51, width=2)
+    s.center(131, 3, 'exams')
+    for y in (23, 33, 43):
+        s.line((118, y), (132, y), width=2)
+        s.tick(136, y - 1)
 
 
 @picture('Hit the nail on the head')
 def hit_the_nail_on_the_head(s):
-    s.add('cow', 'wink', left=0)
     # An arrow in the very middle of the target.
-    for radius in (19, 12, 5):
-        s.circle(80, 31, radius, width=2)
-    s.circle(80, 31, 2, filled=True)
-    s.line((96, 6), (86, 22), width=5, fill=PAPER)
-    s.arrow((97, 5), (81, 30), width=2)
-    s.polygon(((92, 13), (91, 6), (96, 1), (97, 5), (102, 5), (98, 12)), filled=True)  # the feathers
-    s.center(126, 12, 'exactly', BIG_FONT)
-    s.center(126, 28, 'right!', BIG_FONT)
+    for radius, colour in ((22, RED), (16, PAPER), (10, RED), (4, PAPER)):
+        s.d.ellipse([38 - radius, 29 - radius, 38 + radius, 29 + radius], fill=colour, outline=INK)
+    s.line((56, 3), (44, 20), width=5, fill=PAPER)
+    s.arrow((57, 2), (39, 28), width=2)
+    s.polygon(((52, 10), (51, 4), (56, 0), (57, 3), (63, 3), (58, 10)), filled=True)  # the feathers
+    s.center(108, 10, 'exactly', BIG_FONT)
+    s.center(108, 27, 'right!', BIG_FONT)
 
 
 def _house(s, x, top):
@@ -122,7 +134,7 @@ def _bag(s, left, top):
 
 def _key(s, left, y):
     """A key lying flat, its ring on the left and its teeth underneath."""
-    s.circle(left + 6, y, 6, width=3)
-    s.line((left + 12, y), (left + 24, y), width=3)
-    s.box(left + 18, y, left + 19, y + 6, filled=True)
-    s.box(left + 23, y, left + 24, y + 6, filled=True)
+    s.circle(left + 6, y, 6, width=3, colour=RED)
+    s.line((left + 12, y), (left + 24, y), width=3, fill=RED)
+    s.box(left + 18, y, left + 19, y + 6, filled=True, colour=RED)
+    s.box(left + 23, y, left + 24, y + 6, filled=True, colour=RED)
