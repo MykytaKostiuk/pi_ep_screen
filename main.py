@@ -2,6 +2,7 @@ import logging
 import random
 import time
 
+from cache import RenderCache
 from config import load_config
 from display import Display
 from phrases import PHRASES
@@ -34,8 +35,7 @@ def main():
     logging.basicConfig(level=logging.INFO, format='%(asctime)s %(levelname)-8s %(message)s')
     config = load_config()
     logger.info('Loaded %s', config)
-    renderer = Renderer(config.phrases_per_screen, config.phrase_font_size,
-                        config.explanation_font_size, config.example_font_size)
+    screens = RenderCache(Renderer(config))
     page_count = len(paginate(PHRASES, config.phrases_per_screen))
     display = Display()
 
@@ -43,7 +43,7 @@ def main():
         for number, page in random_pages(PHRASES, config.phrases_per_screen):
             logger.info('Showing page %d of %d: %s', number, page_count,
                         ', '.join(phrase for phrase, *_ in page))
-            display.show(*renderer.render(page))
+            display.show(*screens.render(page))
             time.sleep(config.rotation_seconds)
     except KeyboardInterrupt:
         logger.info('Exit')
