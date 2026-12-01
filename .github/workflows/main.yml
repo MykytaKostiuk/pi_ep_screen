@@ -18,6 +18,8 @@ jobs:
 
     - name: Install dependencies
       run: uv sync
+      working-directory: phrases_computing
 
     - name: Run tests
       run: uv run python -m unittest discover
+      working-directory: phrases_computing

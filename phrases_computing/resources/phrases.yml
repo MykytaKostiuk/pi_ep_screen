@@ -1,0 +1,1608 @@
+# The idioms shown on the screen, read each time the app starts.
+# These are the 200 most useful ones, in the order of their rank (how often people say them,
+# whether learners need them, and whether they have a picture). The rest are in phrases_archive.yml.
+# Each entry needs a phrase, its type (such as idiom, proverb or phrasal verb),
+# its explanation and exactly three usage examples; the app shows one of them, picked at random.
+# The type is not shown on the screen.
+# Each phrase also needs a picture in scenes/, registered with the exact same phrase.
+# Put double quotes around a text that contains ": " or " #", or starts with a symbol.
+
+- phrase: Take it easy
+  type: idiom
+  explanation: to relax and not work too hard
+  examples:
+    - The doctor told me to take it easy this week.
+    - Take it easy on the stairs. Your knee is still sore.
+    - I'm taking it easy this weekend and doing nothing at all.
+
+- phrase: Keep an eye on
+  type: idiom
+  explanation: to watch something carefully
+  examples:
+    - Could you keep an eye on my bag for a minute?
+    - Please keep an eye on the soup while I answer the door.
+    - The nurse is keeping an eye on his temperature.
+
+- phrase: Sooner or later
+  type: idiom
+  explanation: at some point, for certain
+  examples:
+    - Sooner or later, he'll find out.
+    - You'll have to talk to her sooner or later.
+    - Sooner or later, every battery runs out.
+
+- phrase: Hang in there
+  type: idiom
+  explanation: do not give up
+  examples:
+    - I know this week is tough, but hang in there.
+    - Hang in there! The exams finish on Friday.
+    - She told the team to hang in there until help arrived.
+
+- phrase: Once upon a time
+  type: expression
+  explanation: a long time ago
+  examples:
+    - Once upon a time, this town had a busy port.
+    - Once upon a time, a little fox lived in the forest.
+    - Once upon a time, I wanted to be a pilot.
+
+- phrase: Sit tight
+  type: idiom
+  explanation: to stay where you are and wait
+  examples:
+    - Sit tight. The doctor will see you soon.
+    - The agent told us to sit tight until prices rise.
+    - Just sit tight while I fix the computer.
+
+- phrase: For the time being
+  type: idiom
+  explanation: for now, but not for ever
+  examples:
+    - You can use my desk for the time being.
+    - We're staying with friends for the time being.
+    - Let's keep the old rules for the time being.
+
+- phrase: Pull yourself together
+  type: idiom
+  explanation: to calm down and act normally
+  examples:
+    - Pull yourself together. The interview starts soon.
+    - He pulled himself together and walked on stage.
+    - Come on, pull yourself together. It's only a spider.
+
+- phrase: Long time no see
+  type: expression
+  explanation: we haven't met for ages
+  examples:
+    - Hi, Maria! Long time no see.
+    - Long time no see! How have you been?
+    - Long time no see. You haven't changed a bit.
+
+- phrase: Out of the blue
+  type: idiom
+  explanation: completely unexpectedly
+  examples:
+    - An old friend called me out of the blue.
+    - The offer came out of the blue on a quiet Tuesday.
+    - Out of the blue, my sister said she was moving to Spain.
+
+- phrase: Get out of hand
+  type: idiom
+  explanation: to become impossible to control
+  examples:
+    - The party got out of hand, and the police came.
+    - Don't let your spending get out of hand.
+    - The argument got out of hand very quickly.
+
+- phrase: Look on the bright side
+  type: idiom
+  explanation: to see the good in a bad situation
+  examples:
+    - "Look on the bright side: at least it didn't rain."
+    - "Your flight is late, but look on the bright side: you can read."
+    - Try to look on the bright side. You still have your health.
+
+- phrase: Around the clock
+  type: idiom
+  explanation: all day and all night
+  examples:
+    - Nurses look after the patients around the clock.
+    - The shop stays open around the clock.
+    - Firefighters worked around the clock to stop the fire.
+
+- phrase: Get the hang of it
+  type: idiom
+  explanation: to learn how to do something properly
+  examples:
+    - Driving felt hard at first, but now I'm getting the hang of it.
+    - Skateboarding is hard, but you'll get the hang of it.
+    - It took me a week to get the hang of the new software.
+
+- phrase: Out of your league
+  type: idiom
+  explanation: too good or too hard for you
+  examples:
+    - She's gorgeous, but she's out of my league.
+    - That mountain is out of your league.
+    - He felt out of his league among the experts.
+
+- phrase: Call the shots
+  type: idiom
+  explanation: to be the one who decides
+  examples:
+    - In this kitchen, the head chef calls the shots.
+    - Who calls the shots in your family?
+    - My manager calls the shots, so you'll have to ask her.
+
+- phrase: Cut to the chase
+  type: idiom
+  explanation: to get straight to the point
+  examples:
+    - "I'll cut to the chase: we need more money."
+    - Let's cut to the chase. How much does it cost?
+    - She cut to the chase and asked him to leave.
+
+- phrase: Time of your life
+  type: idiom
+  explanation: a period of great enjoyment
+  examples:
+    - We had the time of our lives in Spain.
+    - The kids are having the time of their lives at the fair.
+    - Thanks for the party. I had the time of my life.
+
+- phrase: Call it a day
+  type: idiom
+  explanation: to stop working for now
+  examples:
+    - We've been painting for hours. Let's call it a day.
+    - It's getting dark, so let's call it a day.
+    - After ten hours of work, they finally called it a day.
+
+- phrase: Love at first sight
+  type: idiom
+  explanation: falling in love the moment you meet
+  examples:
+    - For my parents, it was love at first sight.
+    - He says it was love at first sight when he met her.
+    - I don't believe in love at first sight.
+
+- phrase: Lend a hand
+  type: idiom
+  explanation: to help someone
+  examples:
+    - Could you lend me a hand with these boxes?
+    - Can anyone lend a hand with the tent?
+    - The people next door lent a hand after the storm.
+
+- phrase: Speak of the devil
+  type: idiom
+  explanation: said as the one you mention appears
+  examples:
+    - Speak of the devil, here comes Alex now!
+    - Speak of the devil! We were just talking about you.
+    - Speak of the devil, there's my phone. It's my mother.
+
+- phrase: You can say that again
+  type: expression
+  explanation: I completely agree with you
+  examples:
+    - This soup is amazing. You can say that again!
+    - It's so hot in here. You can say that again!
+    - "He said the film was too long, and I told him: you can say that again."
+
+- phrase: Time after time
+  type: idiom
+  explanation: again and again
+  examples:
+    - I've told you time after time to close the gate.
+    - Time after time, he forgot his keys.
+    - The old car broke down time after time.
+
+- phrase: In the long run
+  type: idiom
+  explanation: over a long period of time
+  examples:
+    - Good shoes save money in the long run.
+    - Exercise pays off in the long run.
+    - In the long run, the new road will save time.
+
+- phrase: The moment of truth
+  type: idiom
+  explanation: the time when the result is revealed
+  examples:
+    - Open the envelope. It's the moment of truth.
+    - The moment of truth came when the jury returned.
+    - Before the race, he felt nervous. The moment of truth was close.
+
+- phrase: Time flies
+  type: proverb
+  explanation: time passes very quickly
+  examples:
+    - Is it midnight already? Time flies!
+    - Time flies when you're having fun.
+    - It's already June. How time flies!
+
+- phrase: Easy does it
+  type: idiom
+  explanation: be careful and go slowly
+  examples:
+    - Easy does it. The shelf is heavy.
+    - Easy does it. Don't spill the milk.
+    - Easy does it, or you'll break the handle.
+
+- phrase: Make a long story short
+  type: idiom
+  explanation: to tell only the main point
+  examples:
+    - To make a long story short, we missed the flight.
+    - To make a long story short, I got the job.
+    - "Let me make a long story short: the bus broke down."
+
+- phrase: Pull someone's leg
+  type: idiom
+  explanation: to joke by saying something untrue
+  examples:
+    - Relax, I'm only pulling your leg.
+    - Are you serious, or are you pulling my leg?
+    - He likes to pull his sister's leg about her cooking.
+
+- phrase: Cut someone some slack
+  type: idiom
+  explanation: to be less strict with someone
+  examples:
+    - Cut him some slack. It's his first day.
+    - Please cut me some slack. I've been ill.
+    - The teacher cut the class some slack before the holidays.
+
+- phrase: Make ends meet
+  type: idiom
+  explanation: to have just enough money to live
+  examples:
+    - Even with two jobs, she can barely make ends meet.
+    - Prices are rising, and many families struggle to make ends meet.
+    - He drives a taxi at night to make ends meet.
+
+- phrase: Give the benefit of the doubt
+  type: idiom
+  explanation: to believe someone without proof
+  examples:
+    - I'll give you the benefit of the doubt this time.
+    - She said she was ill, and I gave her the benefit of the doubt.
+    - Please give me the benefit of the doubt. I didn't know.
+
+- phrase: Standing your ground
+  type: idiom
+  explanation: refusing to give way
+  examples:
+    - She is standing her ground on the price.
+    - The union is standing its ground in the talks.
+    - Stand your ground. Don't let them push you around.
+
+- phrase: Getting the show on the road
+  type: idiom
+  explanation: putting a plan into action
+  examples:
+    - Everyone is here, so let's start getting the show on the road.
+    - Let's get the show on the road. The bus leaves at nine.
+    - After months of planning, they are getting the show on the road.
+
+- phrase: In a nutshell
+  type: idiom
+  explanation: said in just a few words
+  examples:
+    - In a nutshell, the project is late and over budget.
+    - In a nutshell, we need more time and more money.
+    - Can you explain the plan in a nutshell?
+
+- phrase: Back to square one
+  type: idiom
+  explanation: starting again from the beginning
+  examples:
+    - The test failed, so we're back to square one.
+    - The key broke in the lock, so we're back to square one.
+    - We lost all the data, and now we're back to square one.
+
+- phrase: Beat around the bush
+  type: idiom
+  explanation: to avoid the main point
+  examples:
+    - Stop beating around the bush and tell me what happened.
+    - Don't beat around the bush. Did you break the vase?
+    - He beat around the bush before asking for a loan.
+
+- phrase: See eye to eye
+  type: idiom
+  explanation: to agree with someone
+  examples:
+    - My boss and I don't always see eye to eye.
+    - The two sisters rarely see eye to eye on politics.
+    - We finally see eye to eye on the budget.
+
+- phrase: Go with the flow
+  type: idiom
+  explanation: to accept things as they happen
+  examples:
+    - We had no plan, so we just went with the flow.
+    - I don't mind where we eat. I'll go with the flow.
+    - Just go with the flow and enjoy the trip.
+
+- phrase: In the wrong place at the wrong time
+  type: idiom
+  explanation: unluckily present when trouble starts
+  examples:
+    - He was just in the wrong place at the wrong time.
+    - The tourist was in the wrong place at the wrong time.
+    - I was in the wrong place at the wrong time and got splashed.
+
+- phrase: This day and age
+  type: idiom
+  explanation: the present time
+  examples:
+    - In this day and age, everyone has a phone.
+    - In this day and age, nobody writes letters.
+    - It's odd to see a typewriter in this day and age.
+
+- phrase: Better late than never
+  type: proverb
+  explanation: late is still better than not at all
+  examples:
+    - Your card arrived a week after my birthday, but better late than never.
+    - You finally called! Well, better late than never.
+    - He apologised a year later, but better late than never.
+
+- phrase: Break the ice
+  type: idiom
+  explanation: to make people relax when they meet
+  examples:
+    - He told a joke to break the ice at the start of the meeting.
+    - A funny question can break the ice at a party.
+    - She brought cookies to break the ice with the new neighbours.
+
+- phrase: Off the top of your head
+  type: idiom
+  explanation: without checking or thinking long
+  examples:
+    - Off the top of my head, I'd say fifty people came.
+    - I can't name them off the top of my head.
+    - Can you give me a price off the top of your head?
+
+- phrase: Head over heels in love
+  type: idiom
+  explanation: very much in love
+  examples:
+    - They are head over heels in love.
+    - He is head over heels in love with the girl next door.
+    - She fell head over heels in love at nineteen.
+
+- phrase: Get your act together
+  type: idiom
+  explanation: to start being organised
+  examples:
+    - You need to get your act together before the exams.
+    - If you want that job, you'd better get your act together.
+    - The team finally got its act together and won.
+
+- phrase: The last straw
+  type: idiom
+  explanation: the one problem too many
+  examples:
+    - When he was late again, it was the last straw.
+    - The broken heater was the last straw, so we moved out.
+    - Losing my keys again was the last straw.
+
+- phrase: Jump the gun
+  type: idiom
+  explanation: to act too early
+  examples:
+    - We jumped the gun by booking flights before the dates were fixed.
+    - Don't jump the gun. We don't know the results yet.
+    - The runner jumped the gun and had to start again.
+
+- phrase: Wouldn't be caught dead
+  type: idiom
+  explanation: would never agree to do something
+  examples:
+    - I wouldn't be caught dead in that hat.
+    - He wouldn't be caught dead at a karaoke bar.
+    - I wouldn't be caught dead wearing socks with sandals.
+
+- phrase: In the blink of an eye
+  type: idiom
+  explanation: extremely quickly
+  examples:
+    - The holiday was over in the blink of an eye.
+    - The cat was gone in the blink of an eye.
+    - Children grow up in the blink of an eye.
+
+- phrase: Sweet tooth
+  type: idiom
+  explanation: a love of sugary food
+  examples:
+    - I have a sweet tooth, so I'll take the cake.
+    - My brother has a sweet tooth and eats candy daily.
+    - She has a sweet tooth, so she always orders dessert.
+
+- phrase: Spill the beans
+  type: idiom
+  explanation: to reveal a secret
+  examples:
+    - Someone spilled the beans about the surprise party.
+    - Don't spill the beans about my birthday present.
+    - Come on, spill the beans. What did she say?
+
+- phrase: Make my day
+  type: idiom
+  explanation: to make someone really happy
+  examples:
+    - Your kind message really made my day.
+    - A free coffee? You just made my day.
+    - Seeing my old friend at the station made my day.
+
+- phrase: Pride and joy
+  type: idiom
+  explanation: something you are very proud of
+  examples:
+    - His old motorbike is his pride and joy.
+    - She is the pride and joy of her family.
+    - The garden is Grandma's pride and joy.
+
+- phrase: Under the weather
+  type: idiom
+  explanation: feeling slightly ill
+  examples:
+    - I'm a bit under the weather, so I'll stay at home today.
+    - She felt under the weather and left work early.
+    - He has been under the weather all week.
+
+- phrase: Time is of the essence
+  type: idiom
+  explanation: speed is very important
+  examples:
+    - Send it today, as time is of the essence.
+    - The patient needs help fast, as time is of the essence.
+    - In a fire, time is of the essence.
+
+- phrase: Time is money
+  type: proverb
+  explanation: time is valuable, so don't waste it
+  examples:
+    - Please be quick. Time is money.
+    - Taxis charge by the minute, because time is money.
+    - In his business, time is money.
+
+- phrase: Bide your time
+  type: idiom
+  explanation: to wait for the right moment
+  examples:
+    - She is biding her time until a better job comes up.
+    - He is biding his time before he asks for a raise.
+    - Bide your time and wait for a better offer.
+
+- phrase: Save for a rainy day
+  type: idiom
+  explanation: to keep money for future needs
+  examples:
+    - I save a little each month for a rainy day.
+    - Save some of your pay for a rainy day.
+    - Grandpa always saved for a rainy day.
+
+- phrase: White lie
+  type: idiom
+  explanation: a small lie told to be kind
+  examples:
+    - I told a white lie and said I loved the gift.
+    - A white lie to spare her feelings is not a crime.
+    - He told a white lie about liking the soup.
+
+- phrase: In the heat of the moment
+  type: idiom
+  explanation: while carried away by strong feelings
+  examples:
+    - I said it in the heat of the moment. I'm sorry.
+    - In the heat of the moment, he threw the phone.
+    - Don't decide in the heat of the moment.
+
+- phrase: Kill two birds with one stone
+  type: idiom
+  explanation: to achieve two things at once
+  examples:
+    - I cycle to work and kill two birds with one stone.
+    - Let's kill two birds with one stone and shop on the way home.
+    - I'll kill two birds with one stone and visit Gran on my trip.
+
+- phrase: So far, so good
+  type: expression
+  explanation: all is going well up to now
+  examples:
+    - We're halfway up the hill, and so far, so good.
+    - I started the engine, and so far, so good.
+    - "My first week at college was fine: so far, so good."
+
+- phrase: Your days are numbered
+  type: idiom
+  explanation: you will not last much longer
+  examples:
+    - The old printer's days are numbered.
+    - If you keep missing work, your days are numbered.
+    - The old bridge's days are numbered.
+
+- phrase: Crack of dawn
+  type: idiom
+  explanation: very early in the morning
+  examples:
+    - We left at the crack of dawn.
+    - The farmer gets up at the crack of dawn.
+    - We had to leave at the crack of dawn to catch the flight.
+
+- phrase: Neck of the woods
+  type: idiom
+  explanation: a place or area, usually near you
+  examples:
+    - What brings you to our neck of the woods?
+    - Do you live in this neck of the woods?
+    - He's from my neck of the woods.
+
+- phrase: Break even
+  type: idiom
+  explanation: to neither gain nor lose money
+  examples:
+    - After a year of hard work, the shop finally broke even.
+    - The cafe needs ten customers a day just to break even.
+    - We hope to break even by the end of the year.
+
+- phrase: Wrap your head around something
+  type: idiom
+  explanation: to manage to understand something
+  examples:
+    - I can't wrap my head around these tax rules.
+    - It took me a week to wrap my head around the news.
+    - Can you help me wrap my head around this problem?
+
+- phrase: Read between the lines
+  type: idiom
+  explanation: to find the hidden meaning
+  examples:
+    - Reading between the lines, I think he's unhappy.
+    - Read between the lines. She doesn't want to go.
+    - His email sounds polite, but you must read between the lines.
+
+- phrase: Barking up the wrong tree
+  type: idiom
+  explanation: choosing the wrong person or cause
+  examples:
+    - If you think I took your pen, you're barking up the wrong tree.
+    - If you blame the cat, you're barking up the wrong tree.
+    - The police were barking up the wrong tree for weeks.
+
+- phrase: Think outside the box
+  type: idiom
+  explanation: to find new, creative ideas
+  examples:
+    - We need to think outside the box to solve this.
+    - Think outside the box. Maybe we can use a different tool.
+    - The designer thinks outside the box, so her ideas are fresh.
+
+- phrase: Having your heart set on something
+  type: idiom
+  explanation: wanting something very much
+  examples:
+    - He has his heart set on becoming a pilot.
+    - She has her heart set on a red bike.
+    - Don't have your heart set on winning. It's your first race.
+
+- phrase: In the nick of time
+  type: idiom
+  explanation: just before it is too late
+  examples:
+    - We got to the station in the nick of time.
+    - The ambulance arrived in the nick of time.
+    - He caught the vase in the nick of time.
+
+- phrase: Your guess is as good as mine
+  type: expression
+  explanation: I don't know any more than you do
+  examples:
+    - Why is the shop closed? Your guess is as good as mine.
+    - Where is the manager? Your guess is as good as mine.
+    - When will the train come? Your guess is as good as mine.
+
+- phrase: Turn over a new leaf
+  type: idiom
+  explanation: to start behaving better
+  examples:
+    - He turned over a new leaf and stopped being late.
+    - After the accident, she turned over a new leaf.
+    - This year I'm turning over a new leaf and exercising daily.
+
+- phrase: Cut corners
+  type: idiom
+  explanation: to do something cheaply or carelessly
+  examples:
+    - The builders cut corners, and now the roof leaks.
+    - Never cut corners when you fix a car's brakes.
+    - The company cut corners to save money.
+
+- phrase: First out of the gate
+  type: idiom
+  explanation: the first to make a start
+  examples:
+    - Our company was first out of the gate with the new idea.
+    - Our rival was first out of the gate, and we are still catching up.
+    - The new phone was first out of the gate this year.
+
+- phrase: Blue collar
+  type: idiom
+  explanation: doing manual work
+  examples:
+    - He comes from a blue collar family of builders.
+    - Blue collar workers keep the city running.
+    - My grandfather had a blue collar job at the docks.
+
+- phrase: To make matters worse
+  type: expression
+  explanation: and what made it even worse
+  examples:
+    - It rained all day, and to make matters worse, we lost the map.
+    - To make matters worse, the bus broke down.
+    - He was late, and to make matters worse, he forgot the tickets.
+
+- phrase: Get it out of your system
+  type: idiom
+  explanation: to do something to lose the urge
+  examples:
+    - Let him shout. He needs to get it out of his system.
+    - I ate a huge cake to get it out of my system.
+    - Go for a run and get it out of your system.
+
+- phrase: Off the hook
+  type: idiom
+  explanation: no longer in trouble or responsible
+  examples:
+    - The meeting was cancelled, so I'm off the hook.
+    - The boss believed me, so I'm off the hook.
+    - He let me off the hook with just a warning.
+
+- phrase: On the ball
+  type: idiom
+  explanation: alert and quick to understand
+  examples:
+    - Our new assistant is really on the ball.
+    - She is really on the ball when it comes to money.
+    - Wake up! You need to be on the ball today.
+
+- phrase: On time
+  type: idiom
+  explanation: not late
+  examples:
+    - The meeting started on time.
+    - Please be on time tomorrow. We start at eight.
+    - The train was on time for once.
+
+- phrase: Piece of cake
+  type: idiom
+  explanation: something very easy to do
+  examples:
+    - The test was a piece of cake. I finished early.
+    - Don't worry about the test. It's a piece of cake.
+    - Baking bread is a piece of cake once you know how.
+
+- phrase: Ring a bell
+  type: idiom
+  explanation: to sound familiar
+  examples:
+    - Her name rings a bell, but I can't place her.
+    - The title rings a bell, but I haven't read the book.
+    - Does the name Carter ring a bell?
+
+- phrase: Rock the boat
+  type: idiom
+  explanation: to cause trouble in a calm situation
+  examples:
+    - Everyone is happy, so don't rock the boat.
+    - She didn't want to rock the boat by complaining.
+    - The new rule might rock the boat.
+
+- phrase: True colours
+  type: idiom
+  explanation: a person's real character
+  examples:
+    - He showed his true colours when we needed help.
+    - You see people's true colours when things get tough.
+    - Her true colours showed when she refused to share.
+
+- phrase: Twist someone's arm
+  type: idiom
+  explanation: to talk someone into doing something
+  examples:
+    - I didn't want to go, but they twisted my arm.
+    - OK, twist my arm. I'll have another slice.
+    - They twisted his arm, and he joined the trip.
+
+- phrase: Up in the air
+  type: idiom
+  explanation: not yet decided
+  examples:
+    - Our holiday plans are still up in the air.
+    - Whether we go camping is still up in the air.
+    - The date of the wedding is up in the air.
+
+- phrase: Break a leg
+  type: idiom
+  explanation: good luck, especially before a show
+  examples:
+    - You're on stage in five minutes. Break a leg!
+    - Break a leg tonight, Sam! You'll be great.
+    - I told my friend to break a leg before her audition.
+
+- phrase: All ears
+  type: idiom
+  explanation: eager to listen
+  examples:
+    - Tell me what happened. I'm all ears.
+    - Do you have news? I'm all ears.
+    - The kids were all ears when Grandpa told his story.
+
+- phrase: Around the corner
+  type: idiom
+  explanation: going to happen soon
+  examples:
+    - Pack your sun cream. Summer is just around the corner.
+    - The bakery is just around the corner.
+    - Big changes are around the corner for the company.
+
+- phrase: Get cold feet
+  type: idiom
+  explanation: to become too nervous to go ahead
+  examples:
+    - He got cold feet the day before the wedding.
+    - Many brides get cold feet before the big day.
+    - I wanted to jump, but I got cold feet at the edge.
+
+- phrase: Grey area
+  type: idiom
+  explanation: something unclear or not defined
+  examples:
+    - The rules about this are a grey area.
+    - Using a friend's photo is a grey area legally.
+    - The rule is a grey area, so ask the teacher.
+
+- phrase: Hit the road
+  type: idiom
+  explanation: to leave and start a journey
+  examples:
+    - It's getting late, so we should hit the road.
+    - We have a long drive ahead, so let's hit the road at six.
+    - After lunch, the band hit the road again.
+
+- phrase: In the same boat
+  type: idiom
+  explanation: facing the same problem
+  examples:
+    - None of us has been paid, so we're all in the same boat.
+    - I can't pay the rent either, so we're in the same boat.
+    - "She and I are in the same boat: both of us lost our jobs."
+
+- phrase: On the same page
+  type: idiom
+  explanation: sharing the same understanding
+  examples:
+    - Let's talk it over to make sure we're on the same page.
+    - The two teams need to get on the same page.
+    - I'm not sure we're on the same page about the budget.
+
+- phrase: Pull the plug
+  type: idiom
+  explanation: to bring something to an end
+  examples:
+    - The sponsor pulled the plug on the show.
+    - The director pulled the plug on the film.
+    - Let's pull the plug on this plan before we lose more money.
+
+- phrase: Tie the knot
+  type: idiom
+  explanation: to get married
+  examples:
+    - They plan to tie the knot in June.
+    - My cousin and his partner tied the knot in a garden.
+    - They're tying the knot next spring.
+
+- phrase: Catch someone red-handed
+  type: idiom
+  explanation: to catch someone in the act
+  examples:
+    - We caught him red-handed with his hand in the biscuit tin.
+    - The guard caught the thief red-handed.
+    - My mother caught me red-handed with the cookies.
+
+- phrase: Miss the boat
+  type: idiom
+  explanation: to lose your chance
+  examples:
+    - Tickets sold out in an hour, so we missed the boat.
+    - If you don't apply now, you'll miss the boat.
+    - Investors who waited too long missed the boat.
+
+- phrase: The elephant in the room
+  type: idiom
+  explanation: an obvious problem nobody mentions
+  examples:
+    - Nobody mentioned the missing money. It was the elephant in the room.
+    - "Let's talk about the elephant in the room: our debt."
+    - His illness was the elephant in the room at dinner.
+
+- phrase: In due course
+  type: idiom
+  explanation: at the proper time
+  examples:
+    - You will get your results in due course.
+    - The manager will contact you in due course.
+    - Your parcel will arrive in due course.
+
+- phrase: Golden opportunity
+  type: idiom
+  explanation: an excellent, rare chance
+  examples:
+    - This job abroad is a golden opportunity.
+    - Meeting the director was a golden opportunity.
+    - Don't waste this golden opportunity to learn Spanish.
+
+- phrase: In the right place at the right time
+  type: idiom
+  explanation: lucky enough to get a chance
+  examples:
+    - She got the part by being in the right place at the right time.
+    - He became rich by being in the right place at the right time.
+    - Success often means being in the right place at the right time.
+
+- phrase: Hour of need
+  type: idiom
+  explanation: a time when help is badly needed
+  examples:
+    - My neighbours helped me in my hour of need.
+    - A true friend helps you in your hour of need.
+    - The village came together in its hour of need.
+
+- phrase: Works like a charm
+  type: idiom
+  explanation: works extremely well
+  examples:
+    - This old recipe works like a charm.
+    - Try this cream. It works like a charm.
+    - The new lock worked like a charm.
+
+- phrase: Smell a rat
+  type: idiom
+  explanation: to suspect that something is wrong
+  examples:
+    - The offer was too good, so I smelled a rat.
+    - When he saw the open door, he smelled a rat.
+    - The teacher smelled a rat when both essays matched.
+
+- phrase: Off your rocker
+  type: idiom
+  explanation: crazy
+  examples:
+    - You want to walk there? You're off your rocker!
+    - Are you off your rocker? It's freezing out there!
+    - People thought he was off his rocker when he bought a camel.
+
+- phrase: Keeping up appearances
+  type: idiom
+  explanation: hiding problems behind a good front
+  examples:
+    - They are broke but still keeping up appearances.
+    - He lost his job but kept up appearances for months.
+    - Keeping up appearances is exhausting.
+
+- phrase: Hit the sack
+  type: idiom
+  explanation: to go to bed
+  examples:
+    - It's past midnight, so I'm going to hit the sack.
+    - I'm exhausted. I'm going to hit the sack early.
+    - The kids hit the sack at eight.
+
+- phrase: It takes one to know one
+  type: expression
+  explanation: you are as bad as the one you criticise
+  examples:
+    - You call me lazy? It takes one to know one!
+    - He says I'm a gossip, but it takes one to know one.
+    - She called me a liar, and I said, it takes one to know one.
+
+- phrase: Pressed for time
+  type: idiom
+  explanation: in a hurry
+  examples:
+    - I'd love to chat, but I'm pressed for time.
+    - I'm pressed for time, so I'll just have a salad.
+    - If you're pressed for time, send an email instead.
+
+- phrase: Tongue-tied
+  type: adjective
+  explanation: too shy or nervous to speak
+  examples:
+    - I got tongue-tied when I met the singer.
+    - He was tongue-tied on his first date.
+    - I always get tongue-tied when I speak in public.
+
+- phrase: In hot water
+  type: idiom
+  explanation: in serious trouble
+  examples:
+    - She was in hot water for sharing the password.
+    - He's in hot water with his boss for missing the meeting.
+    - You'll be in hot water if my mother finds out.
+
+- phrase: Teacher's pet
+  type: idiom
+  explanation: the teacher's favourite pupil
+  examples:
+    - Nobody likes being called the teacher's pet.
+    - The new boy was the teacher's pet by Friday.
+    - She never wanted to be the teacher's pet.
+
+- phrase: Whole nine yards
+  type: idiom
+  explanation: everything, all of it
+  examples:
+    - We had a party with a band, a cake, the whole nine yards.
+    - "They gave us the whole nine yards: flowers, music and a limo."
+    - If you want a pizza, get the whole nine yards with extra cheese.
+
+- phrase: Pulling out all the stops
+  type: idiom
+  explanation: making every possible effort
+  examples:
+    - We're pulling out all the stops for the wedding.
+    - The chef is pulling out all the stops for tonight's dinner.
+    - We pulled out all the stops to find the lost dog.
+
+- phrase: On thin ice
+  type: idiom
+  explanation: in a risky situation
+  examples:
+    - You're on thin ice after missing two deadlines.
+    - Be careful what you say. You're on thin ice with her.
+    - The company is on thin ice after the scandal.
+
+- phrase: Keep your chin up
+  type: idiom
+  explanation: to stay cheerful in hard times
+  examples:
+    - Keep your chin up. Things will get better.
+    - Keep your chin up. You'll find a new job.
+    - She kept her chin up even when things went wrong.
+
+- phrase: No time like the present
+  type: proverb
+  explanation: it is best to act right now
+  examples:
+    - Let's start today. There's no time like the present.
+    - Why wait until Monday? There's no time like the present.
+    - No time like the present to learn to swim.
+
+- phrase: Against the clock
+  type: idiom
+  explanation: in a hurry, with little time left
+  examples:
+    - We were working against the clock to finish before noon.
+    - The rescuers raced against the clock.
+    - It was a race against the clock to finish the project.
+
+- phrase: At the drop of a hat
+  type: idiom
+  explanation: at once, without hesitating
+  examples:
+    - She would move to Italy at the drop of a hat.
+    - He argues at the drop of a hat.
+    - My dog will run after a ball at the drop of a hat.
+
+- phrase: Cost an arm and a leg
+  type: idiom
+  explanation: to be very expensive
+  examples:
+    - That new car must have cost an arm and a leg.
+    - Concert tickets cost an arm and a leg these days.
+    - Repairing the roof cost us an arm and a leg.
+
+- phrase: A blessing in disguise
+  type: idiom
+  explanation: a good thing that first seemed bad
+  examples:
+    - Losing that job was a blessing in disguise.
+    - Missing that train was a blessing in disguise.
+    - The rain turned out to be a blessing in disguise for the farm.
+
+- phrase: Here today, gone tomorrow
+  type: proverb
+  explanation: good things may not last
+  examples:
+    - Spend wisely. Money is here today, gone tomorrow.
+    - Fashion is here today, gone tomorrow.
+    - Those summer jobs are here today, gone tomorrow.
+
+- phrase: Best of both worlds
+  type: idiom
+  explanation: two advantages at the same time
+  examples:
+    - Working from home two days a week gives me the best of both worlds.
+    - Living near the beach and the city gives us the best of both worlds.
+    - A small farm with fast internet is the best of both worlds.
+
+- phrase: Bite off more than you can chew
+  type: idiom
+  explanation: to take on a task that is too big
+  examples:
+    - I bit off more than I could chew by joining three clubs.
+    - Don't bite off more than you can chew with three jobs.
+    - He bit off more than he could chew when he agreed to cook for fifty.
+
+- phrase: Judge a book by its cover
+  type: idiom
+  explanation: to judge by looks alone
+  examples:
+    - The cafe looks plain, but don't judge a book by its cover.
+    - He looks rough, but don't judge a book by its cover.
+    - You shouldn't judge a book by its cover.
+
+- phrase: The ship has sailed
+  type: idiom
+  explanation: the chance has gone
+  examples:
+    - I wanted to buy that house, but the ship has sailed.
+    - She wanted to apologise, but the ship has sailed.
+    - Applications closed on Friday, so that ship has sailed.
+
+- phrase: Play it by ear
+  type: idiom
+  explanation: to decide as things happen
+  examples:
+    - We have no plan. Let's play it by ear.
+    - I'll play it by ear and see how I feel.
+    - Don't book anything yet. We'll play it by ear.
+
+- phrase: Elvis has left the building
+  type: expression
+  explanation: the show is over
+  examples:
+    - That was the last song. Elvis has left the building.
+    - The show is finished. Elvis has left the building!
+    - The star left by the back door. Elvis has left the building.
+
+- phrase: Hear it on the grapevine
+  type: idiom
+  explanation: to hear something as gossip
+  examples:
+    - I heard it on the grapevine that you're leaving.
+    - I heard on the grapevine that the cafe is closing.
+    - How did you know? I heard it on the grapevine.
+
+- phrase: Turn back the hands of time
+  type: idiom
+  explanation: to return to the past
+  examples:
+    - I wish I could turn back the hands of time.
+    - If only we could turn back the hands of time.
+    - She would turn back the hands of time and study harder.
+
+- phrase: Rain on someone's parade
+  type: idiom
+  explanation: to spoil someone's happy moment
+  examples:
+    - Sorry to rain on your parade, but the show is cancelled.
+    - She didn't want to rain on his parade.
+    - Don't rain on my parade. I'm happy today.
+
+- phrase: Shed light on something
+  type: idiom
+  explanation: to help explain something
+  examples:
+    - The report sheds light on why the bridge fell.
+    - Can you shed some light on this mystery?
+    - New photos shed light on the old crime.
+
+- phrase: Swallow your pride
+  type: idiom
+  explanation: to accept something humbling
+  examples:
+    - Swallow your pride and ask for help.
+    - He swallowed his pride and said sorry.
+    - Sometimes you have to swallow your pride and ask for directions.
+
+- phrase: Through thick and thin
+  type: idiom
+  explanation: in good times and bad times
+  examples:
+    - My best friend stayed with me through thick and thin.
+    - They've been together through thick and thin.
+    - A real fan supports the team through thick and thin.
+
+- phrase: Taste of your own medicine
+  type: idiom
+  explanation: being treated as you treat others
+  examples:
+    - The prankster got a taste of his own medicine.
+    - Now he knows how I felt. It's a taste of his own medicine.
+    - The bully got a taste of his own medicine.
+
+- phrase: Steal someone's thunder
+  type: idiom
+  explanation: to take the praise meant for another
+  examples:
+    - She announced her news first and stole my thunder.
+    - Don't steal her thunder. It's her big day.
+    - The opening act stole the star's thunder.
+
+- phrase: Penny for your thoughts
+  type: expression
+  explanation: asking what someone is thinking
+  examples:
+    - You're very quiet. A penny for your thoughts?
+    - You look worried. Penny for your thoughts?
+    - A penny for your thoughts, Anna. You've been quiet all day.
+
+- phrase: Foot in the door
+  type: idiom
+  explanation: a small start that may lead further
+  examples:
+    - The summer job got her foot in the door.
+    - An internship is a good way to get your foot in the door.
+    - He took any job to get a foot in the door.
+
+- phrase: Leave no stone unturned
+  type: idiom
+  explanation: to try every possible way
+  examples:
+    - The police left no stone unturned in the search.
+    - We'll leave no stone unturned to find your dog.
+    - She left no stone unturned to learn the truth.
+
+- phrase: You live and learn
+  type: expression
+  explanation: we learn from our mistakes
+  examples:
+    - I wore sandals in the snow once. You live and learn.
+    - I trusted him and lost money. Oh well, you live and learn.
+    - You live and learn. Next time I'll check the date.
+
+- phrase: White as a sheet
+  type: simile
+  explanation: very pale with fear or shock
+  examples:
+    - You're as white as a sheet. What happened?
+    - She went white as a sheet when she saw the bill.
+    - He turned as white as a sheet after the scare.
+
+- phrase: Only time will tell
+  type: proverb
+  explanation: the answer will be known later
+  examples:
+    - Will the plan work? Only time will tell.
+    - Will he win the election? Only time will tell.
+    - Only time will tell if the new coach is a good choice.
+
+- phrase: Making a go of it
+  type: idiom
+  explanation: trying hard to succeed at something
+  examples:
+    - They moved to the farm and are making a go of it.
+    - Opening a bakery is hard, but they are making a go of it.
+    - Her little shop is making a go of it.
+
+- phrase: A tough nut to crack
+  type: idiom
+  explanation: a very hard problem to solve
+  examples:
+    - This puzzle is a tough nut to crack.
+    - The new boss is a tough nut to crack.
+    - Math was always a tough nut to crack for me.
+
+- phrase: Match made in heaven
+  type: idiom
+  explanation: a perfect pair
+  examples:
+    - Cheese and apple are a match made in heaven.
+    - Those two actors are a match made in heaven.
+    - Coffee and a book are a match made in heaven.
+
+- phrase: Make the grade
+  type: idiom
+  explanation: to reach the required standard
+  examples:
+    - He trained hard but didn't make the grade.
+    - Only three of the players made the grade.
+    - She studied nights to make the grade.
+
+- phrase: Cash cow
+  type: idiom
+  explanation: a steady source of income
+  examples:
+    - The old product is still the company's cash cow.
+    - The coffee shop is the cash cow of the hotel.
+    - Their old song is still a cash cow.
+
+- phrase: Go the extra mile
+  type: idiom
+  explanation: to do more than is expected
+  examples:
+    - The staff went the extra mile to make us feel welcome.
+    - She always goes the extra mile for her clients.
+    - If you go the extra mile, people will notice.
+
+- phrase: It's not rocket science
+  type: idiom
+  explanation: it is not hard to understand
+  examples:
+    - Follow the steps. It's not rocket science.
+    - Setting up the router is easy. It's not rocket science.
+    - Don't worry about the form. It's not rocket science.
+
+- phrase: Rule of thumb
+  type: idiom
+  explanation: a simple practical guideline
+  examples:
+    - As a rule of thumb, cook rice in twice as much water.
+    - A good rule of thumb is to save ten percent.
+    - As a rule of thumb, bread bakes in thirty minutes.
+
+- phrase: Back to the drawing board
+  type: idiom
+  explanation: to start again after a failure
+  examples:
+    - The design was rejected, so it's back to the drawing board.
+    - The first test failed, so it's back to the drawing board.
+    - They must go back to the drawing board and rethink the plan.
+
+- phrase: Cold shoulder
+  type: idiom
+  explanation: being ignored on purpose
+  examples:
+    - She gave me the cold shoulder all evening.
+    - He gave his ex the cold shoulder at the party.
+    - After the argument, she got the cold shoulder from her team.
+
+- phrase: Bite the bullet
+  type: idiom
+  explanation: to face something unpleasant bravely
+  examples:
+    - I hate dentists, but I'll bite the bullet and book a visit.
+    - I'll bite the bullet and tell my boss the truth.
+    - He bit the bullet and had the tooth pulled.
+
+- phrase: Stick to your guns
+  type: idiom
+  explanation: to keep your opinion despite pressure
+  examples:
+    - He stuck to his guns despite the criticism.
+    - Stick to your guns. You're right.
+    - The mayor stuck to her guns on the new rule.
+
+- phrase: Devil's advocate
+  type: idiom
+  explanation: one who argues the other side
+  examples:
+    - "Let me play devil's advocate: what if it fails?"
+    - I'm just playing devil's advocate. Let's hear the other side.
+    - She plays devil's advocate in every meeting.
+
+- phrase: Kept in the dark
+  type: idiom
+  explanation: not told what is going on
+  examples:
+    - The staff were kept in the dark about the sale.
+    - Don't keep me in the dark. What happened?
+    - The patients were kept in the dark about the risks.
+
+- phrase: Too much time on your hands
+  type: idiom
+  explanation: not having enough to do
+  examples:
+    - You ironed your socks? You've got too much time on your hands.
+    - He has too much time on his hands since he retired.
+    - Too much time on your hands makes you invent silly projects.
+
+- phrase: Raring to go
+  type: idiom
+  explanation: very eager to start
+  examples:
+    - The team is packed and raring to go.
+    - After a good night's sleep, I'm raring to go.
+    - The kids were raring to go on the first day of camp.
+
+- phrase: Not your cup of tea
+  type: idiom
+  explanation: not something you like
+  examples:
+    - Horror films are not my cup of tea.
+    - Sailing isn't really his cup of tea.
+    - I tried opera, but it's not my cup of tea.
+
+- phrase: Dwell on the past
+  type: idiom
+  explanation: to think too much about what is gone
+  examples:
+    - Try not to dwell on the past.
+    - It's hard not to dwell on the past after a breakup.
+    - Don't dwell on the past. Look ahead.
+
+- phrase: Back to basics
+  type: idiom
+  explanation: returning to simple, proven ways
+  examples:
+    - The new coach took the team back to basics.
+    - "To improve your writing, go back to basics: short sentences."
+    - The chef went back to basics with a simple soup.
+
+- phrase: Fish out of water
+  type: idiom
+  explanation: someone who feels out of place
+  examples:
+    - At the fancy party, I felt like a fish out of water.
+    - She felt like a fish out of water at the new school.
+    - A city boy on a farm is a fish out of water.
+
+- phrase: Cross that bridge when you come to it
+  type: proverb
+  explanation: deal with a problem only if it comes
+  examples:
+    - It may not happen. We'll cross that bridge when we come to it.
+    - What if it rains? We'll cross that bridge when we come to it.
+    - Let's cross that bridge when we come to it.
+
+- phrase: A drop in the ocean
+  type: idiom
+  explanation: far too little to make a difference
+  examples:
+    - Our donation is a drop in the ocean; they need millions.
+    - A few trees are a drop in the ocean.
+    - The help we sent was a drop in the ocean.
+
+- phrase: Bad apple
+  type: idiom
+  explanation: a troublemaker in a group
+  examples:
+    - One bad apple can spoil the mood of the whole team.
+    - The coach removed one bad apple from the team.
+    - A single bad apple made the whole class look bad.
+
+- phrase: Bells and whistles
+  type: idiom
+  explanation: many extra features
+  examples:
+    - I want a simple phone without all the bells and whistles.
+    - This basic car has no bells and whistles, but it's reliable.
+    - The app works well even without the bells and whistles.
+
+- phrase: Black and blue
+  type: idiom
+  explanation: badly bruised
+  examples:
+    - He was black and blue after falling off his bike.
+    - My knee was black and blue after the fall.
+    - He came home black and blue after the football game.
+
+- phrase: Black sheep
+  type: idiom
+  explanation: the disgrace of a family or group
+  examples:
+    - My uncle was the black sheep of the family.
+    - She was the black sheep who left home to be an artist.
+    - Every family has a black sheep.
+
+- phrase: Blow up in your face
+  type: idiom
+  explanation: to fail suddenly and harm you
+  examples:
+    - His clever trick blew up in his face.
+    - The plan blew up in her face when the truth came out.
+    - Cheating on the test will blow up in your face.
+
+- phrase: Close to home
+  type: idiom
+  explanation: true in a way that makes you uneasy
+  examples:
+    - Her joke about lazy people was a bit close to home.
+    - His comment about money hit close to home.
+    - That film about lonely people was a bit close to home.
+
+- phrase: Dead in the water
+  type: idiom
+  explanation: stopped, with no hope of restarting
+  examples:
+    - The deal is dead in the water.
+    - Without a buyer, the sale is dead in the water.
+    - The talks were dead in the water after the argument.
+
+- phrase: Deep down
+  type: idiom
+  explanation: in your true feelings
+  examples:
+    - Deep down, he knows she is right.
+    - Deep down, I knew I had made a mistake.
+    - He acts tough, but deep down he is shy.
+
+- phrase: Deliver the goods
+  type: idiom
+  explanation: to do what is expected of you
+  examples:
+    - The team promised a win and delivered the goods.
+    - The new striker delivers the goods every match.
+    - You promised a great show, so you'd better deliver the goods.
+
+- phrase: Drag your feet
+  type: idiom
+  explanation: to delay something on purpose
+  examples:
+    - Stop dragging your feet and sign the form.
+    - The city is dragging its feet on the repairs.
+    - Don't drag your feet. We need your answer today.
+
+- phrase: Drawing a blank
+  type: idiom
+  explanation: failing to find or recall an answer
+  examples:
+    - I'm drawing a blank on his surname.
+    - Ask me again later. I'm drawing a blank.
+    - The student drew a blank on the last question.
+
+- phrase: Face the music
+  type: idiom
+  explanation: to accept the results of your actions
+  examples:
+    - He broke the window, and now he has to face the music.
+    - She lied, and now she has to face the music.
+    - Time to face the music. Someone found the broken lamp.
+
+- phrase: Far cry from
+  type: idiom
+  explanation: very different from
+  examples:
+    - This flat is a far cry from our old room.
+    - His tiny flat is a far cry from the family home.
+    - The result was a far cry from what we'd hoped.
+
+- phrase: Hold the fort
+  type: idiom
+  explanation: to be in charge while others are away
+  examples:
+    - Can you hold the fort while I go to lunch?
+    - Who will hold the fort while the boss is away?
+    - I'll hold the fort. You go ahead.
+
+- phrase: Hot potato
+  type: idiom
+  explanation: a disputed issue people avoid
+  examples:
+    - The new tax has become a political hot potato.
+    - Nobody wants to talk about it. It's a hot potato.
+    - The mayor dropped the hot potato of the new tax.
+
+- phrase: Kill time
+  type: idiom
+  explanation: to do something while you wait
+  examples:
+    - I read a magazine to kill time at the airport.
+    - We played cards to kill time until the train came.
+    - She scrolled on her phone to kill time.
+
+- phrase: Let slip through your fingers
+  type: idiom
+  explanation: to lose a good chance
+  examples:
+    - Don't let this chance slip through your fingers.
+    - He let the title slip through his fingers in the last minute.
+    - Don't let the deal slip through your fingers.
+
+- phrase: Lick your wounds
+  type: idiom
+  explanation: to recover after a defeat
+  examples:
+    - The team went home to lick their wounds.
+    - After the loss, he stayed home to lick his wounds.
+    - The team is licking its wounds after the heavy defeat.
+
+- phrase: Like clockwork
+  type: idiom
+  explanation: very regularly and smoothly
+  examples:
+    - The bus arrives like clockwork at eight.
+    - The plan went like clockwork.
+    - Every morning, he wakes up at six like clockwork.
+
+- phrase: Living in an ivory tower
+  type: idiom
+  explanation: cut off from real life problems
+  examples:
+    - The planners are living in an ivory tower.
+    - Professors are sometimes accused of living in an ivory tower.
+    - You're living in an ivory tower if you think everyone has a car.
+
+- phrase: Make or break
+  type: idiom
+  explanation: leading to total success or failure
+  examples:
+    - This season is make or break for the club.
+    - Tonight's game is make or break for the team.
+    - It's a make or break moment for the young singer.
+
+- phrase: Never in a million years
+  type: idiom
+  explanation: it will never happen
+  examples:
+    - Never in a million years would I eat that.
+    - Never in a million years did I think I'd win.
+    - Never in a million years would I jump from a plane.
+
+- phrase: No time to lose
+  type: idiom
+  explanation: you must start at once
+  examples:
+    - The train leaves soon, so there's no time to lose.
+    - The storm is coming. There's no time to lose.
+    - We have no time to lose. The shop closes soon.
+
+- phrase: Now or never
+  type: idiom
+  explanation: you must act now or lose the chance
+  examples:
+    - The shop closes in a minute. It's now or never.
+    - I'll ask her out today. It's now or never.
+    - It's now or never. The door is closing.
+
+- phrase: Under your nose
+  type: idiom
+  explanation: very close, but not noticed
+  examples:
+    - My keys were right under my nose all the time.
+    - The answer was right under your nose.
+    - He hid it right under my nose.
+
+- phrase: With flying colours
+  type: idiom
+  explanation: with great success
+  examples:
+    - She passed her driving test with flying colours.
+    - He passed his exams with flying colours.
+    - The team came through the test with flying colours.
+
+- phrase: Bend over backwards
+  type: idiom
+  explanation: to try very hard to help
+  examples:
+    - The hotel staff bent over backwards to help us.
+    - I bent over backwards to find them a flat.
+    - He bends over backwards for his customers.
+
+- phrase: Hit the books
+  type: idiom
+  explanation: to study hard
+  examples:
+    - I can't go out tonight. I have to hit the books.
+    - Exams are close, so it's time to hit the books.
+    - She hit the books all weekend.
+
+- phrase: Burn the midnight oil
+  type: idiom
+  explanation: to work late into the night
+  examples:
+    - I burned the midnight oil to finish the report.
+    - Students often burn the midnight oil before exams.
+    - We burned the midnight oil to meet the deadline.
+
+- phrase: Learn the ropes
+  type: idiom
+  explanation: to learn how a job is done
+  examples:
+    - It took me a few weeks to learn the ropes.
+    - A week into the job, she is still learning the ropes.
+    - Ask Sam. He'll help you learn the ropes.
+
+- phrase: Hit the nail on the head
+  type: idiom
+  explanation: to be exactly right
+  examples:
+    - You hit the nail on the head with that answer.
+    - That's it! You hit the nail on the head.
+    - Her essay hit the nail on the head.

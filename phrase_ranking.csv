@@ -1,0 +1,458 @@
+keep,rank,phrase,spoken: per million words (film and TV subtitles),usefulness (my rating 1-3),written: per million words (Google Books 2010-2019),on Lexioo top 100,"in Liu 2003 (spoken American, 2-19 per million)",has picture,note,type,wordings looked up
+yes,1,Take it easy,42.483,3,0.799,no,no,yes,,idiom,take_INF it easy
+yes,2,Keep an eye on,17.836,3,3.639,no,band 3,yes,,idiom,keep_INF an eye on
+yes,3,Sooner or later,12.113,3,3.664,no,no,no,,idiom,sooner or later
+yes,4,Hang in there,8.397,3,0.357,yes,band 3,yes,,idiom,hang in there
+yes,5,Once upon a time,4.913,3,1.358,no,no,no,,expression,once upon a time
+yes,6,Sit tight,4.851,3,0.279,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,idiom,sit_INF tight
+yes,7,For the time being,4.167,3,3.491,no,band 3,no,rating raised from 2; brought back: it is in Liu,idiom,for the time being
+yes,8,Pull yourself together,3.727,3,0.546,yes,no,yes,rating raised from 2,idiom,"pull_INF yourself together;pull {himself,herself,myself} together"
+yes,9,Long time no see,3.612,3,0.130,no,no,no,,expression,long time no see
+yes,10,Out of the blue,3.432,3,1.306,no,no,yes,,idiom,out of the blue
+yes,11,Get out of hand,2.953,3,0.833,yes,no,no,NEW: not in phrases.yml yet,idiom,get_INF out of hand
+yes,12,Look on the bright side,2.420,3,0.304,no,no,no,,idiom,on the bright side
+yes,13,Around the clock,2.291,3,0.701,no,no,no,,idiom,around the clock;round the clock
+yes,14,Get the hang of it,2.255,3,0.586,no,no,yes,,idiom,get_INF the hang of
+yes,15,Out of your league,2.173,3,0.280,yes,no,no,NEW: not in phrases.yml yet,idiom,"out of {my,your,his,her} league"
+yes,16,Call the shots,2.154,3,0.382,no,no,yes,,idiom,call_INF the shots
+yes,17,Cut to the chase,2.054,3,0.215,no,no,no,,idiom,cut_INF to the chase
+yes,18,Time of your life,2.026,2,0.451,no,no,no,,idiom,"time of {my,your,his,her} life"
+yes,19,Call it a day,1.895,3,0.362,yes,no,yes,,idiom,call_INF it a day
+yes,20,Love at first sight,1.864,3,0.440,no,no,no,,idiom,love at first sight
+yes,21,Lend a hand,1.556,3,0.471,no,no,yes,,idiom,"lend_INF a hand;lend {me,us} a hand"
+yes,22,Speak of the devil,1.475,3,0.094,yes,no,yes,,idiom,speak of the devil
+yes,23,You can say that again,1.464,3,0.151,yes,no,no,NEW: not in phrases.yml yet,expression,you can say that again
+yes,24,Time after time,1.379,2,1.380,no,no,no,,idiom,time after time;time and time again
+yes,25,In the long run,1.358,3,4.177,no,band 3,no,,idiom,in the long run
+yes,26,The moment of truth,1.329,2,0.278,no,no,no,,idiom,moment of truth
+yes,27,Time flies,1.268,3,0.144,no,no,yes,,proverb,time flies
+yes,28,Easy does it,1.243,3,0.055,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,idiom,easy does it
+yes,29,Make a long story short,1.230,3,0.331,yes,no,no,,idiom,long story short
+yes,30,Pull someone's leg,1.206,3,0.214,yes,no,yes,,idiom,"pull_INF {my,your,his,her,their} leg"
+yes,31,Cut someone some slack,1.205,3,0.079,yes,no,no,NEW: not in phrases.yml yet,idiom,"cut_INF some slack;cut_INF {me,him,her,them} some slack"
+yes,32,Make ends meet,1.170,3,0.696,no,no,yes,,idiom,make_INF ends meet
+yes,33,Give the benefit of the doubt,1.129,3,0.582,yes,no,no,,idiom,benefit of the doubt
+yes,34,Standing your ground,1.115,2,1.098,no,no,no,,idiom,"stand_INF {my,your,his,her,their} ground"
+yes,35,Getting the show on the road,1.106,1,0.153,no,no,no,,idiom,show on the road
+yes,36,In a nutshell,1.032,3,0.939,yes,no,yes,,idiom,in a nutshell
+yes,37,Back to square one,1.001,3,0.184,no,no,yes,,idiom,back to square one
+yes,38,Beat around the bush,1.000,3,0.280,yes,no,yes,rating raised from 2,idiom,beat_INF around the bush;beating about the bush
+yes,39,See eye to eye,0.958,3,0.294,yes,no,yes,,idiom,see_INF eye to eye
+yes,40,Go with the flow,0.957,3,0.375,no,no,yes,,idiom,go_INF with the flow
+yes,41,In the wrong place at the wrong time,0.944,2,0.252,no,no,no,,idiom,wrong place at the wrong
+yes,42,This day and age,0.909,2,0.373,no,no,no,,idiom,this day and age
+yes,43,Better late than never,0.891,3,0.115,yes,no,yes,,proverb,better late than never
+yes,44,Break the ice,0.827,3,0.377,yes,no,yes,,idiom,break_INF the ice
+yes,45,Off the top of your head,0.805,3,0.210,yes,band 3,no,NEW: not in phrases.yml yet,idiom,"off the top of {my,your,his,her}"
+yes,46,Head over heels in love,0.803,3,0.430,no,no,no,,idiom,head over heels
+yes,47,Get your act together,0.802,3,0.169,yes,no,yes,,idiom,"get_INF {my,your,his,her,their} act together"
+yes,48,The last straw,0.789,3,0.385,yes,no,yes,,idiom,the last straw
+yes,49,Jump the gun,0.785,3,0.143,no,no,yes,,idiom,jump_INF the gun
+yes,50,Wouldn't be caught dead,0.773,2,0.129,yes,no,no,rating raised from 1,idiom,be caught dead in;be caught dead
+yes,51,In the blink of an eye,0.750,3,0.702,no,no,no,,idiom,in the blink of an
+yes,52,Sweet tooth,0.746,3,0.221,no,no,no,,idiom,sweet tooth
+yes,53,Spill the beans,0.734,3,0.243,yes,no,yes,,idiom,spill_INF the beans
+yes,54,Make my day,0.714,3,0.121,no,no,no,,idiom,made my day;make my day
+yes,55,Pride and joy,0.708,3,0.329,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,idiom,pride and joy
+yes,56,Under the weather,0.700,3,0.158,yes,no,yes,,idiom,under the weather
+yes,57,Time is of the essence,0.700,2,0.189,no,no,no,,idiom,time is of the essence
+yes,58,Time is money,0.696,3,0.124,no,no,no,,proverb,time is money
+yes,59,Bide your time,0.671,2,0.575,no,no,no,,idiom,"bide_INF {my,your,his,her,their} time"
+yes,60,Save for a rainy day,0.669,3,0.137,yes,no,yes,rating raised from 2,idiom,save_INF for a rainy day;for a rainy day
+yes,61,White lie,0.663,2,0.263,no,no,no,,idiom,white lie;white lies
+yes,62,In the heat of the moment,0.646,3,0.606,no,no,no,,idiom,in the heat of the
+yes,63,Kill two birds with one stone,0.637,3,0.198,yes,no,no,,idiom,two birds with one stone
+yes,64,"So far, so good",0.629,3,0.213,yes,no,no,NEW: not in phrases.yml yet,expression,so far so good
+yes,65,Your days are numbered,0.627,2,0.079,no,no,no,,idiom,days are numbered
+yes,66,Crack of dawn,0.622,2,0.246,no,no,no,,idiom,crack of dawn
+yes,67,Neck of the woods,0.609,3,0.148,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,idiom,neck of the woods
+yes,68,Break even,0.607,3,0.431,no,no,yes,,idiom,break_INF even
+yes,69,Wrap your head around something,0.602,3,0.220,yes,no,no,NEW: not in phrases.yml yet,idiom,"wrap_INF {my,your,his,her,their} head around"
+yes,70,Read between the lines,0.588,2,0.364,no,no,yes,,idiom,read_INF between the lines
+yes,71,Barking up the wrong tree,0.588,3,0.086,yes,no,no,rating raised from 2,idiom,bark_INF up the wrong tree;barking up the wrong tree
+yes,72,Think outside the box,0.585,3,0.306,no,no,yes,,idiom,think_INF outside the box;thinking outside the box
+yes,73,Having your heart set on something,0.577,2,0.130,no,no,no,,idiom,"{my,your,his,her} heart set on"
+yes,74,In the nick of time,0.574,3,0.346,no,no,no,,idiom,in the nick of time
+yes,75,Your guess is as good as mine,0.573,2,0.090,no,no,no,,expression,guess is as good as
+yes,76,Turn over a new leaf,0.568,2,0.129,no,no,yes,,idiom,turn_INF over a new leaf
+yes,77,Cut corners,0.567,3,0.224,yes,no,yes,,idiom,cut_INF corners
+yes,78,First out of the gate,0.563,1,0.252,no,no,no,,idiom,out of the gate
+yes,79,Blue collar,0.562,2,0.827,no,no,no,,idiom,blue collar;blue-collar
+yes,80,To make matters worse,0.557,3,0.968,yes,no,no,NEW: not in phrases.yml yet,expression,make matters worse
+yes,81,Get it out of your system,1.922,3,0.443,yes,no,no,"NEW: not in phrases.yml yet; rating raised from 2; also used literally, counted as 0.551",idiom,"out of {my,your,his,her,their} system"
+yes,82,Off the hook,4.894,3,1.038,yes,no,yes,"also used literally, counted as 0.551",idiom,off the hook
+yes,83,On the ball,1.870,3,0.557,yes,no,no,"rating raised from 2; also used literally, counted as 0.551",idiom,on the ball
+yes,84,On time,16.194,3,5.463,no,band 3,no,"rating raised from 2; brought back: it is in Liu; also used literally, counted as 0.551",idiom,on time
+yes,85,Piece of cake,4.337,3,0.517,yes,no,yes,"also used literally, counted as 0.551",idiom,piece of cake
+yes,86,Ring a bell,3.828,3,0.227,yes,no,yes,"also used literally, counted as 0.551",idiom,ring_INF a bell
+yes,87,Rock the boat,0.711,3,0.175,yes,no,no,"NEW: not in phrases.yml yet; also used literally, counted as 0.551",idiom,rock_INF the boat
+yes,88,True colours,0.889,3,0.222,yes,no,no,"rating raised from 2; also used literally, counted as 0.551",idiom,true colours;true colors
+yes,89,Twist someone's arm,0.795,3,0.172,yes,no,yes,"rating raised from 2; also used literally, counted as 0.551",idiom,"twist_INF {my,your,his,her,their} arm"
+yes,90,Up in the air,2.471,3,1.381,yes,band 3,yes,"also used literally, counted as 0.551",idiom,up in the air
+yes,91,Break a leg,1.595,3,0.129,yes,no,yes,"also used literally, counted as 0.551",idiom,break_INF a leg
+yes,92,All ears,1.726,3,0.250,no,no,no,"also used literally, counted as 0.551",idiom,all ears
+yes,93,Around the corner,8.255,3,4.027,no,no,no,"also used literally, counted as 0.551",idiom,around the corner;just round the corner
+yes,94,Get cold feet,1.295,3,0.219,no,no,yes,"also used literally, counted as 0.551",idiom,get_INF cold feet;got cold feet
+yes,95,Grey area,0.637,3,0.389,no,no,no,"also used literally, counted as 0.551",idiom,grey area;gray area
+yes,96,Hit the road,3.039,3,0.424,no,no,yes,"also used literally, counted as 0.551",idiom,hit_INF the road
+yes,97,In the same boat,1.239,3,0.317,no,no,yes,"also used literally, counted as 0.551",idiom,in the same boat
+yes,98,On the same page,2.099,3,0.776,no,no,yes,"also used literally, counted as 0.551",idiom,on the same page
+yes,99,Pull the plug,2.372,3,0.290,no,no,no,"also used literally, counted as 0.551",idiom,pull_INF the plug
+yes,100,Tie the knot,0.780,3,0.205,no,no,no,"also used literally, counted as 0.551",idiom,tie_INF the knot
+yes,101,Catch someone red-handed,0.544,3,0.128,no,no,no,,idiom,"caught red-handed;caught {him,her,them} red-handed"
+yes,102,Miss the boat,0.525,3,0.102,yes,no,yes,,idiom,miss_INF the boat
+yes,103,The elephant in the room,0.519,3,0.214,yes,no,no,NEW: not in phrases.yml yet,idiom,elephant in the room
+yes,104,In due course,0.519,3,1.535,no,band 3,no,rating raised from 2; brought back: it is in Liu,idiom,in due course
+yes,105,Golden opportunity,0.514,2,0.256,no,no,no,,idiom,golden opportunity
+yes,106,In the right place at the right time,0.495,2,0.348,no,no,no,,idiom,right place at the right
+yes,107,Hour of need,0.494,1,0.176,no,no,no,,idiom,hour of need
+yes,108,Works like a charm,0.485,2,0.092,no,no,no,,idiom,works like a charm;worked like a charm
+yes,109,Smell a rat,0.480,3,0.055,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,idiom,smell_INF a rat
+yes,110,Off your rocker,0.475,1,0.072,no,no,no,,idiom,"off {my,your,his,her} rocker"
+yes,111,Keeping up appearances,0.465,2,0.183,no,no,no,,idiom,keeping up appearances;keep up appearances
+yes,112,Hit the sack,0.460,3,0.081,yes,no,yes,rating raised from 2,idiom,hit_INF the sack
+yes,113,It takes one to know one,0.458,3,0.054,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,expression,takes one to know one
+yes,114,Pressed for time,0.436,2,0.164,no,no,no,,idiom,pressed for time
+yes,115,Tongue-tied,0.433,2,0.318,no,no,no,,adjective,tongue-tied
+yes,116,In hot water,0.427,3,0.399,no,no,yes,,idiom,in hot water
+yes,117,Teacher's pet,0.426,2,0.049,no,no,no,,idiom,teacher's pet
+yes,118,Whole nine yards,0.421,2,0.056,no,no,no,,idiom,whole nine yards
+yes,119,Pulling out all the stops,0.420,2,0.160,no,no,no,,idiom,pull_INF out all the stops
+yes,120,On thin ice,0.415,3,0.101,yes,no,yes,,idiom,on thin ice
+yes,121,Keep your chin up,0.414,3,0.032,yes,no,yes,rating raised from 2,idiom,keep your chin up
+yes,122,No time like the present,0.410,2,0.155,no,no,no,,proverb,no time like the present
+yes,123,Against the clock,0.409,2,0.160,no,no,no,,idiom,against the clock;race against time
+yes,124,At the drop of a hat,0.406,2,0.217,no,no,no,,idiom,at the drop of a
+yes,125,Cost an arm and a leg,0.405,3,0.096,yes,no,yes,,idiom,an arm and a leg
+yes,126,A blessing in disguise,0.404,3,0.167,yes,no,yes,,idiom,blessing in disguise
+yes,127,"Here today, gone tomorrow",0.400,1,0.081,no,no,no,,proverb,gone tomorrow
+yes,128,Best of both worlds,0.394,3,0.274,yes,no,no,,idiom,best of both worlds
+yes,129,Bite off more than you can chew,0.383,3,0.101,yes,no,no,,idiom,bite_INF off more than
+yes,130,Judge a book by its cover,0.381,3,0.091,yes,no,no,,idiom,book by its cover
+yes,131,The ship has sailed,0.370,2,0.021,no,no,no,,idiom,that ship has sailed;the ship has sailed
+yes,132,Play it by ear,0.370,3,0.090,yes,no,no,NEW: not in phrases.yml yet,idiom,play_INF it by ear
+yes,133,Elvis has left the building,0.362,1,0.019,no,no,no,,expression,has left the building
+yes,134,Hear it on the grapevine,0.357,2,0.135,no,no,no,,idiom,through the grapevine;on the grapevine
+yes,135,Turn back the hands of time,0.353,2,0.137,no,no,no,,idiom,turn back the hands of;turn back the clock
+yes,136,Rain on someone's parade,0.352,3,0.028,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,idiom,"rain_INF on {my,your,his,her,their} parade"
+yes,137,Shed light on something,0.348,3,2.045,yes,band 3,no,NEW: not in phrases.yml yet,idiom,shed_INF light on
+yes,138,Swallow your pride,0.347,2,0.181,no,no,no,,idiom,"swallow_INF {my,your,his,her,their} pride"
+yes,139,Through thick and thin,0.347,3,0.206,yes,no,no,NEW: not in phrases.yml yet,idiom,through thick and thin
+yes,140,Taste of your own medicine,0.343,3,0.068,yes,no,no,,idiom,"taste of {my,your,his,her,their} own medicine;a taste of its own"
+yes,141,Steal someone's thunder,0.332,3,0.043,yes,no,no,rating raised from 2,idiom,"steal_INF {my,your,his,her,their} thunder"
+yes,142,Penny for your thoughts,0.329,2,0.077,no,no,no,,expression,penny for your thoughts
+yes,143,Foot in the door,0.321,3,0.170,no,no,no,,idiom,foot in the door
+yes,144,Leave no stone unturned,0.317,3,0.144,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,idiom,no stone unturned
+yes,145,You live and learn,0.316,3,0.076,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,expression,live and learn
+yes,146,White as a sheet,0.316,2,0.249,no,no,no,,simile,white as a sheet;white as a ghost
+yes,147,Only time will tell,0.312,3,0.185,no,no,no,,proverb,only time will tell
+yes,148,Making a go of it,0.312,1,0.115,no,no,no,,idiom,make a go of it;making a go of it
+yes,149,A tough nut to crack,0.308,2,0.098,no,no,yes,,idiom,nut to crack
+yes,150,Match made in heaven,0.306,2,0.076,no,no,no,,idiom,match made in heaven
+yes,151,Make the grade,0.305,2,0.126,no,no,no,,idiom,make_INF the grade
+yes,152,Cash cow,0.305,2,0.092,no,no,no,,idiom,cash cow
+yes,153,Go the extra mile,0.303,3,0.219,no,no,yes,,idiom,go_INF the extra mile
+yes,154,It's not rocket science,0.302,3,0.110,yes,no,no,NEW: not in phrases.yml yet,idiom,not rocket science
+yes,155,Rule of thumb,0.299,3,1.149,no,band 3,yes,rating raised from 2,idiom,rule of thumb
+yes,156,Back to the drawing board,0.296,3,0.116,yes,no,no,,idiom,back to the drawing board
+yes,157,Cold shoulder,0.294,3,0.135,yes,no,no,rating raised from 2,idiom,the cold shoulder
+yes,158,Bite the bullet,0.293,3,0.146,yes,no,yes,,idiom,bite_INF the bullet
+yes,159,Stick to your guns,0.284,3,0.054,yes,no,no,NEW: not in phrases.yml yet,idiom,"stick_INF to {my,your,his,her,their} guns"
+yes,160,Devil's advocate,0.280,3,0.178,yes,no,no,,idiom,devil's advocate
+yes,161,Kept in the dark,0.277,3,0.181,no,no,no,,idiom,kept in the dark
+yes,162,Too much time on your hands,0.275,2,0.091,no,no,no,,idiom,"too much time on {my,your,his,her,their}"
+yes,163,Raring to go,0.271,1,0.087,no,no,no,,idiom,raring to go
+yes,164,Not your cup of tea,0.271,3,0.077,yes,no,no,NEW: not in phrases.yml yet,idiom,"not {my,your,his,her} cup of tea"
+yes,165,Dwell on the past,0.270,2,0.109,no,no,no,,idiom,dwell_INF on the past
+yes,166,Back to basics,0.268,2,0.127,no,no,no,,idiom,back to basics
+yes,167,Fish out of water,0.268,3,0.174,no,no,no,,idiom,fish out of water
+yes,168,Cross that bridge when you come to it,0.267,3,0.082,yes,no,no,,proverb,cross that bridge when
+yes,169,A drop in the ocean,0.282,2,0.124,no,no,yes,"also used literally, counted as 0.265",idiom,a drop in the ocean;drop in the bucket
+yes,170,Bad apple,0.488,2,0.162,no,no,no,"also used literally, counted as 0.265",idiom,bad apple;bad apples
+yes,171,Bells and whistles,0.316,2,0.171,no,no,no,"also used literally, counted as 0.265",idiom,bells and whistles
+yes,172,Black and blue,0.707,2,0.297,no,no,no,"also used literally, counted as 0.265",idiom,black and blue
+yes,173,Black sheep,1.018,2,0.270,no,no,no,"also used literally, counted as 0.265",idiom,black sheep
+yes,174,Blow up in your face,0.676,2,0.118,no,no,no,"also used literally, counted as 0.265",idiom,"blow_INF up in {my,your,his,her,their} face"
+yes,175,Close to home,0.887,2,0.557,no,no,no,"also used literally, counted as 0.265",idiom,close to home
+yes,176,Dead in the water,0.640,2,0.114,no,no,no,"also used literally, counted as 0.265",idiom,dead in the water
+yes,177,Deep down,5.989,2,2.465,no,no,no,"also used literally, counted as 0.265",idiom,deep down
+yes,178,Deliver the goods,0.269,2,0.237,no,no,no,"also used literally, counted as 0.265",idiom,deliver_INF the goods
+yes,179,Drag your feet,0.424,2,0.319,no,no,yes,"also used literally, counted as 0.265",idiom,"drag_INF {my,your,his,her,their} feet"
+yes,180,Drawing a blank,0.323,2,0.111,no,no,no,"also used literally, counted as 0.265",idiom,drawing a blank;drew a blank
+yes,181,Face the music,0.579,2,0.148,no,no,yes,"also used literally, counted as 0.265",idiom,face_INF the music
+yes,182,Far cry from,0.352,2,0.828,no,no,no,"also used literally, counted as 0.265",idiom,a far cry from
+yes,183,Hold the fort,0.496,2,0.103,no,no,no,"also used literally, counted as 0.265",idiom,hold_INF the fort
+yes,184,Hot potato,0.540,2,0.125,no,no,no,"also used literally, counted as 0.265",idiom,hot potato
+yes,185,Kill time,1.065,2,0.305,no,no,no,"also used literally, counted as 0.265",idiom,kill_INF time
+yes,186,Let slip through your fingers,0.417,2,0.153,no,no,no,"also used literally, counted as 0.265",idiom,"slip through {my,your,his,her,their} fingers"
+yes,187,Lick your wounds,0.286,2,0.175,no,no,no,"also used literally, counted as 0.265",idiom,"lick_INF {my,your,his,her,their} wounds"
+yes,188,Like clockwork,1.204,2,0.270,no,no,no,"also used literally, counted as 0.265",idiom,like clockwork
+yes,189,Living in an ivory tower,0.362,2,0.218,no,no,no,"also used literally, counted as 0.265",idiom,ivory tower
+yes,190,Make or break,0.407,2,0.359,no,no,no,"also used literally, counted as 0.265",idiom,make or break;make-or-break
+yes,191,Never in a million years,0.265,2,0.162,no,no,no,,idiom,never in a million years
+yes,192,No time to lose,1.166,2,0.247,no,no,no,"also used literally, counted as 0.265",idiom,no time to lose
+yes,193,Now or never,1.713,2,0.366,no,no,no,"also used literally, counted as 0.265",idiom,now or never
+yes,206,Under your nose,1.442,2,0.620,no,no,yes,"WEAK: kept only for its picture; also used literally, counted as 0.265",idiom,"under your nose;under {my,his,her,their} nose"
+yes,208,With flying colours,0.549,2,0.188,no,no,yes,"WEAK: kept only for its picture; also used literally, counted as 0.265",idiom,with flying colours;with flying colors
+yes,209,Bend over backwards,0.499,2,0.089,no,no,yes,"WEAK: kept only for its picture; also used literally, counted as 0.265",idiom,bend_INF over backwards
+yes,218,Hit the books,0.265,2,0.034,no,no,yes,WEAK: kept only for its picture,idiom,hit_INF the books
+yes,219,Burn the midnight oil,0.265,2,0.049,no,no,yes,WEAK: kept only for its picture,idiom,burn_INF the midnight oil
+yes,224,Learn the ropes,0.243,2,0.133,no,no,yes,WEAK: kept only for its picture,idiom,learn_INF the ropes
+yes,227,Hit the nail on the head,0.228,3,0.140,yes,no,yes,rating raised from 2; WEAK: kept only for its picture,idiom,hit_INF the nail on the
+no,194,Old school,6.108,2,1.581,no,no,no,"also used literally, counted as 0.265",idiom,old school;old-school
+no,195,Pitch black,0.988,2,0.812,no,no,no,"also used literally, counted as 0.265",simile,pitch black;pitch-black
+no,196,Pop the question,0.591,2,0.102,no,no,no,"also used literally, counted as 0.265",idiom,pop_INF the question
+no,197,Put it in black and white,1.107,2,0.718,no,no,no,"also used literally, counted as 0.265",idiom,in black and white
+no,198,Rat race,0.402,2,0.142,no,no,no,"also used literally, counted as 0.265",idiom,rat race
+no,199,Red flag,0.579,2,0.311,no,no,no,"also used literally, counted as 0.265",idiom,a red flag
+no,200,Red herring,0.267,2,0.214,no,no,no,"also used literally, counted as 0.265",idiom,red herring
+no,201,Red tape,1.377,2,0.608,no,no,no,"also used literally, counted as 0.265",idiom,red tape
+no,202,Sink or swim,0.333,2,0.109,no,no,no,"also used literally, counted as 0.265",idiom,sink or swim
+no,203,Sinking your teeth into something,0.344,2,0.309,no,no,no,"also used literally, counted as 0.265",idiom,"sink_INF {my,your,his,her,their} teeth into"
+no,204,Time on your hands,0.951,2,0.393,no,no,no,"also used literally, counted as 0.265",idiom,"time on {my,your,his,her,their} hands"
+no,205,Top dog,0.853,2,0.112,no,no,no,"also used literally, counted as 0.265",idiom,top dog
+no,207,Up in smoke,0.966,2,0.208,no,no,no,"also used literally, counted as 0.265",idiom,up in smoke
+no,210,Green thumb,0.291,2,0.078,no,no,no,"also used literally, counted as 0.265",idiom,green thumb;green fingers
+no,211,Getting sacked,0.385,2,0.074,no,no,no,"also used literally, counted as 0.265",idiom,get_INF the sack;got sacked
+no,212,Lining up all the ducks in a row,0.265,2,0.056,no,no,no,,idiom,ducks in a row
+no,213,Feeling blue,0.462,2,0.054,no,no,no,"also used literally, counted as 0.265",idiom,feeling blue;feel blue
+no,214,Tough cookie,0.345,2,0.050,no,no,no,"also used literally, counted as 0.265",idiom,tough cookie
+no,215,Monkey business,0.553,2,0.043,no,no,no,"also used literally, counted as 0.265",idiom,monkey business
+no,216,Blow a fuse,0.385,2,0.040,no,no,no,"also used literally, counted as 0.265",idiom,blow_INF a fuse
+no,217,Coming of age,0.265,2,0.646,no,no,no,,idiom,coming of age;coming-of-age
+no,220,Be glad to see the back of,0.259,1,0.177,no,no,no,,idiom,see the back of
+no,221,Behind the times,0.251,2,0.114,no,no,no,,idiom,behind the times
+no,222,Slice of the pie,0.247,2,0.091,no,no,no,,idiom,slice of the pie;piece of the pie
+no,223,Throw caution to the wind,0.246,3,0.245,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,idiom,caution to the wind;caution to the winds
+no,225,Drastic times call for drastic measures,0.237,2,0.024,no,no,no,,proverb,drastic times call for;desperate times call for
+no,226,Seeing red,0.235,2,0.169,no,no,no,,idiom,saw red;seeing red
+no,228,Crunch time,0.227,2,0.043,no,no,no,,idiom,crunch time
+no,229,Stiff upper lip,0.224,1,0.108,no,no,no,,idiom,stiff upper lip
+no,230,White elephant,0.222,2,0.114,no,no,no,,idiom,white elephant
+no,231,Head in the clouds,0.221,2,0.059,no,no,no,,idiom,head in the clouds
+no,232,Thinking on your feet,0.221,2,0.091,no,no,no,,idiom,"on {my,your,his,her,their} feet and think;think on {my,your,his,her,their} feet"
+no,233,"Blood, sweat and tears",0.217,2,0.084,no,no,no,,idiom,sweat and tears
+no,234,Keep something at bay,0.217,2,0.175,no,no,no,,idiom,"keep_INF {him,them,it} at bay"
+no,235,Waiting in the wings,0.215,2,0.163,no,no,no,,idiom,waiting in the wings
+no,236,Hit the big time,0.213,2,0.037,no,no,no,,idiom,hit_INF the big time
+no,237,Ignorance is bliss,0.211,3,0.054,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,proverb,ignorance is bliss
+no,238,Bring home the bacon,0.211,2,0.041,no,no,no,,idiom,bring_INF home the bacon
+no,239,With a grain of salt,0.210,3,0.177,yes,no,yes,DROPPED: one of the 10 weakest with a picture; rating raised from 2,idiom,grain of salt
+no,240,Actions speak louder than words,0.210,3,0.094,yes,no,no,,proverb,actions speak louder than
+no,241,Standing the test of time,0.209,2,0.465,no,no,no,,idiom,the test of time
+no,242,Well-oiled machine,0.209,2,0.082,no,no,no,,idiom,well-oiled machine
+no,243,The early bird catches the worm,0.208,3,0.026,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,proverb,early bird gets the worm;early bird catches the worm
+no,244,Green with envy,0.208,2,0.071,no,no,no,,idiom,green with envy
+no,245,A picture paints a thousand words,0.207,3,0.137,yes,no,no,rating raised from 2,proverb,worth a thousand words;paints a thousand words
+no,246,Pull the wool over someone's eyes,0.205,2,0.057,no,no,no,,idiom,"wool over {my,your,his,her,their} eyes"
+no,247,Don't put all your eggs in one basket,0.203,3,0.097,yes,no,no,,proverb,eggs in one basket
+no,248,Time heals all wounds,0.198,2,0.045,no,no,no,,proverb,time heals all wounds;time is a great healer
+no,249,Good things come to those who wait,0.197,3,0.030,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,proverb,good things come to those
+no,250,Sour grapes,0.196,2,0.109,no,no,no,,idiom,sour grapes
+no,251,Let sleeping dogs lie,0.195,3,0.063,yes,no,no,rating raised from 2,proverb,let sleeping dogs lie
+no,252,Straight from the horse's mouth,0.192,2,0.054,no,no,no,,idiom,from the horse's mouth
+no,253,Once in a blue moon,0.188,3,0.068,yes,no,yes,DROPPED: one of the 10 weakest with a picture,idiom,once in a blue moon
+no,254,Butter up,0.187,2,0.031,no,no,no,,phrasal verb,"butter_INF {him,her,them} up;buttering up"
+no,255,By the skin of my teeth,0.185,2,0.080,no,no,yes,DROPPED: one of the 10 weakest with a picture,idiom,"by the skin of {my,your,his,her,their}"
+no,256,Murphy's law,0.182,2,0.017,no,no,no,,expression,Murphy's law
+no,257,Add insult to injury,0.178,3,0.347,yes,no,no,,idiom,add_INF insult to injury;adding insult to injury
+no,258,Let the cat out of the bag,0.178,3,0.083,yes,no,yes,DROPPED: one of the 10 weakest with a picture,idiom,let_INF the cat out of
+no,259,Plenty more fish in the sea,0.177,3,0.026,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,idiom,plenty more fish in the;plenty of fish in the
+no,260,Honest as the day is long,0.176,1,0.047,no,no,no,,simile,as the day is long
+no,261,Bee in your bonnet,0.175,1,0.082,no,no,no,,idiom,"in {my,your,his,her,their} bonnet"
+no,262,On the same wavelength,0.173,3,0.110,no,no,no,,idiom,on the same wavelength
+no,263,A bird in the hand is worth two in the bush,0.171,2,0.050,no,no,no,,proverb,bird in the hand
+no,264,Eager beaver,0.169,2,0.016,no,no,no,,idiom,eager beaver
+no,265,Cry over spilt milk,0.168,2,0.060,no,no,yes,DROPPED: one of the 10 weakest with a picture,idiom,over spilt milk;over spilled milk
+no,266,On cloud nine,0.166,2,0.095,no,no,yes,DROPPED: one of the 10 weakest with a picture,idiom,on cloud nine
+no,267,Raining cats and dogs,0.166,3,0.036,no,no,no,,idiom,raining cats and dogs
+no,268,Tricks of the trade,0.165,2,0.122,no,no,no,,idiom,tricks of the trade
+no,269,Elbow room,0.164,2,0.072,no,no,no,,idiom,elbow room
+no,270,Roll out the red carpet,0.163,2,0.030,no,no,no,,idiom,roll_INF out the red carpet
+no,271,Speaks volumes,0.162,2,0.218,no,no,no,,idiom,speaks volumes
+no,272,Tickled pink,0.162,1,0.038,no,no,no,,idiom,tickled pink
+no,273,Living beyond your means,0.162,2,0.153,no,no,no,,idiom,"beyond {my,your,his,her,their} means"
+no,274,Every cloud has a silver lining,0.161,3,0.029,yes,no,no,,proverb,has a silver lining
+no,275,Cover a lot of ground,0.154,2,0.090,no,no,no,,idiom,cover_INF a lot of ground
+no,276,Lump in your throat,0.153,2,0.948,no,no,no,,idiom,"lump in {my,your,his,her} throat"
+no,277,Paint the town red,0.152,2,0.012,no,no,no,,idiom,paint_INF the town red
+no,278,Making headway,0.151,1,0.087,no,no,no,,idiom,making headway
+no,279,Smash hit,0.151,1,0.065,no,no,no,,idiom,smash hit
+no,280,Pot calling the kettle black,0.149,2,0.049,no,no,no,,idiom,calling the kettle black
+no,281,You can't have your cake and eat it,0.135,3,0.091,yes,no,no,NEW: not in phrases.yml yet,proverb,"have your cake and eat;have {my,his,her,their} cake and eat"
+no,282,Don't give up the day job,0.134,2,0.018,yes,no,no,rating raised from 1,expression,give up the day job;quit your day job
+no,283,Curiosity killed the cat,0.134,3,0.033,no,no,no,,proverb,curiosity killed the cat
+no,284,Born with a silver spoon in your mouth,0.133,2,0.043,no,no,no,,idiom,born with a silver spoon
+no,285,Carry the torch for,0.132,1,0.043,no,no,no,,idiom,carry_INF a torch for;carry the torch for
+no,286,Couch potato,0.130,3,0.068,no,no,no,,idiom,couch potato
+no,287,The grass is always greener on the other side,0.127,3,0.025,no,no,no,,proverb,grass is always greener
+no,288,High time,0.125,2,0.193,no,no,no,,idiom,it is high time
+no,289,Heart is in the right place,0.124,3,0.034,yes,no,no,rating raised from 2,idiom,heart is in the right
+no,290,It takes two to tango,0.120,3,0.041,no,no,no,,proverb,takes two to tango
+no,291,Snowed under,0.120,2,0.035,no,no,no,,idiom,snowed under
+no,292,There's no such thing as a free lunch,0.119,3,0.050,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,proverb,such thing as a free
+no,293,The time is ripe,0.119,2,0.100,no,no,no,,idiom,the time is ripe
+no,294,Full of beans,0.118,2,0.035,no,no,no,,idiom,full of beans
+no,295,Long arm of the law,0.115,2,0.024,no,no,no,,idiom,long arm of the law
+no,296,Fever pitch,0.115,1,0.200,no,no,no,,idiom,fever pitch
+no,297,Keeping your finger on the pulse,0.108,2,0.076,no,no,no,,idiom,finger on the pulse
+no,298,Sail through something,0.103,2,0.213,no,no,no,,phrasal verb,sailed through the;sail through the
+no,299,Bolt from the blue,0.102,1,0.066,no,no,no,,idiom,bolt from the blue
+no,300,Cut the mustard,0.102,1,0.027,no,no,no,,idiom,cut_INF the mustard
+no,301,Take the mickey,0.101,2,0.031,yes,no,no,NEW: not in phrases.yml yet; rating raised from 1,idiom,taking the mickey;taking the Mickey;take the mickey;take the Mickey
+no,302,Don't count your chickens before they've hatched,0.100,3,0.020,no,no,no,,proverb,count your chickens
+no,303,Give the green light,0.099,3,0.081,no,no,no,,idiom,give_INF the green light
+no,304,Eleventh hour,0.097,2,0.196,no,no,no,,idiom,the eleventh hour
+no,305,You can't teach an old dog new tricks,0.096,3,0.028,no,no,no,,proverb,teach an old dog new
+no,306,Rags to riches,0.095,2,0.061,no,no,no,,idiom,rags to riches
+no,307,Itchy feet,0.094,1,0.027,no,no,no,,idiom,itchy feet
+no,308,School of hard knocks,0.093,1,0.036,no,no,no,,idiom,school of hard knocks
+no,309,Look before you leap,0.092,2,0.030,no,no,yes,DROPPED: one of the 10 weakest with a picture,proverb,look before you leap
+no,310,Hit the panic button,0.087,1,0.015,no,no,no,,idiom,hit_INF the panic button
+no,311,Jump on the bandwagon,0.087,3,0.077,yes,no,no,,idiom,jump_INF on the bandwagon
+no,312,Like there's no tomorrow,0.087,2,0.077,no,no,no,,idiom,like there is no tomorrow;like there was no tomorrow
+no,313,Add fuel to the fire,0.084,2,0.131,no,no,yes,DROPPED: one of the 10 weakest with a picture,idiom,add_INF fuel to the fire;fuel to the flames
+no,314,Month of Sundays,0.083,1,0.037,no,no,no,,idiom,month of Sundays
+no,315,Big cheese,0.379,1,0.032,no,no,no,"also used literally, counted as 0.083",idiom,big cheese
+no,316,Blue blood,0.223,1,0.091,no,no,no,"also used literally, counted as 0.083",idiom,blue blood
+no,317,Blue in the face,0.268,1,0.090,no,no,no,"also used literally, counted as 0.083",idiom,blue in the face
+no,318,Buckle down,0.316,1,0.057,no,no,no,"also used literally, counted as 0.083",phrasal verb,buckle_INF down
+no,319,Chase your tail,0.156,1,0.036,no,no,no,"also used literally, counted as 0.083",idiom,"chase_INF {my,your,his,her,their} tail"
+no,320,Cut your own throat,0.154,1,0.045,no,no,no,"also used literally, counted as 0.083",idiom,"cut_INF {my,your,his,her,their} own throat"
+no,321,Dead wood,0.121,1,0.176,no,no,no,"also used literally, counted as 0.083",idiom,dead wood
+no,322,Go belly up,0.203,1,0.040,no,no,no,"also used literally, counted as 0.083",idiom,go_INF belly up
+no,323,Golden boy,0.927,1,0.115,no,no,no,"also used literally, counted as 0.083",idiom,golden boy
+no,324,Hard as nails,0.112,1,0.061,no,no,no,"also used literally, counted as 0.083",simile,hard as nails
+no,325,Making good time,0.154,1,0.058,no,no,no,"also used literally, counted as 0.083",idiom,making good time
+no,326,Mile a minute,0.154,1,0.158,no,no,no,"also used literally, counted as 0.083",idiom,a mile a minute
+no,327,Out of the red,0.120,1,0.047,no,no,no,"also used literally, counted as 0.083",idiom,out of the red
+no,328,Puppy love,0.266,1,0.058,no,no,no,"also used literally, counted as 0.083",idiom,puppy love
+no,329,Red hot,1.596,1,1.017,no,no,no,"also used literally, counted as 0.083",idiom,red hot;red-hot
+no,330,Red in the face,0.094,1,0.286,no,no,no,"also used literally, counted as 0.083",idiom,red in the face
+no,331,Silver screen,0.282,1,0.122,no,no,no,"also used literally, counted as 0.083",idiom,silver screen
+no,332,Dead duck,0.243,1,0.024,no,no,no,"also used literally, counted as 0.083",idiom,dead duck
+no,333,Bun in the oven,0.256,1,0.020,no,no,no,"also used literally, counted as 0.083",idiom,bun in the oven
+no,334,Beat the clock,0.111,1,0.015,no,no,no,"also used literally, counted as 0.083",idiom,beat_INF the clock
+no,335,Raise the white flag,0.085,1,0.014,no,no,no,"also used literally, counted as 0.083",idiom,raise_INF the white flag
+no,336,Whale of a time,0.082,2,0.026,no,no,no,,idiom,whale of a time
+no,337,With bells on,0.082,1,0.011,no,no,no,,idiom,there with bells on
+no,338,Spanner in the works,0.080,1,0.045,no,no,no,,idiom,spanner in the works;wrench in the works
+no,339,Sit on the fence,0.079,3,0.147,yes,no,yes,DROPPED: one of the 10 weakest with a picture; rating raised from 2,idiom,sit_INF on the fence;sitting on the fence
+no,340,Acid test,0.078,2,0.140,no,no,no,,idiom,acid test
+no,341,Donkey's years,0.074,1,0.021,no,no,no,,idiom,donkey's years
+no,342,Not playing with a full deck,0.071,1,0.015,no,no,no,,idiom,with a full deck
+no,343,Old hand,0.066,1,0.052,no,no,no,,idiom,an old hand at
+no,344,The devil is in the detail,0.065,3,0.070,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,proverb,devil is in the details;devil is in the detail
+no,345,Method to my madness,0.065,3,0.027,yes,no,no,rating raised from 2,idiom,"method to {my,his,her,the} madness"
+no,346,Place in the sun,0.065,1,0.026,no,no,no,,idiom,a place in the sun
+no,347,Storm in a teacup,0.062,1,0.038,no,no,no,,idiom,storm in a teacup;tempest in a teapot
+no,348,The ball is in your court,0.061,3,0.015,yes,band 3,yes,DROPPED: one of the 10 weakest with a picture,idiom,"the ball is in your;the ball is in {my,his,her,their} court"
+no,349,Off to a flying start,0.058,1,0.027,no,no,no,,idiom,a flying start
+no,350,Stuck in a time warp,0.056,1,0.045,no,no,no,,idiom,in a time warp
+no,351,"Year in, year out",0.055,2,0.088,no,no,no,,idiom,year in and year out
+no,352,University of life,0.052,1,0.006,no,no,no,,idiom,university of life
+no,353,Makes your flesh crawl,0.051,1,0.026,no,no,no,,idiom,flesh crawl
+no,354,Punch above your weight,0.049,2,0.034,no,no,no,,idiom,"punch_INF above {my,your,his,her,its,their} weight"
+no,355,Chase rainbows,0.049,1,0.011,no,no,no,,idiom,chasing rainbows;chase rainbows
+no,356,On the rocks,0.048,2,0.010,no,no,no,,idiom,marriage is on the rocks;marriage on the rocks
+no,357,Laugh a minute,0.045,1,0.011,no,no,no,,idiom,a laugh a minute
+no,358,Hanging on by your fingernails,0.045,1,0.006,no,no,no,,idiom,"hanging on by {my,your,his,her,their} fingernails"
+no,359,Put your thinking cap on,0.045,1,0.011,no,no,no,,idiom,your thinking cap
+no,360,Top banana,0.044,1,0.006,no,no,no,,idiom,top banana
+no,361,Best thing since sliced bread,0.039,3,0.027,yes,no,no,rating raised from 2,idiom,since sliced bread
+no,362,Proud as a peacock,0.039,1,0.017,no,no,no,,simile,proud as a peacock
+no,363,Golden handshake,0.038,1,0.014,no,no,no,,idiom,golden handshake
+no,364,Let me see the colour of your money,0.036,1,0.004,no,no,no,,expression,the colour of your money;the color of your money
+no,365,In the red,0.035,2,0.005,no,no,no,,idiom,back in the red;firmly in the red
+no,366,Until hell freezes over,0.032,1,0.008,no,no,no,,idiom,until hell freezes over
+no,367,Lights are on but nobody is home,0.032,1,0.003,no,no,no,,idiom,but nobody is home;but nobody's home
+no,368,In the black,0.031,2,0.015,no,no,no,,idiom,back in the black
+no,369,"No pain, no gain",0.028,3,0.006,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,proverb,no pain no gain
+no,370,Bottom falls out,0.026,1,0.035,no,no,no,,idiom,the bottom fell out of;the bottom falls out of
+no,371,Cook someone's goose,0.026,1,0.005,no,no,no,,idiom,"cooked {my,your,his,her,their} goose"
+no,372,Going places,0.025,1,0.003,no,no,no,,idiom,you are going places;really going places
+no,373,Grease someone's palm,0.022,1,0.005,no,no,no,,idiom,"grease_INF {my,your,his,her,their} palm;greasing palms"
+no,374,Do time,0.020,1,0.006,no,no,no,,idiom,doing time in prison;done time in prison
+no,375,Take each day as it comes,0.018,2,0.024,no,no,no,,idiom,each day as it comes
+no,376,Living on the breadline,0.018,1,0.010,no,no,no,,idiom,on the breadline
+no,377,Schoolboy error,0.016,1,0.003,no,no,no,,idiom,schoolboy error
+no,378,Your jaw drops,0.015,3,0.463,yes,no,no,NEW: not in phrases.yml yet; rating raised from 2,idiom,"{my,his,her} jaw dropped;jaw drops"
+no,379,In the bag,0.013,2,0.002,no,no,no,,idiom,it is in the bag;in the bag already
+no,380,Wooden spoon,0.013,1,0.069,no,no,no,,idiom,the wooden spoon
+no,381,"Eat, sleep and breathe something",0.013,1,0.004,no,no,no,,idiom,sleep and breathe
+no,382,In someone's black book,0.010,1,0.005,no,no,no,,idiom,"in {my,your,his,her,their} black book"
+no,383,Explore all avenues,0.009,1,0.004,no,no,no,,idiom,explore all avenues
+no,384,Chance your arm,0.007,1,0.008,no,no,no,,idiom,"chance_INF {my,your,his,her,their} arm"
+no,385,Off colour,0.003,1,0.001,no,no,no,,idiom,looking a bit off colour;feeling off colour
+no,386,Easy as ABC,0.002,2,0.005,no,no,no,,simile,easy as ABC
+no,387,As cheap as chips,0.001,2,0.001,yes,no,no,NEW: not in phrases.yml yet; rating raised from 1,idiom,as cheap as chips
+no,388,Shown the red card,0.001,1,0.001,no,no,no,,idiom,shown the red card
+no,389,On the brain,0.000,1,0.001,no,no,no,,idiom,got it on the brain
+no,,A broken watch is right twice a day,0.002,,,no,no,no,removed: obscure,proverb,
+no,,After the watershed,0.002,,,no,no,no,removed: obscure,idiom,
+no,,Ahead of time,0.850,,,no,no,no,removed: plain phrase,idiom,
+no,,As time goes by,0.600,,,no,no,no,removed: plain phrase,idiom,
+no,,Black and white,4.499,,,no,no,no,removed: plain phrase,idiom,
+no,,Black as night,0.123,,,no,no,no,removed: plain phrase,simile,
+no,,Black eye,1.545,,,no,no,no,removed: plain phrase,idiom,
+no,,Black market,3.459,,,no,no,no,removed: plain phrase,compound noun,
+no,,Black out,1.038,,,no,no,no,removed: plain phrase,phrasal verb,
+no,,Blackball,0.083,,,no,no,no,removed: single word,verb,
+no,,Blacklist,0.426,,,no,no,no,removed: single word,verb,
+no,,Blackmail,8.680,,,no,no,no,removed: single word,verb,
+no,,Blind date,1.458,,,no,no,no,removed: plain phrase,idiom,
+no,,Blood red,0.257,,,no,no,no,removed: plain phrase,simile,
+no,,Blue ribbon,0.508,,,no,no,no,removed: obscure,idiom,
+no,,Bookworm,0.549,,,no,no,no,removed: single word,noun,
+no,,Brainstorm,0.685,,,no,no,no,removed: single word,verb,
+no,,Breadwinner,0.282,,,no,no,no,removed: single word,noun,
+no,,By degrees,0.082,,,no,no,no,removed: plain phrase,idiom,
+no,,Calling time,0.057,,,no,no,no,removed: obscure,idiom,
+no,,Cat burglar,0.398,,,no,no,no,removed: plain phrase,compound noun,
+no,,Catch someone at a bad time,0.000,,,no,no,no,removed: plain phrase,idiom,
+no,,Cheesy,2.610,,,no,no,no,removed: single word,adjective,
+no,,"Clock in, clock out",0.000,,,no,no,no,removed: plain phrase,phrasal verb,
+no,,Copycat,1.693,,,no,no,no,removed: single word,noun,
+no,,Day to day,0.800,,,no,no,no,removed: plain phrase,idiom,
+no,,Double date,0.932,,,no,no,no,removed: plain phrase,idiom,
+no,,Dropout,0.907,,,no,no,no,removed: single word,noun,
+no,,Egghead,0.733,,,no,no,no,removed: single word,noun,
+no,,Eye-catching,0.114,,,no,no,no,removed: single word,adjective,
+no,,Fallen in love,3.635,,,no,no,no,removed: plain phrase,idiom,
+no,,Fill in the blanks,0.412,,,no,no,no,removed: plain phrase,phrasal verb,
+no,,"First in, best dressed",0.000,,,no,no,no,removed: obscure,proverb,
+no,,From now on,29.267,,,no,no,no,removed: plain phrase,idiom,
+no,,From time to time,5.610,,,no,no,no,removed: plain phrase,idiom,
+no,,Full of the joys of spring,0.005,,,no,no,no,removed: obscure,idiom,
+no,,Hard time,12.470,,,no,no,no,removed: plain phrase,idiom,
+no,,In the interim,0.217,,,no,no,no,removed: plain phrase,idiom,
+no,,In your own time,0.358,,,no,no,no,removed: plain phrase,idiom,
+no,,Landslide victory,0.047,,,no,no,no,removed: plain phrase,idiom,
+no,,Learn by rote,0.002,,,no,no,no,removed: plain phrase,idiom,
+no,,Learn something off by heart,0.000,,,no,no,no,removed: plain phrase,idiom,
+no,,Lemon,13.133,,,no,no,no,removed: single word,noun,
+no,,Lightning fast,0.064,,,no,no,no,removed: plain phrase,idiom,
+no,,Lovey-dovey,0.416,,,no,no,no,removed: single word,adjective,
+no,,Make time,1.510,,,no,no,no,removed: plain phrase,idiom,
+no,,Not letting grass grow under your feet,0.000,,,no,no,no,removed: obscure,idiom,
+no,,Not letting moss grow over,0.000,,,no,no,no,removed: obscure,idiom,
+no,,Now and then,8.109,,,no,no,no,removed: plain phrase,idiom,
+no,,Out of time,8.893,,,no,no,no,removed: plain phrase,idiom,
+no,,Red-eye,0.462,,,no,no,no,removed: single word,noun,
+no,,Road hog,0.100,,,no,no,no,removed: obscure,idiom,
+no,,Save time,0.927,,,no,no,no,removed: plain phrase,expression,
+no,,School of thought,0.099,,,no,no,no,removed: plain phrase,idiom,
+no,,Sell ice to Eskimos,0.006,,,no,no,no,removed: dated or offensive,idiom,
+no,,Shelf life,0.285,,,no,no,no,removed: plain phrase,idiom,
+no,,Show of hands,0.706,,,no,no,no,removed: plain phrase,idiom,
+no,,Single file,0.979,,,no,no,no,removed: plain phrase,idiom,
+no,,Skip class,0.123,,,no,no,no,removed: plain phrase,expression,
+no,,Sleeping partner,0.031,,,no,no,no,removed: obscure,idiom,
+no,,The big time,1.063,,,no,no,no,removed: plain phrase,idiom,
+no,,Time for a change,0.564,,,no,no,no,removed: plain phrase,expression,
+no,,Too many chiefs and not enough Indians,0.001,,,no,no,no,removed: dated or offensive,idiom,
+no,,Walk out on someone,0.000,,,no,no,no,removed: plain phrase,phrasal verb,
+no,,Wasting time,4.170,,,no,no,no,removed: plain phrase,expression,
+no,,White collar,0.517,,,no,no,no,removed: plain phrase,idiom,
+no,,Whitewash,0.365,,,no,no,no,removed: single word,verb,
+no,,Yellow-bellied,0.244,,,no,no,no,removed: single word,adjective,

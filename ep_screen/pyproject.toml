@@ -1,0 +1,10 @@
+[project]
+name = "ep-screen"
+version = "0.1.0"
+description = "Shows stored English phrase screens on a Raspberry Pi e-paper display"
+requires-python = ">=3.9"
+# No dependencies: the panel driver and GPIO libraries come from the system (setup_pi.sh).
+dependencies = []
+
+[tool.uv]
+package = false

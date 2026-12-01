@@ -1,0 +1,1230 @@
+# Phrases taken out of phrases.yml. They are not shown, drawn or checked.
+# Each has one example. To bring one back, move it to phrases.yml, write two more examples
+# (use `examples:` with exactly three), and add its picture in scenes/ if it has none.
+# Source of many entries: http://portallas.com idiom list (Christopher D. Morgan),
+# with explanations in other words.
+
+- phrase: Once in a blue moon
+  type: idiom
+  explanation: very rarely
+  example: My brother lives abroad, so we meet once in a blue moon.
+
+- phrase: Sit on the fence
+  type: idiom
+  explanation: to avoid choosing a side
+  example: You can't sit on the fence forever. Which plan do you prefer?
+
+- phrase: By the skin of my teeth
+  type: idiom
+  explanation: only just managing to succeed
+  example: I passed the exam by the skin of my teeth.
+
+- phrase: Let the cat out of the bag
+  type: idiom
+  explanation: to reveal a secret by mistake
+  example: He let the cat out of the bag about their engagement.
+
+- phrase: The ball is in your court
+  type: idiom
+  explanation: it is your turn to decide or act
+  example: I've made my offer, so the ball is in your court.
+
+- phrase: With a grain of salt
+  type: idiom
+  explanation: without fully believing it
+  example: Take online reviews with a grain of salt.
+
+- phrase: Add fuel to the fire
+  type: idiom
+  explanation: to make a bad situation worse
+  example: Shouting at him will only add fuel to the fire.
+
+- phrase: Look before you leap
+  type: proverb
+  explanation: to think carefully before you act
+  example: Read the contract first. Look before you leap.
+
+- phrase: Cry over spilt milk
+  type: idiom
+  explanation: to regret what cannot be changed
+  example: The vase is broken, so there's no use crying over spilt milk.
+
+- phrase: On cloud nine
+  type: idiom
+  explanation: extremely happy
+  example: She was on cloud nine after she got the job.
+
+- phrase: Acid test
+  type: idiom
+  explanation: a true test of how good a thing is
+  example: The winter will be the acid test for our new roof.
+
+- phrase: Actions speak louder than words
+  type: proverb
+  explanation: what you do matters more than talk
+  example: He promised to help, but actions speak louder than words.
+
+- phrase: Add insult to injury
+  type: idiom
+  explanation: to make a bad situation even worse
+  example: I missed the bus, and to add insult to injury, it started to rain.
+
+- phrase: After the watershed
+  type: idiom
+  explanation: late enough for adult TV shows
+  example: That film can only be shown after the watershed.
+
+- phrase: Ahead of time
+  type: idiom
+  explanation: earlier than planned
+  example: The builders finished the work ahead of time.
+
+- phrase: As time goes by
+  type: idiom
+  explanation: as time passes
+  example: As time goes by, the city feels more like home.
+
+- phrase: Be glad to see the back of
+  type: idiom
+  explanation: to be happy when someone leaves
+  example: I'll be glad to see the back of that noisy neighbour.
+
+- phrase: Beat the clock
+  type: idiom
+  explanation: to finish before time runs out
+  example: We posted the forms at five to five and beat the clock.
+
+- phrase: Bee in your bonnet
+  type: idiom
+  explanation: an idea you cannot stop talking about
+  example: He has a bee in his bonnet about saving water.
+
+- phrase: Behind the times
+  type: idiom
+  explanation: old-fashioned
+  example: Our office still uses a fax machine. We're behind the times.
+
+- phrase: Best thing since sliced bread
+  type: idiom
+  explanation: an excellent new idea or invention
+  example: My dad thinks the robot mower is the best thing since sliced bread.
+
+- phrase: Big cheese
+  type: idiom
+  explanation: an important, powerful person
+  example: He is a big cheese at the bank now.
+
+- phrase: A bird in the hand is worth two in the bush
+  type: proverb
+  explanation: keep what you have, don't risk it
+  example: I'll take the first offer. A bird in the hand is worth two in the bush.
+
+- phrase: Black and white
+  type: idiom
+  explanation: seen as simply right or wrong
+  example: Life isn't always black and white.
+
+- phrase: Black as night
+  type: simile
+  explanation: very dark
+  example: The cellar was as black as night.
+
+- phrase: Black eye
+  type: idiom
+  explanation: a bruise around the eye
+  example: The ball hit him and gave him a black eye.
+
+- phrase: Black market
+  type: compound noun
+  explanation: illegal buying and selling
+  example: The tickets were sold on the black market.
+
+- phrase: Black out
+  type: phrasal verb
+  explanation: to faint, or to switch off all lights
+  example: It was so hot that I nearly blacked out.
+
+- phrase: Blackball
+  type: verb
+  explanation: to shut someone out of a group
+  example: The members blackballed him after the argument.
+
+- phrase: Blacklist
+  type: verb
+  explanation: to put on a list of those to avoid
+  example: The shop blacklisted customers who never paid.
+
+- phrase: Blackmail
+  type: verb
+  explanation: to demand money to keep a secret
+  example: Someone tried to blackmail him with old photos.
+
+- phrase: Blind date
+  type: idiom
+  explanation: a date with someone you never met
+  example: My friends set me up on a blind date.
+
+- phrase: Blood red
+  type: simile
+  explanation: a deep red colour
+  example: The sky turned blood red at sunset.
+
+- phrase: Blood, sweat and tears
+  type: idiom
+  explanation: very hard work and effort
+  example: It took blood, sweat and tears to open the shop.
+
+- phrase: Blow a fuse
+  type: idiom
+  explanation: to get very angry suddenly
+  example: Dad blew a fuse when he saw the phone bill.
+
+- phrase: Blue blood
+  type: idiom
+  explanation: a noble or aristocratic family
+  example: She has blue blood and grew up in a castle.
+
+- phrase: Blue in the face
+  type: idiom
+  explanation: tired from arguing in vain
+  example: You can argue until you're blue in the face. I won't go.
+
+- phrase: Blue ribbon
+  type: idiom
+  explanation: of the highest quality
+  example: The hotel is known for its blue ribbon service.
+
+- phrase: Bolt from the blue
+  type: idiom
+  explanation: sudden and unexpected bad news
+  example: The news that the factory would close was a bolt from the blue.
+
+- phrase: Bookworm
+  type: noun
+  explanation: someone who loves reading
+  example: My sister is a real bookworm.
+
+- phrase: Born with a silver spoon in your mouth
+  type: idiom
+  explanation: born into a rich family
+  example: He was born with a silver spoon in his mouth and never had to work.
+
+- phrase: Bottom falls out
+  type: idiom
+  explanation: a plan or market suddenly collapses
+  example: The bottom fell out of the market, and prices dropped.
+
+- phrase: Brainstorm
+  type: verb
+  explanation: to think up many new ideas
+  example: Let's brainstorm some names for the project.
+
+- phrase: Breadwinner
+  type: noun
+  explanation: the main earner in a family
+  example: After the move, Mum became the breadwinner.
+
+- phrase: Bring home the bacon
+  type: idiom
+  explanation: to earn money for the family
+  example: Someone has to bring home the bacon.
+
+- phrase: A broken watch is right twice a day
+  type: proverb
+  explanation: even the unreliable can be right once
+  example: He guessed correctly, but a broken watch is right twice a day.
+
+- phrase: Buckle down
+  type: phrasal verb
+  explanation: to start working hard
+  example: You need to buckle down if you want to pass.
+
+- phrase: Bun in the oven
+  type: idiom
+  explanation: expecting a baby
+  example: Have you heard? They've got a bun in the oven.
+
+- phrase: Butter up
+  type: phrasal verb
+  explanation: to flatter someone to get a favour
+  example: He's buttering up the boss to get a day off.
+
+- phrase: By degrees
+  type: idiom
+  explanation: little by little
+  example: By degrees, she became more confident.
+
+- phrase: Calling time
+  type: idiom
+  explanation: deciding to end something
+  example: After twenty years, she is calling time on her career.
+
+- phrase: Carry the torch for
+  type: idiom
+  explanation: to love someone who isn't yours
+  example: He has carried the torch for her since school.
+
+- phrase: Cat burglar
+  type: compound noun
+  explanation: a thief who climbs into buildings
+  example: A cat burglar got in through the top window.
+
+- phrase: Catch someone at a bad time
+  type: idiom
+  explanation: to come at an awkward moment
+  example: Sorry, have I caught you at a bad time?
+
+- phrase: Chance your arm
+  type: idiom
+  explanation: to try despite a slim chance
+  example: I decided to chance my arm and ask for a raise.
+
+- phrase: Chase rainbows
+  type: idiom
+  explanation: to pursue impossible dreams
+  example: Stop chasing rainbows and find a steady job.
+
+- phrase: Chase your tail
+  type: idiom
+  explanation: to be busy but achieve nothing
+  example: I've been chasing my tail all morning.
+
+- phrase: Cheesy
+  type: adjective
+  explanation: silly, cheap or not sincere
+  example: The film had a very cheesy ending.
+
+- phrase: Clock in, clock out
+  type: phrasal verb
+  explanation: to record when you start and stop work
+  example: We have to clock in and clock out every day.
+
+- phrase: Coming of age
+  type: idiom
+  explanation: reaching adulthood or maturity
+  example: The story is about a boy's coming of age.
+
+- phrase: Cook someone's goose
+  type: idiom
+  explanation: to ruin someone's chances
+  example: The missing receipt really cooked his goose.
+
+- phrase: Copycat
+  type: noun
+  explanation: someone who copies other people
+  example: You copycat! You bought the same bag as me.
+
+- phrase: Couch potato
+  type: idiom
+  explanation: a lazy person who watches lots of TV
+  example: Get up and walk! Don't be a couch potato.
+
+- phrase: Cover a lot of ground
+  type: idiom
+  explanation: to deal with many things
+  example: We covered a lot of ground in today's lesson.
+
+- phrase: Crunch time
+  type: idiom
+  explanation: the moment a big decision is due
+  example: "It's crunch time: do we sign or not?"
+
+- phrase: Curiosity killed the cat
+  type: proverb
+  explanation: being too nosy can get you in trouble
+  example: Don't open that letter. Curiosity killed the cat.
+
+- phrase: Cut your own throat
+  type: idiom
+  explanation: to cause your own downfall
+  example: By upsetting your best client, you're cutting your own throat.
+
+- phrase: Cut the mustard
+  type: idiom
+  explanation: to be good enough
+  example: The new player just didn't cut the mustard.
+
+- phrase: Day to day
+  type: idiom
+  explanation: happening as part of normal life
+  example: She handles the day to day running of the shop.
+
+- phrase: Dead duck
+  type: idiom
+  explanation: a plan that is sure to fail
+  example: Without funding, the project is a dead duck.
+
+- phrase: Dead wood
+  type: idiom
+  explanation: people or things no longer useful
+  example: The new manager wants to clear out the dead wood.
+
+- phrase: Do time
+  type: idiom
+  explanation: to spend time in prison
+  example: He did time for robbing a bank.
+
+- phrase: Donkey's years
+  type: idiom
+  explanation: a very long time
+  example: I haven't seen her in donkey's years.
+
+- phrase: Don't count your chickens before they've hatched
+  type: proverb
+  explanation: don't rely on something too early
+  example: You haven't got the job yet. Don't count your chickens before they've hatched.
+
+- phrase: Don't give up the day job
+  type: expression
+  explanation: you're not good enough to turn pro
+  example: Nice singing, but don't give up the day job.
+
+- phrase: Don't put all your eggs in one basket
+  type: proverb
+  explanation: don't rely on just one thing
+  example: Apply to several schools. Don't put all your eggs in one basket.
+
+- phrase: Double date
+  type: idiom
+  explanation: two couples going out together
+  example: We went on a double date to the cinema.
+
+- phrase: Drastic times call for drastic measures
+  type: proverb
+  explanation: a desperate case needs bold action
+  example: We sold the car. Drastic times call for drastic measures.
+
+- phrase: Dropout
+  type: noun
+  explanation: someone who quits school too early
+  example: He was a college dropout who started his own firm.
+
+- phrase: Eager beaver
+  type: idiom
+  explanation: a keen and hard-working person
+  example: The new girl is an eager beaver who arrives early.
+
+- phrase: Easy as ABC
+  type: simile
+  explanation: very easy
+  example: Setting up the tent is as easy as ABC.
+
+- phrase: Eat, sleep and breathe something
+  type: idiom
+  explanation: to be wholly devoted to something
+  example: My brother eats, sleeps and breathes football.
+
+- phrase: Egghead
+  type: noun
+  explanation: a very studious, academic person
+  example: Ask the egghead in the library.
+
+- phrase: Elbow room
+  type: idiom
+  explanation: enough space to move or work
+  example: This kitchen doesn't give me much elbow room.
+
+- phrase: Eleventh hour
+  type: idiom
+  explanation: the last possible moment
+  example: The deal was saved at the eleventh hour.
+
+- phrase: Every cloud has a silver lining
+  type: proverb
+  explanation: something good can come from bad
+  example: I lost my job but found a better one. Every cloud has a silver lining.
+
+- phrase: Explore all avenues
+  type: idiom
+  explanation: to consider every possibility
+  example: We'll explore all avenues before we give up.
+
+- phrase: Eye-catching
+  type: adjective
+  explanation: attracting attention
+  example: She designed an eye-catching poster.
+
+- phrase: Fallen in love
+  type: idiom
+  explanation: started to love someone
+  example: They have fallen in love with each other.
+
+- phrase: Feeling blue
+  type: idiom
+  explanation: feeling sad
+  example: I've been feeling blue since my friend moved away.
+
+- phrase: Fever pitch
+  type: idiom
+  explanation: a state of intense excitement
+  example: Excitement reached fever pitch before the final.
+
+- phrase: Fill in the blanks
+  type: phrasal verb
+  explanation: to add the missing information
+  example: I heard part of the story. Can you fill in the blanks?
+
+- phrase: First in, best dressed
+  type: proverb
+  explanation: those who come first get the best pick
+  example: The free shirts are going fast, so first in, best dressed.
+
+- phrase: From now on
+  type: idiom
+  explanation: starting now and into the future
+  example: From now on, I'll lock the door.
+
+- phrase: From time to time
+  type: idiom
+  explanation: occasionally
+  example: We still meet for coffee from time to time.
+
+- phrase: Full of beans
+  type: idiom
+  explanation: lively and full of energy
+  example: The children were full of beans this morning.
+
+- phrase: Full of the joys of spring
+  type: idiom
+  explanation: very happy and energetic
+  example: He came in full of the joys of spring.
+
+- phrase: Getting sacked
+  type: idiom
+  explanation: losing your job
+  example: He is worried about getting sacked for being late.
+
+- phrase: Give the green light
+  type: idiom
+  explanation: to give permission to go ahead
+  example: The council gave the green light to the new park.
+
+- phrase: Go belly up
+  type: idiom
+  explanation: to fail completely
+  example: The restaurant went belly up within a year.
+
+- phrase: Going places
+  type: idiom
+  explanation: likely to be very successful
+  example: That young designer is really going places.
+
+- phrase: Golden boy
+  type: idiom
+  explanation: a young man admired for his success
+  example: He is the golden boy of the local swimming club.
+
+- phrase: Golden handshake
+  type: idiom
+  explanation: big money paid to someone leaving
+  example: The director retired with a golden handshake.
+
+- phrase: The grass is always greener on the other side
+  type: proverb
+  explanation: others always seem to have it better
+  example: He wants her job, but the grass is always greener on the other side.
+
+- phrase: Grease someone's palm
+  type: idiom
+  explanation: to bribe someone
+  example: He greased the guard's palm to get in.
+
+- phrase: Green thumb
+  type: idiom
+  explanation: a talent for growing plants
+  example: My grandma has a green thumb.
+
+- phrase: Green with envy
+  type: idiom
+  explanation: very jealous
+  example: My friends were green with envy when they saw my bike.
+
+- phrase: Hanging on by your fingernails
+  type: idiom
+  explanation: barely managing to keep going
+  example: The small firm is hanging on by its fingernails.
+
+- phrase: Hard as nails
+  type: simile
+  explanation: tough and showing no pity
+  example: Our trainer is as hard as nails.
+
+- phrase: Hard time
+  type: idiom
+  explanation: a period of difficulty
+  example: She had a hard time finding a flat.
+
+- phrase: Head in the clouds
+  type: idiom
+  explanation: having unrealistic ideas
+  example: He walks around with his head in the clouds.
+
+- phrase: Heart is in the right place
+  type: idiom
+  explanation: meaning well, even if it goes wrong
+  example: He's clumsy, but his heart is in the right place.
+
+- phrase: High time
+  type: idiom
+  explanation: something is overdue
+  example: It's high time you cleaned your room.
+
+- phrase: Hit the big time
+  type: idiom
+  explanation: to become famous or successful
+  example: The band hit the big time with their second song.
+
+- phrase: Hit the panic button
+  type: idiom
+  explanation: to react in a hurry without thinking
+  example: Don't hit the panic button over one bad week.
+
+- phrase: Honest as the day is long
+  type: simile
+  explanation: completely honest
+  example: You can trust Sam. He's as honest as the day is long.
+
+- phrase: In your own time
+  type: idiom
+  explanation: at your own pace
+  example: There's no rush. Finish it in your own time.
+
+- phrase: In someone's black book
+  type: idiom
+  explanation: out of favour with someone
+  example: I forgot her birthday, so I'm in her black book.
+
+- phrase: In the bag
+  type: idiom
+  explanation: certain to be won or achieved
+  example: With a three goal lead, the match is in the bag.
+
+- phrase: In the black
+  type: idiom
+  explanation: making a profit, not in debt
+  example: After two hard years, the firm is back in the black.
+
+- phrase: In the interim
+  type: idiom
+  explanation: in the time between two events
+  example: The new boss starts in May. In the interim, Jo is in charge.
+
+- phrase: In the red
+  type: idiom
+  explanation: in debt to the bank
+  example: I'm in the red again this month.
+
+- phrase: On the same wavelength
+  type: idiom
+  explanation: thinking alike and agreeing
+  example: My partner and I are on the same wavelength.
+
+- phrase: It takes two to tango
+  type: proverb
+  explanation: both sides share responsibility
+  example: Don't blame only him. It takes two to tango.
+
+- phrase: Itchy feet
+  type: idiom
+  explanation: a strong wish to travel or move on
+  example: After a year at home, I've got itchy feet.
+
+- phrase: Jump on the bandwagon
+  type: idiom
+  explanation: to join a popular trend
+  example: Many shops jumped on the bandwagon and sold the toy.
+
+- phrase: Keep something at bay
+  type: idiom
+  explanation: to stop something from coming closer
+  example: A cup of tea keeps the cold at bay.
+
+- phrase: Keeping your finger on the pulse
+  type: idiom
+  explanation: knowing the latest developments
+  example: Reading the news helps me keep my finger on the pulse.
+
+- phrase: Landslide victory
+  type: idiom
+  explanation: a win by a huge margin
+  example: The mayor won a landslide victory.
+
+- phrase: Laugh a minute
+  type: idiom
+  explanation: very funny person or thing
+  example: Our new teacher is a laugh a minute.
+
+- phrase: Learn by rote
+  type: idiom
+  explanation: to memorise without understanding
+  example: We learned the dates by rote.
+
+- phrase: Learn something off by heart
+  type: idiom
+  explanation: to memorise something perfectly
+  example: I learned the poem off by heart.
+
+- phrase: Lemon
+  type: noun
+  explanation: a car or product full of faults
+  example: The used car turned out to be a lemon.
+
+- phrase: Let me see the colour of your money
+  type: expression
+  explanation: show me that you can pay
+  example: Before I wrap it, let me see the colour of your money.
+
+- phrase: Let sleeping dogs lie
+  type: proverb
+  explanation: don't stir up an old problem
+  example: Don't mention the argument. Let sleeping dogs lie.
+
+- phrase: Lightning fast
+  type: idiom
+  explanation: extremely fast
+  example: The new computer is lightning fast.
+
+- phrase: Lights are on but nobody is home
+  type: idiom
+  explanation: a person is dim or not paying attention
+  example: I asked him twice. The lights are on but nobody is home.
+
+- phrase: Like there's no tomorrow
+  type: idiom
+  explanation: very fast or eagerly
+  example: He was eating like there's no tomorrow.
+
+- phrase: Lining up all the ducks in a row
+  type: idiom
+  explanation: getting well organised in advance
+  example: We are lining up all the ducks in a row before the launch.
+
+- phrase: Living beyond your means
+  type: idiom
+  explanation: spending more than you can afford
+  example: A new car every year? You're living beyond your means.
+
+- phrase: Living on the breadline
+  type: idiom
+  explanation: being very poor
+  example: Many families are living on the breadline.
+
+- phrase: Long arm of the law
+  type: idiom
+  explanation: the far-reaching power of the police
+  example: He fled abroad, but the long arm of the law found him.
+
+- phrase: Lovey-dovey
+  type: adjective
+  explanation: showing too much affection
+  example: The new couple are all lovey-dovey.
+
+- phrase: Lump in your throat
+  type: idiom
+  explanation: a tight feeling from strong emotion
+  example: The speech gave me a lump in my throat.
+
+- phrase: Make time
+  type: idiom
+  explanation: to find time for something important
+  example: I always make time for my family.
+
+- phrase: Makes your flesh crawl
+  type: idiom
+  explanation: makes you feel disgust or fear
+  example: The sound of those rats makes my flesh crawl.
+
+- phrase: Making good time
+  type: idiom
+  explanation: moving faster than expected
+  example: We're making good time, so let's stop for lunch.
+
+- phrase: Making headway
+  type: idiom
+  explanation: making progress
+  example: We are finally making headway with the repairs.
+
+- phrase: Method to my madness
+  type: idiom
+  explanation: sense behind what looks random
+  example: My desk looks messy, but there's a method to my madness.
+
+- phrase: Mile a minute
+  type: idiom
+  explanation: very fast
+  example: She was talking a mile a minute.
+
+- phrase: Monkey business
+  type: idiom
+  explanation: mischief or dishonest behaviour
+  example: The teacher won't stand for any monkey business.
+
+- phrase: Month of Sundays
+  type: idiom
+  explanation: a very long time
+  example: I haven't been there in a month of Sundays.
+
+- phrase: Murphy's law
+  type: expression
+  explanation: whatever can go wrong will go wrong
+  example: It rained right after I washed the car. Murphy's law!
+
+- phrase: Not letting grass grow under your feet
+  type: idiom
+  explanation: not delaying in getting things done
+  example: You've booked already? You're not letting grass grow under your feet.
+
+- phrase: Not letting moss grow over
+  type: idiom
+  explanation: acting without any delay
+  example: She replied at once, not letting moss grow over the matter.
+
+- phrase: Not playing with a full deck
+  type: idiom
+  explanation: not very clever or sensible
+  example: Anyone who swims there isn't playing with a full deck.
+
+- phrase: Now and then
+  type: idiom
+  explanation: occasionally
+  example: I like to treat myself now and then.
+
+- phrase: Off colour
+  type: idiom
+  explanation: slightly unwell
+  example: You look a bit off colour today.
+
+- phrase: Off to a flying start
+  type: idiom
+  explanation: beginning very successfully
+  example: The new shop is off to a flying start.
+
+- phrase: Old hand
+  type: idiom
+  explanation: a very experienced person
+  example: Ask Tom. He's an old hand at fixing bikes.
+
+- phrase: Old school
+  type: idiom
+  explanation: following old ideas or styles
+  example: My grandpa is old school and still writes letters.
+
+- phrase: On the brain
+  type: idiom
+  explanation: thought about all the time
+  example: You've got food on the brain today.
+
+- phrase: On the rocks
+  type: idiom
+  explanation: a relationship in serious trouble
+  example: I heard their marriage is on the rocks.
+
+- phrase: Out of the red
+  type: idiom
+  explanation: no longer in debt
+  example: The sale helped us get out of the red.
+
+- phrase: Out of time
+  type: idiom
+  explanation: with no time left
+  example: Put your pens down. You're out of time.
+
+- phrase: Paint the town red
+  type: idiom
+  explanation: to go out and celebrate wildly
+  example: Exams are over, so let's paint the town red.
+
+- phrase: A picture paints a thousand words
+  type: proverb
+  explanation: an image explains more than words
+  example: Show them the photo. A picture paints a thousand words.
+
+- phrase: Pitch black
+  type: simile
+  explanation: completely dark
+  example: It was pitch black in the tunnel.
+
+- phrase: Place in the sun
+  type: idiom
+  explanation: a position of success and happiness
+  example: After years of work, she found her place in the sun.
+
+- phrase: Pop the question
+  type: idiom
+  explanation: to ask someone to marry you
+  example: He popped the question on the beach.
+
+- phrase: Pot calling the kettle black
+  type: idiom
+  explanation: blaming others for your own fault
+  example: You call me late? That's the pot calling the kettle black.
+
+- phrase: Proud as a peacock
+  type: simile
+  explanation: very proud
+  example: He was as proud as a peacock of his new car.
+
+- phrase: Pull the wool over someone's eyes
+  type: idiom
+  explanation: to deceive someone
+  example: Don't try to pull the wool over my eyes.
+
+- phrase: Punch above your weight
+  type: idiom
+  explanation: to do better than expected of you
+  example: The small college punches above its weight.
+
+- phrase: Puppy love
+  type: idiom
+  explanation: a short, youthful crush
+  example: It was only puppy love, but it felt serious.
+
+- phrase: Put it in black and white
+  type: idiom
+  explanation: to write it down as proof
+  example: If you agree, put it in black and white.
+
+- phrase: Put your thinking cap on
+  type: idiom
+  explanation: to think hard about something
+  example: Put your thinking cap on. We need a name.
+
+- phrase: Rags to riches
+  type: idiom
+  explanation: from being poor to very rich
+  example: Her life is a true rags to riches story.
+
+- phrase: Raining cats and dogs
+  type: idiom
+  explanation: raining very heavily
+  example: Take an umbrella. It's raining cats and dogs.
+
+- phrase: Raise the white flag
+  type: idiom
+  explanation: to admit defeat
+  example: After an hour of arguing, I raised the white flag.
+
+- phrase: Rat race
+  type: idiom
+  explanation: a tiring, endless fight to succeed
+  example: He left the city to escape the rat race.
+
+- phrase: Red flag
+  type: idiom
+  explanation: a warning sign that something is wrong
+  example: Asking for money first is a red flag.
+
+- phrase: Red herring
+  type: idiom
+  explanation: a clue that leads you the wrong way
+  example: The muddy boots were a red herring.
+
+- phrase: Red hot
+  type: idiom
+  explanation: new, exciting and in demand
+  example: Their latest game is red hot right now.
+
+- phrase: Red in the face
+  type: idiom
+  explanation: embarrassed
+  example: I went red in the face when I fell over.
+
+- phrase: Red tape
+  type: idiom
+  explanation: rules and paperwork that slow things
+  example: Opening a cafe involves a lot of red tape.
+
+- phrase: Red-eye
+  type: noun
+  explanation: a flight that travels overnight
+  example: I took the red-eye and arrived at dawn.
+
+- phrase: Road hog
+  type: idiom
+  explanation: a careless, selfish driver
+  example: Some road hog took up both lanes.
+
+- phrase: Roll out the red carpet
+  type: idiom
+  explanation: to give a grand welcome
+  example: They rolled out the red carpet for the guests.
+
+- phrase: Sail through something
+  type: phrasal verb
+  explanation: to succeed at something with ease
+  example: She sailed through the interview.
+
+- phrase: Save time
+  type: expression
+  explanation: to do something in a quicker way
+  example: Take the motorway to save time.
+
+- phrase: School of hard knocks
+  type: idiom
+  explanation: learning from difficult experiences
+  example: He learned business in the school of hard knocks.
+
+- phrase: School of thought
+  type: idiom
+  explanation: a particular way of thinking
+  example: One school of thought says naps are good for you.
+
+- phrase: Schoolboy error
+  type: idiom
+  explanation: a basic, foolish mistake
+  example: Forgetting to save the file was a schoolboy error.
+
+- phrase: Seeing red
+  type: idiom
+  explanation: becoming extremely angry
+  example: I started seeing red when he pushed in.
+
+- phrase: Sell ice to Eskimos
+  type: idiom
+  explanation: to sell people what they do not need
+  example: She is so persuasive she could sell ice to Eskimos.
+
+- phrase: Shelf life
+  type: idiom
+  explanation: how long something stays usable
+  example: Fresh bread has a short shelf life.
+
+- phrase: Show of hands
+  type: idiom
+  explanation: a vote by raising hands
+  example: Let's decide by a show of hands.
+
+- phrase: Shown the red card
+  type: idiom
+  explanation: told to leave
+  example: He was shown the red card after being rude to a guest.
+
+- phrase: Silver screen
+  type: idiom
+  explanation: the cinema or film industry
+  example: She was a star of the silver screen.
+
+- phrase: Single file
+  type: idiom
+  explanation: a line of one behind another
+  example: Walk in single file along the narrow path.
+
+- phrase: Sink or swim
+  type: idiom
+  explanation: to fail or succeed on your own
+  example: On my first day, it was sink or swim.
+
+- phrase: Sinking your teeth into something
+  type: idiom
+  explanation: starting a task with real enthusiasm
+  example: I'm looking forward to sinking my teeth into this project.
+
+- phrase: Skip class
+  type: expression
+  explanation: to miss school on purpose
+  example: He skipped class to go to the park.
+
+- phrase: Sleeping partner
+  type: idiom
+  explanation: an investor who doesn't run the firm
+  example: My uncle is a sleeping partner in the bakery.
+
+- phrase: Slice of the pie
+  type: idiom
+  explanation: a share of the money or profit
+  example: Everyone wants a slice of the pie.
+
+- phrase: Smash hit
+  type: idiom
+  explanation: a very big success
+  example: Her first song was a smash hit.
+
+- phrase: Snowed under
+  type: idiom
+  explanation: having too much work to do
+  example: I can't come. I'm snowed under at work.
+
+- phrase: Sour grapes
+  type: idiom
+  explanation: scorning what you cannot have
+  example: He says the prize is silly, but that's just sour grapes.
+
+- phrase: Spanner in the works
+  type: idiom
+  explanation: something that suddenly spoils a plan
+  example: The train strike threw a spanner in the works.
+
+- phrase: Speaks volumes
+  type: idiom
+  explanation: shows a lot without any words
+  example: The look on her face speaks volumes.
+
+- phrase: Standing the test of time
+  type: idiom
+  explanation: lasting and working well for years
+  example: This old design is standing the test of time.
+
+- phrase: Stiff upper lip
+  type: idiom
+  explanation: hiding your feelings in hard times
+  example: He kept a stiff upper lip at the funeral.
+
+- phrase: Storm in a teacup
+  type: idiom
+  explanation: a big fuss about a small problem
+  example: The argument was just a storm in a teacup.
+
+- phrase: Straight from the horse's mouth
+  type: idiom
+  explanation: directly from the most reliable source
+  example: I got the news straight from the horse's mouth.
+
+- phrase: Stuck in a time warp
+  type: idiom
+  explanation: unchanged while the world moved on
+  example: The village seems stuck in a time warp.
+
+- phrase: Take each day as it comes
+  type: idiom
+  explanation: to deal with things as they happen
+  example: After the operation, I'm taking each day as it comes.
+
+- phrase: The big time
+  type: idiom
+  explanation: the top level of a profession
+  example: After years in small clubs, she made the big time.
+
+- phrase: The time is ripe
+  type: idiom
+  explanation: this is the best moment to act
+  example: The time is ripe to ask for a raise.
+
+- phrase: Thinking on your feet
+  type: idiom
+  explanation: deciding quickly as things change
+  example: A good waiter is used to thinking on his feet.
+
+- phrase: Tickled pink
+  type: idiom
+  explanation: very pleased
+  example: Grandma was tickled pink with her present.
+
+- phrase: Time for a change
+  type: expression
+  explanation: time to try something different
+  example: I've had this job for years. It's time for a change.
+
+- phrase: Time heals all wounds
+  type: proverb
+  explanation: painful feelings fade with time
+  example: You'll feel better. Time heals all wounds.
+
+- phrase: Time on your hands
+  type: idiom
+  explanation: free time to spare
+  example: Now that he's retired, he has time on his hands.
+
+- phrase: Too many chiefs and not enough Indians
+  type: idiom
+  explanation: too many bosses and too few workers
+  example: "Nothing gets done: too many chiefs and not enough Indians."
+
+- phrase: Top banana
+  type: idiom
+  explanation: the most important person in a group
+  example: Who's the top banana around here?
+
+- phrase: Top dog
+  type: idiom
+  explanation: the person in charge
+  example: Since the promotion, she's top dog in the office.
+
+- phrase: Tough cookie
+  type: idiom
+  explanation: a strong, determined person
+  example: Don't worry about her. She's a tough cookie.
+
+- phrase: Tricks of the trade
+  type: idiom
+  explanation: clever methods used by experts
+  example: An old baker taught me the tricks of the trade.
+
+- phrase: University of life
+  type: idiom
+  explanation: learning from everyday experience
+  example: I never went to college. I went to the university of life.
+
+- phrase: Until hell freezes over
+  type: idiom
+  explanation: for ever, as it will never happen
+  example: You can wait until hell freezes over, but I won't say sorry.
+
+- phrase: Up in smoke
+  type: idiom
+  explanation: ending with nothing achieved
+  example: Our holiday plans went up in smoke.
+
+- phrase: Waiting in the wings
+  type: idiom
+  explanation: ready to step in when a chance comes
+  example: A younger player is waiting in the wings.
+
+- phrase: Walk out on someone
+  type: phrasal verb
+  explanation: to leave a partner or family suddenly
+  example: He walked out on his family.
+
+- phrase: Wasting time
+  type: expression
+  explanation: spending time on nothing useful
+  example: Stop wasting time and start your homework.
+
+- phrase: Well-oiled machine
+  type: idiom
+  explanation: a group that works smoothly together
+  example: Our team runs like a well-oiled machine.
+
+- phrase: Whale of a time
+  type: idiom
+  explanation: a very enjoyable time
+  example: The kids had a whale of a time at the beach.
+
+- phrase: White collar
+  type: idiom
+  explanation: doing office work
+  example: He moved from the factory to a white collar job.
+
+- phrase: White elephant
+  type: idiom
+  explanation: a costly thing that is of little use
+  example: The empty stadium became a white elephant.
+
+- phrase: Whitewash
+  type: verb
+  explanation: to hide faults or wrongdoing
+  example: The report tried to whitewash the mistakes.
+
+- phrase: With bells on
+  type: idiom
+  explanation: gladly and eagerly
+  example: Invite me, and I'll be there with bells on.
+
+- phrase: Wooden spoon
+  type: idiom
+  explanation: the imaginary prize for coming last
+  example: Our team got the wooden spoon again.
+
+- phrase: Year in, year out
+  type: idiom
+  explanation: every year for many years
+  example: We visit the same lake year in, year out.
+
+- phrase: Yellow-bellied
+  type: adjective
+  explanation: cowardly
+  example: The yellow-bellied pirate hid below deck.
+
+- phrase: You can't teach an old dog new tricks
+  type: proverb
+  explanation: old habits are hard to change
+  example: Dad won't use the app. You can't teach an old dog new tricks.
