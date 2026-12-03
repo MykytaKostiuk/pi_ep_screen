@@ -88,12 +88,12 @@ def draw(mood, left=None, right=None, grip=False):
             a.stroke((X + s * 3.5, 38), (X + s * 3.5, 50), width=1.8)
         a.blob((X + s * 5.5, 50, 4.6, 3), line=1.8)
         if paw:
-            a.stroke((X + s * 8, 39), (X + s * 15, 41), (X + s * paw[0], paw[1]), width=2.8)
+            a.stroke((X + s * 8, 39), (X + s * 15, 41), (X + s * paw[0], paw[1]), width=3.2)
             if grip:
                 a.blob((X + s * paw[0], paw[1], 4.2, 4), line=1.7)
                 a.stroke((X + s * paw[0], paw[1]), (X + s * (paw[0] + 3), paw[1]), width=1)
             else:
-                a.oval(X + s * paw[0], paw[1], 2.5, 2.5)
+                a.oval(X + s * paw[0], paw[1], 3.1, 3.1)
     head(a, X, 23)
     for s, paw in ((-1, left), (1, right)):
         a.stroke((X + s * 8, 27), (X + s * 21, 24), width=1)

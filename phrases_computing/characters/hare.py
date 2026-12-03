@@ -72,8 +72,8 @@ def draw(mood, left=None, right=None):
             a.stroke((26 + s * 9, 31), (26 + s * 17, 34), width=1)
             a.stroke((26 + s * 3.5, 39), (26 + s * 3.5, 50), width=1.8)
         else:
-            a.stroke((26 + s * 9, 39), (26 + s * 15, 41), (26 + s * paw[0], paw[1]), width=2.8)
-            a.oval(26 + s * paw[0], paw[1], 2.5, 2.5)
+            a.stroke((26 + s * 9, 39), (26 + s * 15, 41), (26 + s * paw[0], paw[1]), width=3.2)
+            a.oval(26 + s * paw[0], paw[1], 3.1, 3.1)
     a.stroke((23, 50), (29, 50), width=2)
     image = a.result()
     for s, column in ((-1, 18), (1, 30)):
