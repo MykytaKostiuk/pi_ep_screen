@@ -9,7 +9,7 @@ or None if the phrase has no picture.
 from characters.kit import INK, RED
 from scenes import canvas
 from scenes import attention, choices, effort, feelings, learning, money, rest, talk, timing, trouble  # noqa: F401
-# One module for each of the ten authors that drew the pictures of the examples.
+# One module for each 20 phrases (60 pictures), in the order of phrases.yml.
 from scenes import (pictures_01, pictures_02, pictures_03, pictures_04, pictures_05,  # noqa: F401
                     pictures_06, pictures_07, pictures_08, pictures_09, pictures_10)
 

@@ -25,52 +25,17 @@ Run all commands from the `phrases_computing` folder, in the same shell. Afterwa
 
 ## Step 1: automatic check
 
-It finds missing pictures, text cut with `...`, anything drawn over a picture, and inside a picture, parts outside it and texts over characters or other texts, using the settings in `configuration.cfg`. It cannot see a shape touching a label or two characters colliding. Every phrase needs a picture, so each one still without it is reported until it is drawn.
+It finds missing pictures, text cut with `...`, anything drawn over a picture, and inside a picture, parts outside it and texts over characters or other texts, using the settings in `configuration.cfg`. It cannot see a shape touching a label or two characters colliding. Every example of every phrase needs its own picture, so each one still without it is reported until it is drawn.
 
 ```bash
-uv run python - <<'EOF'
-import sys
-import renderer as r
-from config import load_config
-from phrases import load_phrases, screens
-from pictures import draw_picture
-from scenes.canvas import SCENES, draw_scene
-
-c = load_config()
-PHRASES = load_phrases()
-screen = r.Renderer(c)
-names = {phrase for phrase, *_ in PHRASES}
-problems = [f'no picture: {name}' for name in sorted(names - set(SCENES))]
-problems += [f'picture without a phrase: {name}' for name in sorted(set(SCENES) - names)]
-
-draw_line = r._draw_line
-def checked_line(draw, y, text, font, x, max_width):
-    if draw.textlength(text, font=font) > max_width:
-        problems.append(f'text is cut: {text}')
-    draw_line(draw, y, text, font, x, max_width)
-r._draw_line = checked_line
-
-box = (screen.picture_left, screen.picture_top, r.SCREEN_WIDTH, r.SCREEN_HEIGHT)
-checked = set()
-for entry in screens(PHRASES):  # every example of every phrase
-    layers = screen.render(entry)
-    picture = draw_picture(entry[0])
-    if picture is None:
-        continue
-    if entry[0] not in checked:
-        checked.add(entry[0])
-        problems += [f'{entry[0]}: {problem}' for problem in draw_scene(entry[0]).problems()]
-    if any(layer.crop(box).tobytes() != part.tobytes() for layer, part in zip(layers, picture)):
-        problems.append(f'picture is overlapped: {entry[0]}')
-
-print('\n'.join(problems) or f'OK: {len(PHRASES)} phrases')
-sys.exit(1 if problems else 0)
-EOF
+uv run tools/check_pictures.py          # all phrases; or: tools/check_pictures.py 1 20
 ```
 
 Fix everything it reports before the review.
 
 ## Step 2: export the review files
+
+Every example has its own picture, so the simplest export is `uv run tools/sheet.py FIRST LAST OUT.png` (the three screens of each phrase, five phrases to an image; keep the output outside the project). The older script below exports only picture 1 of each phrase (`draw_picture(phrase)`); use it only after adding the example number.
 
 Each phrase gets its own folder, named by its position in the list, with `picture.png` (enlarged 6 times) and `text.txt`. A phrase still waiting for its picture is skipped: it is not done until it has one and has passed the review. Keep the output outside the project, because deploying copies the whole project folder to the Pi.
 

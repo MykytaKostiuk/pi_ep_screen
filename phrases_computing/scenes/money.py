@@ -13,21 +13,6 @@ def cost_an_arm_and_a_leg(s):
     s.ground(0, 62)
 
 
-@picture('Break even')
-def break_even(s):
-    _shop(s, 1)
-    s.center(103, 0, 'profit: $0', BIG_FONT)
-    # Level scales: as much money came in as went out.
-    s.line((103, 20), (103, 50), width=3)
-    s.box(96, 50, 110, 52, filled=True)
-    s.line((76, 21), (130, 21), width=3)
-    s.polygon([(103, 16), (99, 21), (107, 21)], filled=True)
-    for x, label in ((76, 'in $50'), (130, 'out $50')):
-        s.line((x - 12, 35), (x, 21), (x + 12, 35))
-        s.box(x - 15, 35, x + 15, 37, filled=True)
-        s.center(x, 39, label)
-
-
 @picture('Make ends meet')
 def make_ends_meet(s):
     # Worrying over pay that hardly covers the bills.

@@ -84,7 +84,7 @@ def add_fuel_to_the_fire(s):
 @picture('Face the music')
 def face_the_music(s):
     s.add('dachshund', 'sad', left=0)
-    s.add('tiger', 'angry', right=s.width)
+    s.add('daisy', 'angry', 'standing', right=s.width)
     s.speech(48, 0, 97, 16, (42, 20), 'I did it.')
     # The window it broke, and the ball.
     s.box(52, 22, 82, 51, width=2)

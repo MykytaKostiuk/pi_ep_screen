@@ -40,26 +40,10 @@ def lend_a_hand(s):
     s.speech(54, 17, 99, 31, (helped.left + 8, 31), 'thanks!')
 
 
-@picture('Drag your feet')
-def drag_your_feet(s):
-    koala = s.add('koala', 'relaxed', 'dozing on the tree', mirrored=True, left=0)
-    waiting = s.add('dachshund', 'angry', right=s.width)
-    s.speech(65, 0, 108, 15, (koala.right + 3, 15), 'later...')
-    # The form that still has no signature, while the clock runs.
-    s.box(60, 20, 87, 50)
-    s.center(74, 21, 'form')
-    for y in (35, 39):
-        s.line((64, y), (83, y))
-    s.cross(66, 45, 2, 1)
-    s.line((70, 47), (83, 47))
-    s.clock(96, 34, 6, (3, 2))
-    s.ground(koala.right + 2, waiting.left - 2)
-
-
 @picture('Hang in there')
 def hang_in_there(s):
     koala = s.add('koala', 'brave', mirrored=True, left=0)
-    friend = s.add('hare', 'happy', 'both paws up', right=150)
+    friend = s.add('daisy', 'happy', 'standing', right=150)
     middle = (koala.right + friend.left) // 2
     s.speech(middle - 19, 1, middle + 23, 31, (friend.left + 5, 20))
     s.center(middle + 2, 3, "don't")

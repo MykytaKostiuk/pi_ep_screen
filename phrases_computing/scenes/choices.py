@@ -8,7 +8,7 @@ def sit_on_the_fence(s):
     # Shrugging halfway between the two answers.
     _signpost(s, 0, 'YES')
     _signpost(s, 117, 'NO')
-    cat = s.add('cat', 'flat', 'both paws up', center=75)
+    cat = s.add('eagle', 'flat', 'wings spread', center=75)
     s.center((32 + cat.left) // 2 + 1, 33, '?', BIG_FONT)
     s.center((cat.right + 117) // 2, 33, '?', BIG_FONT)
     s.ground()

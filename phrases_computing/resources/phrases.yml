@@ -33,7 +33,7 @@
 
 - phrase: Hang in there
   type: idiom
-  explanation: do not give up
+  explanation: keep going and do not give up, even when things are hard
   examples:
     - I know this week is tough, but hang in there.
     - Hang in there! The exams finish on Friday.
@@ -41,7 +41,7 @@
 
 - phrase: Once upon a time
   type: expression
-  explanation: a long time ago
+  explanation: long ago, as a story begins
   examples:
     - Once upon a time, this town had a busy port.
     - Once upon a time, a little fox lived in the forest.
@@ -169,7 +169,7 @@
 
 - phrase: Lend a hand
   type: idiom
-  explanation: to help someone
+  explanation: to help someone with a task
   examples:
     - Could you lend me a hand with these boxes?
     - Can anyone lend a hand with the tent?
@@ -193,7 +193,7 @@
 
 - phrase: Time after time
   type: idiom
-  explanation: again and again
+  explanation: again and again, many times over
   examples:
     - I've told you time after time to close the gate.
     - Time after time, he forgot his keys.
@@ -337,7 +337,7 @@
 
 - phrase: This day and age
   type: idiom
-  explanation: the present time
+  explanation: the present time, nowadays
   examples:
     - In this day and age, everyone has a phone.
     - In this day and age, nobody writes letters.
@@ -369,7 +369,7 @@
 
 - phrase: Head over heels in love
   type: idiom
-  explanation: very much in love
+  explanation: deeply and madly in love
   examples:
     - They are head over heels in love.
     - He is head over heels in love with the girl next door.
@@ -393,7 +393,7 @@
 
 - phrase: Jump the gun
   type: idiom
-  explanation: to act too early
+  explanation: to act too early, before the right time
   examples:
     - We jumped the gun by booking flights before the dates were fixed.
     - Don't jump the gun. We don't know the results yet.
@@ -409,7 +409,7 @@
 
 - phrase: In the blink of an eye
   type: idiom
-  explanation: extremely quickly
+  explanation: extremely quickly, in a split second
   examples:
     - The holiday was over in the blink of an eye.
     - The cat was gone in the blink of an eye.
@@ -425,7 +425,7 @@
 
 - phrase: Spill the beans
   type: idiom
-  explanation: to reveal a secret
+  explanation: to reveal a secret by accident
   examples:
     - Someone spilled the beans about the surprise party.
     - Don't spill the beans about my birthday present.
@@ -457,7 +457,7 @@
 
 - phrase: Time is of the essence
   type: idiom
-  explanation: speed is very important
+  explanation: speed is very important; there is no time to waste
   examples:
     - Send it today, as time is of the essence.
     - The patient needs help fast, as time is of the essence.
@@ -633,7 +633,7 @@
 
 - phrase: Blue collar
   type: idiom
-  explanation: doing manual work
+  explanation: doing manual work for a living
   examples:
     - He comes from a blue collar family of builders.
     - Blue collar workers keep the city running.
@@ -673,7 +673,7 @@
 
 - phrase: On time
   type: idiom
-  explanation: not late
+  explanation: arriving at the planned time
   examples:
     - The meeting started on time.
     - Please be on time tomorrow. We start at eight.
@@ -689,7 +689,7 @@
 
 - phrase: Ring a bell
   type: idiom
-  explanation: to sound familiar
+  explanation: to sound familiar, as if heard before
   examples:
     - Her name rings a bell, but I can't place her.
     - The title rings a bell, but I haven't read the book.
@@ -721,7 +721,7 @@
 
 - phrase: Up in the air
   type: idiom
-  explanation: not yet decided
+  explanation: not yet decided; still uncertain
   examples:
     - Our holiday plans are still up in the air.
     - Whether we go camping is still up in the air.
@@ -737,7 +737,7 @@
 
 - phrase: All ears
   type: idiom
-  explanation: eager to listen
+  explanation: listening carefully and eager to hear
   examples:
     - Tell me what happened. I'm all ears.
     - Do you have news? I'm all ears.
@@ -801,7 +801,7 @@
 
 - phrase: Tie the knot
   type: idiom
-  explanation: to get married
+  explanation: to get married to your partner
   examples:
     - They plan to tie the knot in June.
     - My cousin and his partner tied the knot in a garden.
@@ -817,7 +817,7 @@
 
 - phrase: Miss the boat
   type: idiom
-  explanation: to lose your chance
+  explanation: to lose your chance by being too late
   examples:
     - Tickets sold out in an hour, so we missed the boat.
     - If you don't apply now, you'll miss the boat.
@@ -833,7 +833,7 @@
 
 - phrase: In due course
   type: idiom
-  explanation: at the proper time
+  explanation: at the proper time, later on
   examples:
     - You will get your results in due course.
     - The manager will contact you in due course.
@@ -881,7 +881,7 @@
 
 - phrase: Off your rocker
   type: idiom
-  explanation: crazy
+  explanation: crazy; not thinking in a sensible way
   examples:
     - You want to walk there? You're off your rocker!
     - Are you off your rocker? It's freezing out there!
@@ -897,7 +897,7 @@
 
 - phrase: Hit the sack
   type: idiom
-  explanation: to go to bed
+  explanation: to go to bed and sleep
   examples:
     - It's past midnight, so I'm going to hit the sack.
     - I'm exhausted. I'm going to hit the sack early.
@@ -913,7 +913,7 @@
 
 - phrase: Pressed for time
   type: idiom
-  explanation: in a hurry
+  explanation: having very little time to finish what must be done
   examples:
     - I'd love to chat, but I'm pressed for time.
     - I'm pressed for time, so I'll just have a salad.
@@ -929,7 +929,7 @@
 
 - phrase: In hot water
   type: idiom
-  explanation: in serious trouble
+  explanation: in serious trouble with someone
   examples:
     - She was in hot water for sharing the password.
     - He's in hot water with his boss for missing the meeting.
@@ -1049,7 +1049,7 @@
 
 - phrase: The ship has sailed
   type: idiom
-  explanation: the chance has gone
+  explanation: the chance has gone for good
   examples:
     - I wanted to buy that house, but the ship has sailed.
     - She wanted to apologise, but the ship has sailed.
@@ -1065,7 +1065,7 @@
 
 - phrase: Elvis has left the building
   type: expression
-  explanation: the show is over
+  explanation: the event is over, nothing more
   examples:
     - That was the last song. Elvis has left the building.
     - The show is finished. Elvis has left the building!
@@ -1201,7 +1201,7 @@
 
 - phrase: Match made in heaven
   type: idiom
-  explanation: a perfect pair
+  explanation: two people who are perfect together, as if destined
   examples:
     - Cheese and apple are a match made in heaven.
     - Those two actors are a match made in heaven.
@@ -1305,7 +1305,7 @@
 
 - phrase: Raring to go
   type: idiom
-  explanation: very eager to start
+  explanation: very eager and ready to start
   examples:
     - The team is packed and raring to go.
     - After a good night's sleep, I'm raring to go.
@@ -1369,7 +1369,7 @@
 
 - phrase: Bells and whistles
   type: idiom
-  explanation: many extra features
+  explanation: many extra features that are nice but not needed
   examples:
     - I want a simple phone without all the bells and whistles.
     - This basic car has no bells and whistles, but it's reliable.
@@ -1377,7 +1377,7 @@
 
 - phrase: Black and blue
   type: idiom
-  explanation: badly bruised
+  explanation: covered in dark bruises from being hit
   examples:
     - He was black and blue after falling off his bike.
     - My knee was black and blue after the fall.
@@ -1457,7 +1457,7 @@
 
 - phrase: Far cry from
   type: idiom
-  explanation: very different from
+  explanation: very different from something else
   examples:
     - This flat is a far cry from our old room.
     - His tiny flat is a far cry from the family home.
@@ -1561,7 +1561,7 @@
 
 - phrase: With flying colours
   type: idiom
-  explanation: with great success
+  explanation: with great success, easily and well
   examples:
     - She passed her driving test with flying colours.
     - He passed his exams with flying colours.
@@ -1577,7 +1577,7 @@
 
 - phrase: Hit the books
   type: idiom
-  explanation: to study hard
+  explanation: to study hard, usually for an exam
   examples:
     - I can't go out tonight. I have to hit the books.
     - Exams are close, so it's time to hit the books.
@@ -1601,7 +1601,7 @@
 
 - phrase: Hit the nail on the head
   type: idiom
-  explanation: to be exactly right
+  explanation: to be exactly right about something
   examples:
     - You hit the nail on the head with that answer.
     - That's it! You hit the nail on the head.

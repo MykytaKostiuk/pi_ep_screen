@@ -33,6 +33,7 @@ class Renderer:
         explanation_height = self.explanation_font.getbbox('gjpqy', mode='1')[3]
         self.explanation_top = (config.horizontal_top_margin + config.phrase_font_size
                                 + config.horizontal_phrase_to_description)
+        self.explanation_line_height = explanation_height + 1
         self.example_divider_y = (self.explanation_top + explanation_height
                                   + config.horizontal_description_to_divider)
         self.example_top = self.example_divider_y + config.horizontal_divider_to_example
@@ -63,8 +64,12 @@ class Renderer:
             y = self.margin_top + index * self.phrase_line_height
             self._draw_full_line(red_draw, y, row, self.phrase_font)
         shift = (len(rows) - 1) * self.phrase_line_height
-        self._draw_full_line(black_draw, self.explanation_top + shift, explanation,
-                             self.explanation_font)
+        description = self._description_rows(black_draw, explanation, shift,
+                                             has_picture=picture is not None)
+        for index, row in enumerate(description):
+            self._draw_full_line(black_draw, self.explanation_top + shift + index * self.explanation_line_height,
+                                 row, self.explanation_font)
+        shift += (len(description) - 1) * self.explanation_line_height
         self._draw_divider(black_draw, self.example_divider_y + shift)
         self._draw_example(black_draw, self.example_top + shift, example,
                            beside_picture=picture is not None)
@@ -92,6 +97,25 @@ class Renderer:
         while count > 1 and draw.textlength(' '.join(words[:count]), font=self.phrase_font) > width:
             count -= 1
         return [row for row in (' '.join(words[:count]), ' '.join(words[count:])) if row]
+
+    def _description_rows(self, draw, text, shift, has_picture):
+        """Return the explanation as one row, or as two if it is wider than the screen.
+
+        A second row is used only if the divider still clears the picture and the
+        example keeps at least two lines; otherwise the one row is cut with "...".
+        """
+        width = SCREEN_WIDTH - 2 * self.margin
+        if draw.textlength(text, font=self.explanation_font) <= width:
+            return [text]
+        extra = shift + self.explanation_line_height
+        if (self.example_top + extra + 2 * self.example_line_height > self.example_bottom
+                or has_picture and self.picture_top <= self.example_divider_y + extra):
+            return [text]
+        words = text.split()
+        count = len(words) - 1
+        while count > 1 and draw.textlength(' '.join(words[:count]), font=self.explanation_font) > width:
+            count -= 1
+        return [' '.join(words[:count]), ' '.join(words[count:])]
 
     def _draw_example(self, draw, top, text, beside_picture):
         """Draw text from top, wrapped at word boundaries, flowing around the picture.
