@@ -52,11 +52,13 @@ Without the autostart service (see below), use `./run_remote.sh` to deploy and r
 
 The app is started by a systemd service. These steps assume that `ep_screen/` is already deployed to the Pi (`./copy_to_remote.sh`) and that the Pi user is `admin`. For another user, change `User` and the paths in the service file.
 
-1. Stop a running copy of the app, from your computer. Otherwise the service fails with `GPIO busy`:
+1. Stop a copy of the app started with `./run_remote.sh`, from your computer. Otherwise the service fails with `GPIO busy`:
 
    ```bash
    ssh pizero2w 'pkill -INT -f "[m]ain.py"'
    ```
+
+   This is only for a copy started by hand. Once the service is installed, `pkill` does not stop it: `Restart=always` starts it again 10 seconds later. Stop the service with `sudo systemctl stop ep-screen` instead.
 
 2. Log in to the Pi with `ssh pizero2w`, then create the service file:
 
@@ -71,7 +73,7 @@ The app is started by a systemd service. These steps assume that `ep_screen/` is
    ExecStart=/home/admin/waveshare/pi_ep_screen/.venv/bin/python main.py
    # Same as Ctrl-C, so the app releases the display
    KillSignal=SIGINT
-   Restart=on-failure
+   Restart=always
    RestartSec=10
 
    [Install]

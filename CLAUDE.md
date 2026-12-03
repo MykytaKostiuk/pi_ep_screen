@@ -15,7 +15,7 @@ A Raspberry Pi app that rotates through English phrases, each with a short expla
 - Tests: CI runs `uv sync` and `uv run python -m unittest discover` in `phrases_computing/`, but there are currently no tests in the repo.
 - Picture tools (run in `phrases_computing/`): `uv run tools/check_pictures.py [FIRST [LAST]]` (automatic check by rank, all 3 pictures of each phrase), `uv run tools/preview.py "phrase" N OUTDIR` (one picture and screen as PNGs), `uv run tools/sheet.py FIRST LAST OUT.png` (contact sheet of screens), `uv run tools/gallery.py LIST.json PREFIX` (pictures only), `uv run tools/assigned.py FIRST [LAST]` (texts and which pictures exist), `uv run tools/usage.py` (character balance), `uv run tools/check_characters.py` (compare every mood and pose with `tools/characters_baseline.json`; `--save` writes a new baseline).
 - After changing phrases or pictures, follow `phrases_computing/VERIFICATION.md` (automatic check, then one agent review per phrase).
-- `README.md` describes autostart on boot through the `ep-screen` systemd service. While that service runs, `./run_remote.sh` fails with `GPIO busy`; deploy with `./copy_to_remote.sh`, then `sudo systemctl restart ep-screen` on the Pi.
+- `README.md` describes autostart on boot through the `ep-screen` systemd service. While that service runs, `./run_remote.sh` fails with `GPIO busy`; deploy with `./copy_to_remote.sh`, then `sudo systemctl restart ep-screen` on the Pi. The service has `Restart=always`, so `pkill` does not stop it (it starts again after 10 seconds); use `sudo systemctl stop ep-screen`.
 
 ## Pi environment
 
